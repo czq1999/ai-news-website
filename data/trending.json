@@ -1,6 +1,172 @@
 {
   "days": [
     {
+      "date": "2026-12-01",
+      "summary_zh": "今日热榜聚焦AI智能体技能框架与工具链：Claude技能包、智能体开发方法论、CLI原生集成、轻量模型训练及网页知识基础设施等亮点频现。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "language": "Python",
+          "stars_total": 30640,
+          "stars_today": 1516,
+          "description_zh": "一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包——包含 85 项技能、16 个斜杠命令、681 个已披露报告模式，覆盖 24 个核心漏洞类别，外加企业身份与基础设施攻击矩阵。"
+        },
+        {
+          "rank": 2,
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description_en": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars_total": 331100,
+          "stars_today": 911,
+          "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
+        },
+        {
+          "rank": 3,
+          "name": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "description_en": "The only downloader you need. 下载器的集大成者。",
+          "language": "Python",
+          "stars_total": 22273,
+          "stars_today": 823,
+          "description_zh": "你唯一需要的下载器。下载器的集大成者。"
+        },
+        {
+          "rank": 4,
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description_en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "language": "TypeScript",
+          "stars_total": 213997,
+          "stars_today": 794,
+          "description_zh": "Firecrawl 是让你的智能体更聪明的知识基础设施。它将你的智能体连接到网络，并连接到 Alexandria——我们囊括其他一切的知识库。"
+        },
+        {
+          "rank": 5,
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+          "language": "Python",
+          "stars_total": 78470,
+          "stars_today": 763,
+          "description_zh": "一款 AI 智能体技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网络研究任何主题——然后综合出一份有依据的摘要"
+        },
+        {
+          "rank": 6,
+          "name": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "description_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "language": "Python",
+          "stars_total": 19761,
+          "stars_today": 741,
+          "description_zh": "AutoClip｜开源的 OpusClip 替代方案——本地优先的 AI 剪辑与 MCP 服务器，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+        },
+        {
+          "rank": 7,
+          "name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "description_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+          "language": "Python",
+          "stars_total": 69042,
+          "stars_today": 723,
+          "description_zh": "“CLI-Anything：让所有软件原生支持智能体”——CLI-Hub：https://clianything.cc/"
+        },
+        {
+          "rank": 8,
+          "name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "language": "HTML",
+          "stars_total": 76536,
+          "stars_today": 683,
+          "description_zh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑级图表设计。52 种图表类型。自包含 HTML + SVG。无阴影。拒绝 Mermaid 式粗制滥造。"
+        },
+        {
+          "rank": 9,
+          "name": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "description_en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+          "language": "Python",
+          "stars_total": 73944,
+          "stars_today": 681,
+          "description_zh": "🧠 两小时从 0 训出你的 64M 大模型。两小时从零开始训练你自己的 64M 大语言模型。"
+        },
+        {
+          "rank": 10,
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars_total": 15002,
+          "stars_today": 571,
+          "description_zh": "一个专为配合 Stitch MCP 服务器使用而设计的智能体技能库。每项技能都遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。"
+        },
+        {
+          "rank": 11,
+          "name": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "description_en": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+          "language": "Shell",
+          "stars_total": 9929,
+          "stars_today": 538,
+          "description_zh": "避免常见的 App Store 和 Google Play 拒审。开放手册与提交前防护，包含 128 个已记录的拒审模式及修复方案、隐私清单与数据安全审查、117 个跟踪截止日期（欧盟 AI 法案、DSA、COPPA、年龄法律），以及面向 AI 编码智能体的技能。"
+        },
+        {
+          "rank": 12,
+          "name": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "description_en": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "language": "TypeScript",
+          "stars_total": 80999,
+          "stars_today": 535,
+          "description_zh": "不止于 Notion 和 Miro。AFFiNE（发音为 [ə‘fain]）是新一代知识库，将规划、整理和创作融为一体。隐私优先、开源、可定制、开箱即用。"
+        },
+        {
+          "rank": 13,
+          "name": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "description_en": "The open-source agent for CI/CD reliability.",
+          "language": "Python",
+          "stars_total": 17131,
+          "stars_today": 320,
+          "description_zh": "面向 CI/CD 可靠性的开源智能体。"
+        },
+        {
+          "rank": 14,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description_en": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars_total": 20698,
+          "stars_today": 247,
+          "description_zh": "Cursor 插件规范与官方插件"
+        },
+        {
+          "rank": 15,
+          "name": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "description_en": "The official NGINX Open Source repository.",
+          "language": "C",
+          "stars_total": 34057,
+          "stars_today": 143,
+          "description_zh": "NGINX 开源官方仓库。"
+        },
+        {
+          "rank": 16,
+          "name": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "description_en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+          "language": "C++",
+          "stars_total": 13370,
+          "stars_today": 143,
+          "description_zh": "OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "summary_zh": "今日趋势聚焦AI智能体技能框架与工具：Claude技能包、智能体开发方法论、CLI原生集成、轻量模型训练及数据检索基础设施。",
       "projects": [
@@ -4441,182 +4607,6 @@
           "stars_total": 9864,
           "stars_today": 115,
           "description_zh": "Worktrunk 是一个用于 Git worktree 管理的 CLI，专为并行 AI 智能体工作流设计"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-01",
-      "summary_zh": "今日GitHub热榜聚焦AI智能体生态：Claude记忆持久化、AI无头浏览器、离线语音转文字及AI安全运营中心等工具涌现，金融大模型与游戏开发智能体矩阵亦受关注。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "pingdotgg/t3code",
-          "url": "https://github.com/pingdotgg/t3code",
-          "description_en": "",
-          "language": "TypeScript",
-          "stars_total": 37641,
-          "stars_today": 3100,
-          "description_zh": ""
-        },
-        {
-          "rank": 2,
-          "name": "thedotmack/claude-mem",
-          "url": "https://github.com/thedotmack/claude-mem",
-          "description_en": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-          "language": "TypeScript",
-          "stars_total": 109082,
-          "stars_today": 1527,
-          "description_zh": "为每个智能体提供跨会话的持久上下文——捕获智能体在会话期间所做的一切，用 AI 压缩，并将相关上下文注入未来的会话中。适用于 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等"
-        },
-        {
-          "rank": 3,
-          "name": "anomalyco/hex",
-          "url": "https://github.com/anomalyco/hex",
-          "description_en": "Local voice dictation for mac, windows and linux",
-          "language": "Rust",
-          "stars_total": 3142,
-          "stars_today": 1329,
-          "description_zh": "面向 macOS 的本地优先语音听写工具。按住快捷键，说话，然后粘贴到任何应用中。原生 Rust 实现，设备端语音识别，并提供 Linux 测试版。"
-        },
-        {
-          "rank": 4,
-          "name": "Donchitos/Claude-Code-Game-Studios",
-          "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
-          "description_en": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-          "language": "Shell",
-          "stars_total": 32129,
-          "stars_today": 970,
-          "description_zh": "将 Claude Code 变成完整的游戏开发工作室——49 个 AI 智能体、72 个工作流技能，以及一个模拟真实工作室层级结构的完整协调系统。"
-        },
-        {
-          "rank": 5,
-          "name": "Renhuai123/ziwei-doushu",
-          "url": "https://github.com/Renhuai123/ziwei-doushu",
-          "description_en": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
-          "language": "TypeScript",
-          "stars_total": 13037,
-          "stars_today": 953,
-          "description_zh": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据"
-        },
-        {
-          "rank": 6,
-          "name": "milind-soni/OpenMausBot",
-          "url": "https://github.com/milind-soni/OpenMausBot",
-          "description_en": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-          "language": "TypeScript",
-          "stars_total": 10432,
-          "stars_today": 919,
-          "description_zh": "开源 Grok Bot 替代方案，配备可供机器人使用的虚拟机"
-        },
-        {
-          "rank": 7,
-          "name": "lightpanda-io/browser",
-          "url": "https://github.com/lightpanda-io/browser",
-          "description_en": "Lightpanda: the headless browser designed for AI and automation",
-          "language": "Zig",
-          "stars_total": 40005,
-          "stars_today": 827,
-          "description_zh": "Lightpanda：专为 AI 和自动化设计的无头浏览器"
-        },
-        {
-          "rank": 8,
-          "name": "togg53192-cmd/jailbreaks",
-          "url": "https://github.com/togg53192-cmd/jailbreaks",
-          "description_en": "LIST OF ALL MY JAILBREAKS",
-          "language": "",
-          "stars_total": 12867,
-          "stars_today": 730,
-          "description_zh": "我的所有越狱提示词列表"
-        },
-        {
-          "rank": 9,
-          "name": "shiyu-coder/Kronos",
-          "url": "https://github.com/shiyu-coder/Kronos",
-          "description_en": "Kronos: A Foundation Model for the Language of Financial Markets",
-          "language": "Python",
-          "stars_total": 45292,
-          "stars_today": 611,
-          "description_zh": "Kronos：金融市场语言的基础模型"
-        },
-        {
-          "rank": 10,
-          "name": "patchy631/ai-engineering-hub",
-          "url": "https://github.com/patchy631/ai-engineering-hub",
-          "description_en": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
-          "language": "Jupyter Notebook",
-          "stars_total": 40144,
-          "stars_today": 573,
-          "description_zh": "关于 LLM、RAG 和真实世界 AI 智能体应用的深入教程。"
-        },
-        {
-          "rank": 11,
-          "name": "beenuar/AiSOC",
-          "url": "https://github.com/beenuar/AiSOC",
-          "description_en": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
-          "language": "Python",
-          "stars_total": 6144,
-          "stars_today": 436,
-          "description_zh": "开源 AI 安全运营中心：告警融合、LLM 智能体分诊、MITRE ATT&CK 调查，以及为每个智能体步骤提供可回放的决策账本。可自托管，无需 API 密钥即可运行，MIT 许可。附带适用于 Claude、Cursor 和 Continue 的 MCP 服务器。"
-        },
-        {
-          "rank": 12,
-          "name": "cjpais/Handy",
-          "url": "https://github.com/cjpais/Handy",
-          "description_en": "A free, open source, and extensible speech-to-text application that works completely offline.",
-          "language": "Rust",
-          "stars_total": 36447,
-          "stars_today": 383,
-          "description_zh": "一款免费、开源且可扩展的语音转文字应用，完全离线运行。"
-        },
-        {
-          "rank": 13,
-          "name": "public-apis/public-apis",
-          "url": "https://github.com/public-apis/public-apis",
-          "description_en": "A collective list of free APIs",
-          "language": "Python",
-          "stars_total": 494465,
-          "stars_today": 298,
-          "description_zh": "免费 API 集合列表"
-        },
-        {
-          "rank": 14,
-          "name": "FlashML-org/FreeToken",
-          "url": "https://github.com/FlashML-org/FreeToken",
-          "description_en": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
-          "language": "Python",
-          "stars_total": 15330,
-          "stars_today": 232,
-          "description_zh": "FreeToken 将数据中心级模型服务带到你的桌面。在本地快速高效地运行大型模型。"
-        },
-        {
-          "rank": 15,
-          "name": "CopilotKit/OpenBot",
-          "url": "https://github.com/CopilotKit/OpenBot",
-          "description_en": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
-          "language": "TypeScript",
-          "stars_total": 9458,
-          "stars_today": 178,
-          "description_zh": "开源 AI 同事，每个都拥有自己的计算机：浏览器、文件和工具，每个操作在执行前决定、执行后记录。可接入任意 AG-UI 智能体。"
-        },
-        {
-          "rank": 16,
-          "name": "hyprwm/Hyprland",
-          "url": "https://github.com/hyprwm/Hyprland",
-          "description_en": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
-          "language": "C++",
-          "stars_total": 39321,
-          "stars_today": 91,
-          "description_zh": "Hyprland 是一个独立、高度可定制的动态平铺 Wayland 合成器，且不牺牲外观。"
-        },
-        {
-          "rank": 17,
-          "name": "kornia/kornia",
-          "url": "https://github.com/kornia/kornia",
-          "description_en": "🐍 Geometric Computer Vision Library for Spatial AI",
-          "language": "Python",
-          "stars_total": 11743,
-          "stars_today": 88,
-          "description_zh": "🐍 面向空间 AI 的几何计算机视觉库"
         }
       ]
     }
