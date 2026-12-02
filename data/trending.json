@@ -1,6 +1,172 @@
 {
   "days": [
     {
+      "date": "2026-12-02",
+      "summary_zh": "今日热榜聚焦AI智能体技能框架与工具链：Claude技能包、智能体开发方法论、CLI原生集成、轻量模型训练及网页知识基础设施等亮点纷呈。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "language": "Python",
+          "stars_total": 32315,
+          "stars_today": 1587,
+          "description_zh": "一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包——包含 85 个技能、16 个斜杠命令、覆盖 24 个核心漏洞类别的 681 个已披露报告模式，以及企业身份与基础设施攻击矩阵。"
+        },
+        {
+          "rank": 2,
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description_en": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars_total": 330916,
+          "stars_today": 1022,
+          "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
+        },
+        {
+          "rank": 3,
+          "name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "language": "HTML",
+          "stars_total": 77460,
+          "stars_today": 897,
+          "description_zh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑级图表设计。54 种图表类型。自包含 HTML + SVG。无阴影。拒绝 Mermaid 式的粗糙产物。"
+        },
+        {
+          "rank": 4,
+          "name": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "description_en": "The only downloader you need. 下载器的集大成者。",
+          "language": "Python",
+          "stars_total": 23099,
+          "stars_today": 821,
+          "description_zh": "你唯一需要的下载器。下载器的集大成者。"
+        },
+        {
+          "rank": 5,
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description_en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "language": "TypeScript",
+          "stars_total": 214865,
+          "stars_today": 814,
+          "description_zh": "Firecrawl 是让你的智能体更聪明的知识基础设施。它将你的智能体连接到网络，以及连接到 Alexandria——我们囊括其他一切的知识库。"
+        },
+        {
+          "rank": 6,
+          "name": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "description_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "language": "Python",
+          "stars_total": 20606,
+          "stars_today": 799,
+          "description_zh": "AutoClip｜开源的 OpusClip 替代方案——本地优先的 AI 剪辑与 MCP 服务器，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+        },
+        {
+          "rank": 7,
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+          "language": "Python",
+          "stars_total": 79204,
+          "stars_today": 757,
+          "description_zh": "一个 AI 智能体技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网络研究任何话题——然后综合出一份有依据的摘要"
+        },
+        {
+          "rank": 8,
+          "name": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "description_en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+          "language": "Python",
+          "stars_total": 74565,
+          "stars_today": 699,
+          "description_zh": "🧠 两小时从 0 训出你的 64M 大模型。两小时从零开始训练你自己的 64M 大语言模型。"
+        },
+        {
+          "rank": 9,
+          "name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "description_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+          "language": "Python",
+          "stars_total": 69665,
+          "stars_today": 618,
+          "description_zh": "\"CLI-Anything：让所有软件原生支持智能体\" —— CLI-Hub：https://clianything.cc/"
+        },
+        {
+          "rank": 10,
+          "name": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "description_en": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+          "language": "Shell",
+          "stars_total": 10362,
+          "stars_today": 571,
+          "description_zh": "避免常见的 App Store 和 Google Play 拒审。开放手册与提交前防护，包含 128 个已记录的拒审模式及修复方案、隐私清单与数据安全审查、117 个跟踪的截止日期（欧盟 AI 法案、DSA、COPPA、年龄法律），以及一个面向 AI 编码智能体的技能。"
+        },
+        {
+          "rank": 11,
+          "name": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "description_en": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "language": "TypeScript",
+          "stars_total": 81476,
+          "stars_today": 485,
+          "description_zh": "不止于 Notion 和 Miro。AFFiNE（发音为 [ə‘fain]）是一个新一代知识库，将规划、整理和创作融为一体。隐私优先、开源、可定制、开箱即用。"
+        },
+        {
+          "rank": 12,
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars_total": 15432,
+          "stars_today": 465,
+          "description_zh": "一个专为配合 Stitch MCP 服务器使用而设计的智能体技能库。每个技能都遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。"
+        },
+        {
+          "rank": 13,
+          "name": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "description_en": "The open-source agent for CI/CD reliability.",
+          "language": "Python",
+          "stars_total": 17441,
+          "stars_today": 314,
+          "description_zh": "面向 CI/CD 可靠性的开源智能体。"
+        },
+        {
+          "rank": 14,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description_en": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars_total": 20947,
+          "stars_today": 228,
+          "description_zh": "Cursor 插件规范与官方插件"
+        },
+        {
+          "rank": 15,
+          "name": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "description_en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+          "language": "C++",
+          "stars_total": 13537,
+          "stars_today": 164,
+          "description_zh": "OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包"
+        },
+        {
+          "rank": 16,
+          "name": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "description_en": "The official NGINX Open Source repository.",
+          "language": "C",
+          "stars_total": 34201,
+          "stars_today": 145,
+          "description_zh": "NGINX 开源官方仓库。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "summary_zh": "今日热榜聚焦AI智能体技能框架与工具链：Claude技能包、智能体开发方法论、CLI原生集成、轻量模型训练及网页知识基础设施等亮点频现。",
       "projects": [
@@ -4451,162 +4617,6 @@
           "stars_total": 3021,
           "stars_today": 94,
           "description_zh": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "summary_zh": "今日GitHub趋势聚焦AI智能体与本地化部署：桌面代理、跨会话记忆、本地大模型服务及MoE推理引擎受热捧，同时涵盖网页抓取、几何视觉与Wayland合成器等工具。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "pingdotgg/t3code",
-          "url": "https://github.com/pingdotgg/t3code",
-          "description_en": "",
-          "language": "TypeScript",
-          "stars_total": 40254,
-          "stars_today": 3216,
-          "description_zh": ""
-        },
-        {
-          "rank": 2,
-          "name": "vercel-labs/agent-desktop",
-          "url": "https://github.com/vercel-labs/agent-desktop",
-          "description_en": "Agent Desktop gives any agent reliable computer use on the desktop. Built with Rust, it sees any app's real UI structure through OS accessibility trees and operates it — refs stay stable and actions stay safe to retry, instead of guessing from pixels.",
-          "language": "Rust",
-          "stars_total": 8264,
-          "stars_today": 2243,
-          "description_zh": "Agent Desktop 让任何智能体都能在桌面上可靠地使用计算机。它使用 Rust 构建，通过操作系统无障碍树查看任何应用的真实 UI 结构并进行操作——引用保持稳定，操作可安全重试，而不是靠像素猜测。"
-        },
-        {
-          "rank": 3,
-          "name": "thedotmack/claude-mem",
-          "url": "https://github.com/thedotmack/claude-mem",
-          "description_en": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-          "language": "TypeScript",
-          "stars_total": 110318,
-          "stars_today": 1799,
-          "description_zh": "为每个智能体提供跨会话的持久上下文——捕获智能体在会话期间所做的一切，用 AI 进行压缩，并将相关上下文注入到未来的会话中。支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等"
-        },
-        {
-          "rank": 4,
-          "name": "Donchitos/Claude-Code-Game-Studios",
-          "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
-          "description_en": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-          "language": "Shell",
-          "stars_total": 33084,
-          "stars_today": 1380,
-          "description_zh": "将 Claude Code 打造成完整的游戏开发工作室——49 个 AI 智能体、72 项工作流技能，以及一个模拟真实工作室层级的完整协调系统。"
-        },
-        {
-          "rank": 5,
-          "name": "mattpocock/skills",
-          "url": "https://github.com/mattpocock/skills",
-          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
-          "language": "Shell",
-          "stars_total": 309812,
-          "stars_today": 970,
-          "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
-        },
-        {
-          "rank": 6,
-          "name": "D4Vinci/Scrapling",
-          "url": "https://github.com/D4Vinci/Scrapling",
-          "description_en": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-          "language": "Python",
-          "stars_total": 92314,
-          "stars_today": 892,
-          "description_zh": "🕷️ 最好的网页抓取框架，从单次请求到大规模爬取都能处理！别害羞，加入这里：https://discord.gg/EMgGbDceNQ，并关注这里获取每日技巧和窍门：https://x.com/Scrapling_dev"
-        },
-        {
-          "rank": 7,
-          "name": "shiyu-coder/Kronos",
-          "url": "https://github.com/shiyu-coder/Kronos",
-          "description_en": "Kronos: A Foundation Model for the Language of Financial Markets",
-          "language": "Python",
-          "stars_total": 45789,
-          "stars_today": 855,
-          "description_zh": "Kronos：金融市场语言的基础模型"
-        },
-        {
-          "rank": 8,
-          "name": "JustVugg/colibri",
-          "url": "https://github.com/JustVugg/colibri",
-          "description_en": "Run frontier MoE models on hardware you already own — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦",
-          "language": "C",
-          "stars_total": 46239,
-          "stars_today": 655,
-          "description_zh": "在你已有的硬件上运行前沿 MoE 模型——纯 C 编写，零依赖，专家从磁盘流式加载。小巧引擎，庞大模型。🐦"
-        },
-        {
-          "rank": 9,
-          "name": "FlashML-org/FreeToken",
-          "url": "https://github.com/FlashML-org/FreeToken",
-          "description_en": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
-          "language": "Python",
-          "stars_total": 15816,
-          "stars_today": 654,
-          "description_zh": "FreeToken 将数据中心规模的模型服务带到你的桌面。在本地快速高效地运行大型模型。"
-        },
-        {
-          "rank": 10,
-          "name": "hyprwm/Hyprland",
-          "url": "https://github.com/hyprwm/Hyprland",
-          "description_en": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
-          "language": "C++",
-          "stars_total": 39687,
-          "stars_today": 508,
-          "description_zh": "Hyprland 是一个独立、高度可定制的动态平铺 Wayland 合成器，且不牺牲外观。"
-        },
-        {
-          "rank": 11,
-          "name": "paperclipai/paperclip",
-          "url": "https://github.com/paperclipai/paperclip",
-          "description_en": "The open-source app everyone uses to manage agents at work",
-          "language": "TypeScript",
-          "stars_total": 110148,
-          "stars_today": 507,
-          "description_zh": "大家都在用来在工作中管理智能体的开源应用"
-        },
-        {
-          "rank": 12,
-          "name": "kornia/kornia",
-          "url": "https://github.com/kornia/kornia",
-          "description_en": "🐍 Geometric Computer Vision Library for Spatial AI",
-          "language": "Python",
-          "stars_total": 12019,
-          "stars_today": 412,
-          "description_zh": "🐍 面向空间 AI 的几何计算机视觉库"
-        },
-        {
-          "rank": 13,
-          "name": "p-e-w/heretic",
-          "url": "https://github.com/p-e-w/heretic",
-          "description_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-          "language": "Python",
-          "stars_total": 37836,
-          "stars_today": 404,
-          "description_zh": "免训练的语言模型修改：移除审查、抑制垃圾内容、减少谄媚等"
-        },
-        {
-          "rank": 14,
-          "name": "karpathy/nanochat",
-          "url": "https://github.com/karpathy/nanochat",
-          "description_en": "The best ChatGPT that $100 can buy.",
-          "language": "Python",
-          "stars_total": 59672,
-          "stars_today": 325,
-          "description_zh": "100 美元能买到的最好的 ChatGPT。"
-        },
-        {
-          "rank": 15,
-          "name": "max-sixty/worktrunk",
-          "url": "https://github.com/max-sixty/worktrunk",
-          "description_en": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-          "language": "Rust",
-          "stars_total": 9864,
-          "stars_today": 115,
-          "description_zh": "Worktrunk 是一个用于 Git worktree 管理的 CLI，专为并行 AI 智能体工作流设计"
         }
       ]
     }
