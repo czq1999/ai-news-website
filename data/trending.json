@@ -1,6 +1,122 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "summary_zh": "今日GitHub热榜聚焦AI智能体与开发工具：生成式UI标准、AI安全密钥管理、编码智能体插件及红队自动化工具涌现。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars_total": 339709,
+          "stars_today": 694,
+          "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
+        },
+        {
+          "rank": 2,
+          "name": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "description_en": "",
+          "language": "Python",
+          "stars_total": 20493,
+          "stars_today": 297,
+          "description_zh": ""
+        },
+        {
+          "rank": 3,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description_en": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars_total": 21708,
+          "stars_today": 279,
+          "description_zh": "Cursor 插件规范和官方插件"
+        },
+        {
+          "rank": 4,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description_en": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars_total": 17374,
+          "stars_today": 231,
+          "description_zh": "生成式 UI 的开放标准"
+        },
+        {
+          "rank": 5,
+          "name": "TauricResearch/TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "description_en": "TradingAgents: Towards Agentic Finance Research",
+          "language": "TypeScript",
+          "stars_total": 125249,
+          "stars_today": 215,
+          "description_zh": "TradingAgents：迈向智能体化金融研究"
+        },
+        {
+          "rank": 6,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description_en": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars_total": 60679,
+          "stars_today": 158,
+          "description_zh": "面向编码智能体的 Chrome DevTools"
+        },
+        {
+          "rank": 7,
+          "name": "ravindu644/Droidspaces-OSS",
+          "url": "https://github.com/ravindu644/Droidspaces-OSS",
+          "description_en": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+          "language": "Kotlin",
+          "stars_total": 3156,
+          "stars_today": 135,
+          "description_zh": "面向 Android 和 Linux 的轻量级、类 LXC 容器运行时。以零性能损失原生运行完整的 Linux 发行版"
+        },
+        {
+          "rank": 8,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars_total": 31457,
+          "stars_today": 66,
+          "description_zh": "Infisical 是用于保护密钥、证书、访问权限和 AI 智能体的开源平台。"
+        },
+        {
+          "rank": 9,
+          "name": "Universidade-Livre/ciencia-da-computacao",
+          "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+          "description_en": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+          "language": "",
+          "stars_total": 21345,
+          "stars_today": 59,
+          "description_zh": "🎓 一条通往计算机科学自学教育之路！"
+        },
+        {
+          "rank": 10,
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description_en": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars_total": 91090,
+          "stars_today": 49,
+          "description_zh": "比特币核心集成/暂存树"
+        },
+        {
+          "rank": 11,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description_en": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars_total": 7278,
+          "stars_today": 28,
+          "description_zh": "面向红队的自主黑客智能体"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "summary_zh": "今日GitHub热榜聚焦AI智能体生态：Cursor插件规范、Chrome开发者工具MCP、生成式UI标准及金融研究智能体等，同时涵盖密钥安全平台与比特币核心等项目。",
       "projects": [
@@ -4431,162 +4547,6 @@
           "stars_total": 31275,
           "stars_today": 24,
           "description_zh": "通用 TLS 和加密库"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-05",
-      "summary_zh": "今日GitHub热榜聚焦AI智能体工具链：NVIDIA语义推理框架、Claude Code配置、闲鱼监控、浏览器与桌面自动化CLI及Git并行工作流，凸显Agent生态与开发效率主题。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "NVIDIA/auto-ontology",
-          "url": "https://github.com/NVIDIA/auto-ontology",
-          "description_en": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-          "language": "Python",
-          "stars_total": 7226,
-          "stars_today": 2707,
-          "description_zh": "Auto Ontology 是一个 Python 框架，用于在数据之上构建基于图的语义推理层。它为 LLM 和智能体工作流实现确定性查询生成、更好的上下文检索以及更可解释的 AI。"
-        },
-        {
-          "rank": 2,
-          "name": "vercel-labs/agent-desktop",
-          "url": "https://github.com/vercel-labs/agent-desktop",
-          "description_en": "Computer use CLI for AI agents",
-          "language": "Rust",
-          "stars_total": 16766,
-          "stars_today": 2173,
-          "description_zh": "面向 AI 智能体的计算机使用 CLI"
-        },
-        {
-          "rank": 3,
-          "name": "mattpocock/skills",
-          "url": "https://github.com/mattpocock/skills",
-          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
-          "language": "Shell",
-          "stars_total": 315136,
-          "stars_today": 2053,
-          "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
-        },
-        {
-          "rank": 4,
-          "name": "D4Vinci/Scrapling",
-          "url": "https://github.com/D4Vinci/Scrapling",
-          "description_en": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-          "language": "Python",
-          "stars_total": 97907,
-          "stars_today": 1661,
-          "description_zh": "🕷️ 最好的网页抓取框架，从单次请求到大规模爬取都能应对！别害羞，加入这里：https://discord.gg/EMgGbDceNQ，并关注这里获取每日技巧和窍门：https://x.com/Scrapling_dev"
-        },
-        {
-          "rank": 5,
-          "name": "JiaFeiMiao-K-Cat/DiscImageStudio",
-          "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
-          "description_en": "",
-          "language": "C#",
-          "stars_total": 7240,
-          "stars_today": 977,
-          "description_zh": ""
-        },
-        {
-          "rank": 6,
-          "name": "floci-io/floci",
-          "url": "https://github.com/floci-io/floci",
-          "description_en": "Light, fluffy, and always free - The AWS Local Emulator alternative",
-          "language": "Java",
-          "stars_total": 30370,
-          "stars_today": 784,
-          "description_zh": "轻量、蓬松、永远免费——AWS 本地模拟器的替代方案"
-        },
-        {
-          "rank": 7,
-          "name": "scenario-labs/skills",
-          "url": "https://github.com/scenario-labs/skills",
-          "description_en": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-          "language": "Python",
-          "stars_total": 3016,
-          "stars_today": 674,
-          "description_zh": "从任何 AI 智能体获取生产级图像、视频、音频和 3D：这些技能会选择正确的模型、在花费前先定价，并通过 Scenario MCP 保持角色和品牌的一致性，还有驱动 Blender、Maya、ZBrush、Unreal 和 Unity 的专家团队。"
-        },
-        {
-          "rank": 8,
-          "name": "garrytan/gstack",
-          "url": "https://github.com/garrytan/gstack",
-          "description_en": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
-          "language": "TypeScript",
-          "stars_total": 139922,
-          "stars_today": 608,
-          "description_zh": "使用 Garry Tan 的精确 Claude Code 配置：23 个有主见的工具，分别担任 CEO、设计师、工程经理、发布经理、文档工程师和 QA"
-        },
-        {
-          "rank": 9,
-          "name": "max-sixty/worktrunk",
-          "url": "https://github.com/max-sixty/worktrunk",
-          "description_en": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-          "language": "Rust",
-          "stars_total": 11488,
-          "stars_today": 546,
-          "description_zh": "Worktrunk 是一个用于 Git worktree 管理的 CLI，专为并行 AI 智能体工作流而设计"
-        },
-        {
-          "rank": 10,
-          "name": "Usagi-org/ai-goofish-monitor",
-          "url": "https://github.com/Usagi-org/ai-goofish-monitor",
-          "description_en": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
-          "language": "Python",
-          "stars_total": 17498,
-          "stars_today": 242,
-          "description_zh": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。"
-        },
-        {
-          "rank": 11,
-          "name": "ConardLi/garden-skills",
-          "url": "https://github.com/ConardLi/garden-skills",
-          "description_en": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
-          "language": "JavaScript",
-          "stars_total": 14107,
-          "stars_today": 241,
-          "description_zh": "ConardLi 的开源技能合集，涵盖网页设计、知识检索、图像生成等。"
-        },
-        {
-          "rank": 12,
-          "name": "microsoft/VibeVoice",
-          "url": "https://github.com/microsoft/VibeVoice",
-          "description_en": "Open-Source Frontier Voice AI",
-          "language": "Python",
-          "stars_total": 55859,
-          "stars_today": 214,
-          "description_zh": "开源前沿语音 AI"
-        },
-        {
-          "rank": 13,
-          "name": "google/skills",
-          "url": "https://github.com/google/skills",
-          "description_en": "Agent Skills for Google products and technologies",
-          "language": "Python",
-          "stars_total": 22340,
-          "stars_today": 199,
-          "description_zh": "面向 Google 产品和技术的智能体技能"
-        },
-        {
-          "rank": 14,
-          "name": "vercel-labs/agent-browser",
-          "url": "https://github.com/vercel-labs/agent-browser",
-          "description_en": "Browser automation CLI for AI agents",
-          "language": "Rust",
-          "stars_total": 45841,
-          "stars_today": 181,
-          "description_zh": "面向 AI 智能体的浏览器自动化 CLI"
-        },
-        {
-          "rank": 15,
-          "name": "lz4/lz4",
-          "url": "https://github.com/lz4/lz4",
-          "description_en": "Extremely Fast Compression algorithm",
-          "language": "C",
-          "stars_total": 12356,
-          "stars_today": 16,
-          "description_zh": "极速压缩算法"
         }
       ]
     }

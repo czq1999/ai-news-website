@@ -1,5 +1,27 @@
 [
   {
+    "id": "5083f67b2e2ed34c1b53271d5dd32dcb",
+    "title_en": "如何在麒麟操作系统上进行系统的安全加固和防护？",
+    "source": "aqpgk.com",
+    "url": "http://aqpgk.com/article/djjcpcc.html",
+    "published_at": "2026-12-05T05:18:00.712Z",
+    "fetched_at": "2026-12-05T05:18:00.712Z",
+    "title_zh": "如何在麒麟操作系统上进行系统的安全加固和防护？",
+    "summary_zh": "本文围绕国产麒麟操作系统的安全加固实践展开，系统梳理了账户与权限管理、口令策略、SSH 服务加固、防火墙与 SELinux 配置、日志审计、内核参数调优及补丁管理等关键环节。文章结合具体命令与配置示例，给出可落地的加固清单，帮助运维与安全人员降低攻击面、提升主机基线合规性，适用于等保测评与生产环境部署场景。",
+    "topic": "security"
+  },
+  {
+    "id": "fed6eed8c4055d10bdbe6fcde069c122",
+    "title_en": "Windows操作系统安全加固-阿里云帮助中心",
+    "source": "help.aliyun.com",
+    "url": "https://help.aliyun.com/zh/document_detail/49781.html",
+    "published_at": "2026-12-05T05:18:00.712Z",
+    "fetched_at": "2026-12-05T05:18:00.712Z",
+    "title_zh": "Windows 操作系统安全加固——阿里云帮助中心",
+    "summary_zh": "本文来自阿里云帮助中心，系统介绍 Windows 服务器的安全加固方法，涵盖账户与组策略管理、远程桌面与 SMB 加固、防火墙规则配置、补丁与更新管理、审计日志启用及恶意软件防护等要点。内容以操作步骤和配置建议为主，兼顾云上主机基线合规与日常运维需求，可帮助管理员快速收敛暴露面、防范横向渗透与常见入侵风险。",
+    "topic": "security"
+  },
+  {
     "id": "d9f4562c5dd7e705d0221e72cef58d71",
     "title_en": "#linux-kernel 主题 - Cyber Security Daily Radar",
     "source": "dailysecurity.cn",
@@ -2175,28 +2197,6 @@
     "fetched_at": "2026-12-03T14:10:49.487Z",
     "title_zh": "【漏洞分析】CVE-2017-6178：从补丁对比到Exploit",
     "summary_zh": "本文以CVE-2017-6178为例，演示从补丁对比切入的漏洞分析路径：定位修复代码差异、推断脆弱点、构造触发条件并逐步编写Exploit。文章强调二进制与源码交叉验证、调试器动态跟踪的配合，为漏洞复现与利用开发提供可复用的方法论。",
-    "topic": "security"
-  },
-  {
-    "id": "230a207f026e37e70f8be48c51cff168",
-    "title_en": "每个内核版本修复的Linux安全漏洞",
-    "source": "reddit.com",
-    "url": "https://www.reddit.com/r/linux/comments/1xfr07m/linux_security_vulnerabilities_fixed_per_kernel/?tl=zh-hans",
-    "published_at": "2026-12-03T14:10:49.487Z",
-    "fetched_at": "2026-12-03T14:10:49.488Z",
-    "title_zh": "每个Linux内核版本修复的安全漏洞",
-    "summary_zh": "该文汇总各Linux内核版本所修复的安全漏洞，按版本梳理CVE编号、影响范围与修复提交，便于运维与安全人员评估在用内核的风险暴露面。内容有助于制定内核升级与补丁管理策略，快速定位特定版本的历史漏洞与加固重点。",
-    "topic": "security"
-  },
-  {
-    "id": "5a9912fb6bca7669c8b02ee23ae8afff",
-    "title_en": "如何加固操作系统安全？一套全方位抵御入侵防护策略，收藏这篇就够了",
-    "source": "blog.csdn.net",
-    "url": "https://blog.csdn.net/m0_56146626/article/details/162361420",
-    "published_at": "2026-12-03T14:10:48.541Z",
-    "fetched_at": "2026-12-03T14:10:48.541Z",
-    "title_zh": "如何加固操作系统安全？一套全方位抵御入侵的防护策略",
-    "summary_zh": "系统性总结操作系统安全加固的完整方法论，覆盖账号与权限最小化、SSH 与远程访问收敛、内核参数与 sysctl 调优、防火墙与 SELinux/AppArmor 策略、日志审计与入侵检测、补丁与基线核查等环节。文章以清单形式给出可落地的配置项与检查命令，适合运维与安全工程师构建主机侧纵深防御体系时对照执行。",
     "topic": "security"
   }
 ]
