@@ -2,47 +2,47 @@
   "days": [
     {
       "date": "2026-12-05",
-      "summary_zh": "今日GitHub热榜聚焦本地LLM推理与AI开发工具：llama.cpp、unsloth、omlx等推动消费级硬件运行大模型，另有密钥安全平台Infisical及生成式UI标准等亮点。",
+      "summary_zh": "今日热榜聚焦LLM本地推理与部署：llama.cpp、omlx、Strata等支持多硬件运行大模型，unsloth提供训练UI；另有密钥安全平台Infisical、生成式UI标准及免费Claude Code工具。",
       "projects": [
         {
           "rank": 1,
-          "name": "mattpocock/skills",
-          "url": "https://github.com/mattpocock/skills",
-          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
-          "language": "Shell",
-          "stars_total": 340117,
-          "stars_today": 1117,
-          "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
-        },
-        {
-          "rank": 2,
-          "name": "thesysdev/openui",
-          "url": "https://github.com/thesysdev/openui",
-          "description_en": "The Open Standard for Generative UI",
-          "language": "TypeScript",
-          "stars_total": 17829,
-          "stars_today": 969,
-          "description_zh": "生成式 UI 的开放标准"
-        },
-        {
-          "rank": 3,
-          "name": "Niko1221/Strata",
-          "url": "https://github.com/Niko1221/Strata",
-          "description_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-          "language": "C++",
-          "stars_total": 51596,
-          "stars_today": 787,
-          "description_zh": "在任何消费级硬件上运行大型 AI 模型：Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
-        },
-        {
-          "rank": 4,
           "name": "VoltAgent/awesome-design-md",
           "url": "https://github.com/VoltAgent/awesome-design-md",
           "description_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
           "language": "",
-          "stars_total": 134218,
-          "stars_today": 687,
+          "stars_total": 134756,
+          "stars_today": 1682,
           "description_zh": "热门品牌设计系统 DESIGN.md 文件分析合集。将其放入你的项目，让编码智能体生成匹配的 UI。"
+        },
+        {
+          "rank": 2,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars_total": 340451,
+          "stars_today": 1117,
+          "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
+        },
+        {
+          "rank": 3,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description_en": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars_total": 18178,
+          "stars_today": 969,
+          "description_zh": "生成式 UI 的开放标准"
+        },
+        {
+          "rank": 4,
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "description_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "stars_total": 51961,
+          "stars_today": 787,
+          "description_zh": "在任何消费级硬件上运行大型 AI 模型：Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
         },
         {
           "rank": 5,
@@ -50,7 +50,7 @@
           "url": "https://github.com/Infisical/infisical",
           "description_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
           "language": "TypeScript",
-          "stars_total": 31703,
+          "stars_total": 31943,
           "stars_today": 513,
           "description_zh": "Infisical 是用于保护密钥、证书、访问权限和 AI 智能体的开源平台。"
         },
@@ -60,7 +60,7 @@
           "url": "https://github.com/Alishahryar1/free-claude-code",
           "description_en": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
           "language": "Python",
-          "stars_total": 76968,
+          "stars_total": 77240,
           "stars_today": 388,
           "description_zh": "从终端、应用、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及另外 6 种 harness）（13 亿+ 免费 token），现在还支持通过浏览器原生会话（多 harness + 多模型）在浏览器中使用，类似 OpenClaw（支持语音 + 符合服务条款）"
         },
@@ -70,7 +70,7 @@
           "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
           "description_en": "Chrome DevTools for coding agents",
           "language": "TypeScript",
-          "stars_total": 60838,
+          "stars_total": 60966,
           "stars_today": 346,
           "description_zh": "面向编码智能体的 Chrome DevTools"
         },
@@ -80,7 +80,7 @@
           "url": "https://github.com/bitcoin/bitcoin",
           "description_en": "Bitcoin Core integration/staging tree",
           "language": "C++",
-          "stars_total": 91207,
+          "stars_total": 91298,
           "stars_today": 309,
           "description_zh": "比特币核心集成/暂存树"
         },
@@ -90,7 +90,7 @@
           "url": "https://github.com/cursor/plugins",
           "description_en": "Cursor plugin specification and official plugins",
           "language": "TypeScript",
-          "stars_total": 21806,
+          "stars_total": 21889,
           "stars_today": 276,
           "description_zh": "Cursor 插件规范和官方插件"
         },
@@ -100,7 +100,7 @@
           "url": "https://github.com/unslothai/unsloth",
           "description_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
           "language": "Python",
-          "stars_total": 81013,
+          "stars_total": 81190,
           "stars_today": 175,
           "description_zh": "用于运行和训练 LLM 及扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
         },
@@ -110,7 +110,7 @@
           "url": "https://github.com/ggml-org/llama.cpp",
           "description_en": "LLM inference in C/C++",
           "language": "C++",
-          "stars_total": 137463,
+          "stars_total": 137618,
           "stars_today": 169,
           "description_zh": "使用 C/C++ 进行 LLM 推理"
         },
@@ -120,7 +120,7 @@
           "url": "https://github.com/ArnasDon/wacrm",
           "description_en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
           "language": "TypeScript",
-          "stars_total": 3120,
+          "stars_total": 3253,
           "stars_today": 156,
           "description_zh": "面向 WhatsApp 的可自托管 CRM 模板——共享收件箱、联系人、销售管道、广播和无代码自动化。Fork 它、打造品牌、自行托管。"
         },
@@ -130,7 +130,7 @@
           "url": "https://github.com/jundot/omlx",
           "description_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
           "language": "Python",
-          "stars_total": 24348,
+          "stars_total": 24467,
           "stars_today": 75,
           "description_zh": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 缓存——可从 macOS 菜单栏进行管理"
         },
@@ -140,7 +140,7 @@
           "url": "https://github.com/figma/mcp-server-guide",
           "description_en": "A guide on how to use the Figma MCP server",
           "language": "Python",
-          "stars_total": 2317,
+          "stars_total": 2386,
           "stars_today": 36,
           "description_zh": "关于如何使用 Figma MCP 服务器的指南"
         }
