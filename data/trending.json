@@ -1,6 +1,152 @@
 {
   "days": [
     {
+      "date": "2026-12-06",
+      "summary_zh": "今日热榜聚焦本地LLM推理与开源工具：llama.cpp、unsloth、omlx等推动消费级硬件运行大模型，另有密钥安全、生成式UI标准及免费编码代理等亮点。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": "",
+          "stars_total": 135020,
+          "stars_today": 1600,
+          "description_zh": "热门品牌设计系统分析的 DESIGN.md 文件集合。将其放入你的项目，让编码智能体生成匹配的 UI。"
+        },
+        {
+          "rank": 2,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars_total": 340620,
+          "stars_today": 1125,
+          "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
+        },
+        {
+          "rank": 3,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description_en": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars_total": 18394,
+          "stars_today": 964,
+          "description_zh": "生成式 UI 的开放标准"
+        },
+        {
+          "rank": 4,
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "description_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "stars_total": 52189,
+          "stars_today": 804,
+          "description_zh": "在任何消费级硬件上运行大型 AI 模型：Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
+        },
+        {
+          "rank": 5,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars_total": 32073,
+          "stars_today": 499,
+          "description_zh": "Infisical 是一个开源平台，用于保护密钥、证书、访问权限和 AI 智能体。"
+        },
+        {
+          "rank": 6,
+          "name": "Alishahryar1/free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "description_en": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "language": "Python",
+          "stars_total": 77424,
+          "stars_today": 397,
+          "description_zh": "从你的终端、应用、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 种工具），享有 13 亿+ 免费 token，现在还支持通过浏览器原生会话在浏览器中使用（多工具 + 多模型），类似 OpenClaw（支持语音且符合服务条款）"
+        },
+        {
+          "rank": 7,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description_en": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars_total": 61053,
+          "stars_today": 345,
+          "description_zh": "面向编码智能体的 Chrome DevTools"
+        },
+        {
+          "rank": 8,
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description_en": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars_total": 91343,
+          "stars_today": 307,
+          "description_zh": "Bitcoin Core 集成/暂存树"
+        },
+        {
+          "rank": 9,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description_en": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars_total": 21947,
+          "stars_today": 274,
+          "description_zh": "Cursor 插件规范和官方插件"
+        },
+        {
+          "rank": 10,
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "stars_total": 81293,
+          "stars_today": 181,
+          "description_zh": "用于运行和训练 LLM 及扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
+        },
+        {
+          "rank": 11,
+          "name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "description_en": "LLM inference in C/C++",
+          "language": "C++",
+          "stars_total": 137700,
+          "stars_today": 173,
+          "description_zh": "使用 C/C++ 进行 LLM 推理"
+        },
+        {
+          "rank": 12,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description_en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars_total": 3312,
+          "stars_today": 167,
+          "description_zh": "可自托管的 WhatsApp CRM 模板——共享收件箱、联系人、销售管道、广播和无代码自动化。Fork 它、打上你的品牌、托管它。"
+        },
+        {
+          "rank": 13,
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "stars_total": 24528,
+          "stars_today": 81,
+          "description_zh": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 缓存——可通过 macOS 菜单栏进行管理"
+        },
+        {
+          "rank": 14,
+          "name": "figma/mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "description_en": "A guide on how to use the Figma MCP server",
+          "language": "Python",
+          "stars_total": 2428,
+          "stars_today": 14,
+          "description_zh": "关于如何使用 Figma MCP 服务器的指南"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "summary_zh": "今日热榜聚焦LLM本地推理与部署：llama.cpp、omlx、Strata等支持多硬件运行大模型，unsloth提供训练UI；另有密钥安全平台Infisical、生成式UI标准及免费Claude Code工具。",
       "projects": [
@@ -4391,192 +4537,6 @@
           "stars_total": 518,
           "stars_today": 125,
           "description_zh": "NVIDIA Kubernetes Engine（NVKE）。一个用于裸金属 GPU Kubernetes 的管理平面。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "summary_zh": "今日GitHub热榜聚焦高性能编辑器Zed、AI语义推理框架Auto Ontology，以及Rust、React、Angular等主流开发框架与监控工具。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "cloudflare/security-audit-skill",
-          "url": "https://github.com/cloudflare/security-audit-skill",
-          "description_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "language": "JavaScript",
-          "stars_total": 63838,
-          "stars_today": 2524,
-          "description_zh": "一种编码代理技能，用于多阶段安全审计，并提供经过独立验证的机器可读发现结果"
-        },
-        {
-          "rank": 2,
-          "name": "mattpocock/skills",
-          "url": "https://github.com/mattpocock/skills",
-          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
-          "language": "Shell",
-          "stars_total": 316646,
-          "stars_today": 2058,
-          "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
-        },
-        {
-          "rank": 3,
-          "name": "NVIDIA/auto-ontology",
-          "url": "https://github.com/NVIDIA/auto-ontology",
-          "description_en": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-          "language": "Python",
-          "stars_total": 8922,
-          "stars_today": 2005,
-          "description_zh": "Auto Ontology 是一个 Python 框架，用于在数据之上构建基于图的语义推理层。它为 LLM 和智能体工作流实现确定性查询生成、更好的上下文检索以及更具可解释性的 AI。"
-        },
-        {
-          "rank": 4,
-          "name": "google/skills",
-          "url": "https://github.com/google/skills",
-          "description_en": "Agent Skills for Google products and technologies",
-          "language": "Python",
-          "stars_total": 22806,
-          "stars_today": 532,
-          "description_zh": "面向 Google 产品和技术的智能体技能"
-        },
-        {
-          "rank": 5,
-          "name": "lz4/lz4",
-          "url": "https://github.com/lz4/lz4",
-          "description_en": "Extremely Fast Compression algorithm",
-          "language": "C",
-          "stars_total": 12635,
-          "stars_today": 313,
-          "description_zh": "极速压缩算法"
-        },
-        {
-          "rank": 6,
-          "name": "microsoft/vscode",
-          "url": "https://github.com/microsoft/vscode",
-          "description_en": "Visual Studio Code",
-          "language": "TypeScript",
-          "stars_total": 195000,
-          "stars_today": 295,
-          "description_zh": "Visual Studio Code"
-        },
-        {
-          "rank": 7,
-          "name": "zed-industries/zed",
-          "url": "https://github.com/zed-industries/zed",
-          "description_en": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-          "language": "Rust",
-          "stars_total": 93556,
-          "stars_today": 292,
-          "description_zh": "以思维的速度编写代码——Zed 是一款高性能、多人协作的代码编辑器，由 Atom 和 Tree-sitter 的创造者打造。"
-        },
-        {
-          "rank": 8,
-          "name": "react/react",
-          "url": "https://github.com/react/react",
-          "description_en": "The library for web and native user interfaces.",
-          "language": "JavaScript",
-          "stars_total": 252231,
-          "stars_today": 244,
-          "description_zh": "用于构建 Web 和原生用户界面的库。"
-        },
-        {
-          "rank": 9,
-          "name": "astral-sh/ruff",
-          "url": "https://github.com/astral-sh/ruff",
-          "description_en": "An extremely fast Python linter and code formatter, written in Rust.",
-          "language": "Rust",
-          "stars_total": 50657,
-          "stars_today": 213,
-          "description_zh": "一个用 Rust 编写的极快的 Python linter 和代码格式化工具。"
-        },
-        {
-          "rank": 10,
-          "name": "rust-lang/rust",
-          "url": "https://github.com/rust-lang/rust",
-          "description_en": "Empowering everyone to build reliable and efficient software.",
-          "language": "Rust",
-          "stars_total": 121402,
-          "stars_today": 186,
-          "description_zh": "赋能每个人构建可靠且高效的软件。"
-        },
-        {
-          "rank": 11,
-          "name": "nushell/nushell",
-          "url": "https://github.com/nushell/nushell",
-          "description_en": "A new type of shell",
-          "language": "Rust",
-          "stars_total": 40956,
-          "stars_today": 177,
-          "description_zh": "一种新型的 shell"
-        },
-        {
-          "rank": 12,
-          "name": "rails/rails",
-          "url": "https://github.com/rails/rails",
-          "description_en": "Ruby on Rails",
-          "language": "Ruby",
-          "stars_total": 59002,
-          "stars_today": 152,
-          "description_zh": "Ruby on Rails"
-        },
-        {
-          "rank": 13,
-          "name": "prometheus/prometheus",
-          "url": "https://github.com/prometheus/prometheus",
-          "description_en": "The Prometheus monitoring system and time series database.",
-          "language": "Go",
-          "stars_total": 67145,
-          "stars_today": 140,
-          "description_zh": "Prometheus 监控系统和时间序列数据库。"
-        },
-        {
-          "rank": 14,
-          "name": "angular/angular",
-          "url": "https://github.com/angular/angular",
-          "description_en": "Deliver web apps with confidence 🚀",
-          "language": "TypeScript",
-          "stars_total": 101321,
-          "stars_today": 128,
-          "description_zh": "自信地交付 Web 应用 🚀"
-        },
-        {
-          "rank": 15,
-          "name": "etcd-io/etcd",
-          "url": "https://github.com/etcd-io/etcd",
-          "description_en": "Distributed reliable key-value store for the most critical data of a distributed system",
-          "language": "Go",
-          "stars_total": 52593,
-          "stars_today": 123,
-          "description_zh": "为分布式系统最关键数据提供的分布式可靠键值存储"
-        },
-        {
-          "rank": 16,
-          "name": "symfony/symfony",
-          "url": "https://github.com/symfony/symfony",
-          "description_en": "The Symfony PHP framework",
-          "language": "PHP",
-          "stars_total": 31404,
-          "stars_today": 89,
-          "description_zh": "Symfony PHP 框架"
-        },
-        {
-          "rank": 17,
-          "name": "mpv-player/mpv",
-          "url": "https://github.com/mpv-player/mpv",
-          "description_en": "🎥 Command line media player",
-          "language": "C",
-          "stars_total": 37864,
-          "stars_today": 36,
-          "description_zh": "🎥 命令行媒体播放器"
-        },
-        {
-          "rank": 18,
-          "name": "openssl/openssl",
-          "url": "https://github.com/openssl/openssl",
-          "description_en": "General purpose TLS and crypto library",
-          "language": "C",
-          "stars_total": 31275,
-          "stars_today": 24,
-          "description_zh": "通用 TLS 和加密库"
         }
       ]
     }
