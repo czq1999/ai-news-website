@@ -6,123 +6,163 @@
       "projects": [
         {
           "rank": 1,
-          "name": "RinDig/icm-architect",
-          "url": "https://github.com/RinDig/icm-architect",
-          "description_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-          "language": "Python",
-          "stars_total": 7551,
-          "stars_today": 2723,
-          "description_zh": "智能体技能：将任何流程、想法或问题设计为 ICM 工作区（以文件夹结构作为智能体架构），或将现有文件夹重构为这样的工作区"
-        },
-        {
-          "rank": 2,
           "name": "Niko1221/Strata",
           "url": "https://github.com/Niko1221/Strata",
           "description_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
           "language": "C++",
-          "stars_total": 54526,
-          "stars_today": 1170,
+          "stars_total": 55852,
+          "stars_today": 2847,
           "description_zh": "在任何消费级硬件上运行大型 AI 模型：Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "name": "thesysdev/openui",
           "url": "https://github.com/thesysdev/openui",
           "description_en": "The Open Standard for Generative UI",
           "language": "TypeScript",
-          "stars_total": 19570,
-          "stars_today": 1056,
+          "stars_total": 20338,
+          "stars_today": 1306,
           "description_zh": "生成式 UI 的开放标准"
         },
         {
+          "rank": 3,
+          "name": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "description_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+          "language": "Python",
+          "stars_total": 8377,
+          "stars_today": 1292,
+          "description_zh": "智能体技能：将任何流程、想法或问题设计为 ICM 工作区（以文件夹结构作为智能体架构），或将现有文件夹重构为这样的工作区"
+        },
+        {
           "rank": 4,
-          "name": "Infisical/infisical",
-          "url": "https://github.com/Infisical/infisical",
-          "description_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-          "language": "TypeScript",
-          "stars_total": 32693,
-          "stars_today": 702,
-          "description_zh": "Infisical 是用于保护密钥、证书、访问权限和 AI 智能体的开源平台。"
-        },
-        {
-          "rank": 5,
-          "name": "unslothai/unsloth",
-          "url": "https://github.com/unslothai/unsloth",
-          "description_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-          "language": "Python",
-          "stars_total": 81765,
-          "stars_today": 476,
-          "description_zh": "用于运行和训练 LLM 及扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
-        },
-        {
-          "rank": 6,
-          "name": "andrewyng/openworker",
-          "url": "https://github.com/andrewyng/openworker",
-          "description_en": "",
-          "language": "Python",
-          "stars_total": 21541,
-          "stars_today": 427,
+          "name": "lukasz-madon/awesome-remote-job",
+          "url": "https://github.com/lukasz-madon/awesome-remote-job",
+          "description_en": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+          "language": "",
+          "stars_total": 53978,
+          "stars_today": 1076,
           "description_zh": ""
         },
         {
-          "rank": 7,
-          "name": "ChromeDevTools/chrome-devtools-mcp",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-          "description_en": "Chrome DevTools for coding agents",
-          "language": "TypeScript",
-          "stars_total": 61439,
-          "stars_today": 405,
-          "description_zh": "面向编码智能体的 Chrome DevTools"
+          "rank": 5,
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars_total": 11479,
+          "stars_today": 1026,
+          "description_zh": ""
         },
         {
-          "rank": 8,
-          "name": "ArnasDon/wacrm",
-          "url": "https://github.com/ArnasDon/wacrm",
-          "description_en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-          "language": "TypeScript",
-          "stars_total": 3658,
-          "stars_today": 357,
-          "description_zh": "面向 WhatsApp 的可自托管 CRM 模板——共享收件箱、联系人、销售管道、广播和无代码自动化。分叉它、打造品牌、自行托管。"
-        },
-        {
-          "rank": 9,
-          "name": "jundot/omlx",
-          "url": "https://github.com/jundot/omlx",
-          "description_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-          "language": "Python",
-          "stars_total": 24817,
-          "stars_today": 306,
-          "description_zh": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 缓存——可从 macOS 菜单栏管理"
-        },
-        {
-          "rank": 10,
-          "name": "jesdga95/basalt",
-          "url": "https://github.com/jesdga95/basalt",
-          "description_en": "Local inference engine optimized for NVIDIA Blackwell",
-          "language": "C++",
-          "stars_total": 3548,
-          "stars_today": 304,
-          "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
-        },
-        {
-          "rank": 11,
-          "name": "bitcoin/bitcoin",
-          "url": "https://github.com/bitcoin/bitcoin",
-          "description_en": "Bitcoin Core integration/staging tree",
-          "language": "C++",
-          "stars_total": 91808,
-          "stars_today": 276,
-          "description_zh": "Bitcoin Core 集成/暂存树"
-        },
-        {
-          "rank": 12,
+          "rank": 6,
           "name": "BitterSecurity/Decepticon",
           "url": "https://github.com/BitterSecurity/Decepticon",
           "description_en": "Autonomous Hacking Agent for Red Team",
           "language": "Python",
-          "stars_total": 7967,
-          "stars_today": 73,
+          "stars_total": 8381,
+          "stars_today": 751,
           "description_zh": "面向红队的自主黑客智能体"
+        },
+        {
+          "rank": 7,
+          "name": "tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "description_en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+          "language": "JavaScript",
+          "stars_total": 105173,
+          "stars_today": 713,
+          "description_zh": ""
+        },
+        {
+          "rank": 8,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars_total": 32966,
+          "stars_today": 582,
+          "description_zh": "Infisical 是用于保护密钥、证书、访问权限和 AI 智能体的开源平台。"
+        },
+        {
+          "rank": 9,
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description_en": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars_total": 92017,
+          "stars_today": 573,
+          "description_zh": "Bitcoin Core 集成/暂存树"
+        },
+        {
+          "rank": 10,
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "stars_total": 82011,
+          "stars_today": 483,
+          "description_zh": "用于运行和训练 LLM 及扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
+        },
+        {
+          "rank": 11,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description_en": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars_total": 61691,
+          "stars_today": 432,
+          "description_zh": "面向编码智能体的 Chrome DevTools"
+        },
+        {
+          "rank": 12,
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "stars_total": 24968,
+          "stars_today": 305,
+          "description_zh": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 缓存——可从 macOS 菜单栏管理"
+        },
+        {
+          "rank": 13,
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description_en": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "stars_total": 3918,
+          "stars_today": 304,
+          "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
+        },
+        {
+          "rank": 14,
+          "name": "flectar/mail",
+          "url": "https://github.com/flectar/mail",
+          "description_en": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+          "language": "Rust",
+          "stars_total": 2768,
+          "stars_today": 268,
+          "description_zh": ""
+        },
+        {
+          "rank": 15,
+          "name": "avelino/awesome-go",
+          "url": "https://github.com/avelino/awesome-go",
+          "description_en": "A curated list of awesome Go frameworks, libraries and software",
+          "language": "Go",
+          "stars_total": 198094,
+          "stars_today": 210,
+          "description_zh": ""
+        },
+        {
+          "rank": 16,
+          "name": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "description_en": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "language": "JavaScript",
+          "stars_total": 32081,
+          "stars_today": 138,
+          "description_zh": ""
         }
       ]
     },
