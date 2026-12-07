@@ -1,6 +1,132 @@
 {
   "days": [
     {
+      "date": "2026-12-07",
+      "summary_zh": "今日GitHub热榜聚焦本地AI推理与智能体工具：Strata、omlx等实现消费级硬件一键部署大模型，unsloth提供本地训练UI，Chrome DevTools与openui推动智能体开发标准化。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "description_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+          "language": "Python",
+          "stars_total": 7551,
+          "stars_today": 2723,
+          "description_zh": "智能体技能：将任何流程、想法或问题设计为 ICM 工作区（以文件夹结构作为智能体架构），或将现有文件夹重构为这样的工作区"
+        },
+        {
+          "rank": 2,
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "description_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "stars_total": 54526,
+          "stars_today": 1170,
+          "description_zh": "在任何消费级硬件上运行大型 AI 模型：Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
+        },
+        {
+          "rank": 3,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description_en": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars_total": 19570,
+          "stars_today": 1056,
+          "description_zh": "生成式 UI 的开放标准"
+        },
+        {
+          "rank": 4,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars_total": 32693,
+          "stars_today": 702,
+          "description_zh": "Infisical 是用于保护密钥、证书、访问权限和 AI 智能体的开源平台。"
+        },
+        {
+          "rank": 5,
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "stars_total": 81765,
+          "stars_today": 476,
+          "description_zh": "用于运行和训练 LLM 及扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
+        },
+        {
+          "rank": 6,
+          "name": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "description_en": "",
+          "language": "Python",
+          "stars_total": 21541,
+          "stars_today": 427,
+          "description_zh": ""
+        },
+        {
+          "rank": 7,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description_en": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars_total": 61439,
+          "stars_today": 405,
+          "description_zh": "面向编码智能体的 Chrome DevTools"
+        },
+        {
+          "rank": 8,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description_en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars_total": 3658,
+          "stars_today": 357,
+          "description_zh": "面向 WhatsApp 的可自托管 CRM 模板——共享收件箱、联系人、销售管道、广播和无代码自动化。分叉它、打造品牌、自行托管。"
+        },
+        {
+          "rank": 9,
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "stars_total": 24817,
+          "stars_today": 306,
+          "description_zh": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 缓存——可从 macOS 菜单栏管理"
+        },
+        {
+          "rank": 10,
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description_en": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "stars_total": 3548,
+          "stars_today": 304,
+          "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
+        },
+        {
+          "rank": 11,
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description_en": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars_total": 91808,
+          "stars_today": 276,
+          "description_zh": "Bitcoin Core 集成/暂存树"
+        },
+        {
+          "rank": 12,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description_en": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars_total": 7967,
+          "stars_today": 73,
+          "description_zh": "面向红队的自主黑客智能体"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "summary_zh": "今日趋势聚焦本地AI推理与智能体工具：Strata、omlx等实现消费级硬件一键部署大模型，unsloth提供本地训练UI，Chrome DevTools与openui推动智能体开发标准化。",
       "projects": [
@@ -4361,162 +4487,6 @@
           "stars_total": 16343,
           "stars_today": 26,
           "description_zh": "带接触的多关节动力学。一个通用物理模拟器。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "summary_zh": "今日GitHub热榜聚焦AI智能体生态：Agent Skills技能库集中涌现，涵盖浏览器自动化、安全审计等；另有设计系统与开源机器人项目亮眼。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "cloudflare/security-audit-skill",
-          "url": "https://github.com/cloudflare/security-audit-skill",
-          "description_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "language": "JavaScript",
-          "stars_total": 65504,
-          "stars_today": 2088,
-          "description_zh": "一种编码智能体技能，用于执行多阶段安全审计，并提供经过独立验证、机器可读的发现结果"
-        },
-        {
-          "rank": 2,
-          "name": "milind-soni/OpenMausBot",
-          "url": "https://github.com/milind-soni/OpenMausBot",
-          "description_en": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-          "language": "TypeScript",
-          "stars_total": 16854,
-          "stars_today": 1986,
-          "description_zh": "开源 Grok Bot 替代方案，配备可供机器人使用的虚拟机"
-        },
-        {
-          "rank": 3,
-          "name": "sherlock-project/sherlock",
-          "url": "https://github.com/sherlock-project/sherlock",
-          "description_en": "Hunt down social media accounts by username across social networks",
-          "language": "Python",
-          "stars_total": 100273,
-          "stars_today": 1819,
-          "description_zh": "通过用户名在各大社交网络中追踪社交媒体账号"
-        },
-        {
-          "rank": 4,
-          "name": "zed-industries/zed",
-          "url": "https://github.com/zed-industries/zed",
-          "description_en": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-          "language": "Rust",
-          "stars_total": 94226,
-          "stars_today": 1119,
-          "description_zh": "以思维的速度编写代码——Zed 是一款高性能、多人协作的代码编辑器，由 Atom 和 Tree-sitter 的创造者打造。"
-        },
-        {
-          "rank": 5,
-          "name": "mattpocock/skills",
-          "url": "https://github.com/mattpocock/skills",
-          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
-          "language": "Shell",
-          "stars_total": 317579,
-          "stars_today": 1111,
-          "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
-        },
-        {
-          "rank": 6,
-          "name": "google/skills",
-          "url": "https://github.com/google/skills",
-          "description_en": "Agent Skills for Google products and technologies",
-          "language": "Python",
-          "stars_total": 23312,
-          "stars_today": 449,
-          "description_zh": "面向 Google 产品和技术的智能体技能"
-        },
-        {
-          "rank": 7,
-          "name": "anthropics/skills",
-          "url": "https://github.com/anthropics/skills",
-          "description_en": "Public repository for Agent Skills",
-          "language": "Python",
-          "stars_total": 188685,
-          "stars_today": 386,
-          "description_zh": "Agent Skills 的公开仓库"
-        },
-        {
-          "rank": 8,
-          "name": "astral-sh/ruff",
-          "url": "https://github.com/astral-sh/ruff",
-          "description_en": "An extremely fast Python linter and code formatter, written in Rust.",
-          "language": "Rust",
-          "stars_total": 50941,
-          "stars_today": 350,
-          "description_zh": "一个用 Rust 编写的极快的 Python linter 和代码格式化工具。"
-        },
-        {
-          "rank": 9,
-          "name": "prometheus/prometheus",
-          "url": "https://github.com/prometheus/prometheus",
-          "description_en": "The Prometheus monitoring system and time series database.",
-          "language": "Go",
-          "stars_total": 67411,
-          "stars_today": 325,
-          "description_zh": "Prometheus 监控系统和时间序列数据库。"
-        },
-        {
-          "rank": 10,
-          "name": "meta/astryx",
-          "url": "https://github.com/meta/astryx",
-          "description_en": "An open source design system that's fully customizable and agent ready",
-          "language": "TypeScript",
-          "stars_total": 14385,
-          "stars_today": 185,
-          "description_zh": "一个完全可定制且面向智能体的开源设计系统"
-        },
-        {
-          "rank": 11,
-          "name": "ranxianglei/billion-context",
-          "url": "https://github.com/ranxianglei/billion-context",
-          "description_en": "A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need",
-          "language": "TypeScript",
-          "stars_total": 4566,
-          "stars_today": 185,
-          "description_zh": "一个上下文压缩插件，支持长达数月的单次会话（数十亿 token）、小上下文窗口（100K 上下文即可）以及 token 节省（token 减少 5 倍）。上下文压缩插件，月级长会话，兼顾小窗口（100k 上下文足矣）省 token（省 5 倍 token）。billion-context is all you need"
-        },
-        {
-          "rank": 12,
-          "name": "mbillow/localthings",
-          "url": "https://github.com/mbillow/localthings",
-          "description_en": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
-          "language": "Python",
-          "stars_total": 1028,
-          "stars_today": 184,
-          "description_zh": "通过家庭网络从 Home Assistant 控制你的三星家电，无需云账户。"
-        },
-        {
-          "rank": 13,
-          "name": "tailwindlabs/tailwindcss",
-          "url": "https://github.com/tailwindlabs/tailwindcss",
-          "description_en": "A utility-first CSS framework for rapid UI development.",
-          "language": "TypeScript",
-          "stars_total": 98405,
-          "stars_today": 181,
-          "description_zh": "一个实用优先的 CSS 框架，用于快速 UI 开发。"
-        },
-        {
-          "rank": 14,
-          "name": "vercel-labs/agent-browser",
-          "url": "https://github.com/vercel-labs/agent-browser",
-          "description_en": "Browser automation CLI for AI agents",
-          "language": "Rust",
-          "stars_total": 46740,
-          "stars_today": 180,
-          "description_zh": "面向 AI 智能体的浏览器自动化命令行工具"
-        },
-        {
-          "rank": 15,
-          "name": "dsx-ai-factory/nvke",
-          "url": "https://github.com/dsx-ai-factory/nvke",
-          "description_en": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
-          "language": "Go",
-          "stars_total": 518,
-          "stars_today": 125,
-          "description_zh": "NVIDIA Kubernetes Engine（NVKE）。一个用于裸金属 GPU Kubernetes 的管理平面。"
         }
       ]
     }
