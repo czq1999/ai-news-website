@@ -1,6 +1,132 @@
 {
   "days": [
     {
+      "date": "2026-12-10",
+      "summary_zh": "今日热榜聚焦AI智能体生态：多平台机器人开发、本地推理引擎、Agent记忆与技能库，以及AI副业指南和Rust GPU界面框架。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "description_en": "Hindsight: Agent Memory That Learns",
+          "language": "Python",
+          "stars_total": 69042,
+          "stars_today": 2236,
+          "description_zh": "Hindsight：会学习的智能体记忆"
+        },
+        {
+          "rank": 2,
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars_total": 15715,
+          "stars_today": 1750,
+          "description_zh": "开源推理引擎，可将模型分布到你的 GPU、内存和 SSD 上，使其能在日常 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel，或仅使用 CPU。"
+        },
+        {
+          "rank": 3,
+          "name": "XiaomingX/ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "description_en": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "language": "CSS",
+          "stars_total": 10510,
+          "stars_today": 1193,
+          "description_zh": "AI 副业赚钱大集合，教你如何利用 AI 做一些副业项目，赚取更多额外收益。AI 副业赚钱终极指南：学习如何利用 AI 开展一些有趣的副业，赚取额外收入。查看英文版以获取更多见解。"
+        },
+        {
+          "rank": 4,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description_en": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars_total": 6832,
+          "stars_today": 1094,
+          "description_zh": "面向桌面的全能本地 AI 工作室：在一个免费开源应用中集聊天、图像和视频生成以及编码智能体于一体。支持 Windows 和 Linux。无需 Docker、无需终端、无需云服务。"
+        },
+        {
+          "rank": 5,
+          "name": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "description_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+          "language": "Rust",
+          "stars_total": 4011,
+          "stars_today": 918,
+          "description_zh": "一个 GPU 加速的开源 Rust UI 框架，结合了即时模式和保留模式。🚀"
+        },
+        {
+          "rank": 6,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description_en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "stars_total": 21124,
+          "stars_today": 845,
+          "description_zh": "生产级智能体 IM 机器人构建平台 - 生产级多平台智能机器人开发平台 / 工作流、Agent、知识库编排、插件系统 / 支持 Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 等平台的机器人，例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+        },
+        {
+          "rank": 7,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars_total": 35650,
+          "stars_today": 438,
+          "description_zh": "免费的本地插件，可将工具输出隔离在编码智能体的上下文窗口之外。提供沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 种智能体。零遥测。"
+        },
+        {
+          "rank": 8,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description_en": "The agent that grows with you",
+          "language": "Python",
+          "stars_total": 269875,
+          "stars_today": 376,
+          "description_zh": "与你共同成长的智能体"
+        },
+        {
+          "rank": 9,
+          "name": "elastic/elasticsearch",
+          "url": "https://github.com/elastic/elasticsearch",
+          "description_en": "Free and Open Source, Distributed, RESTful Search Engine",
+          "language": "Java",
+          "stars_total": 79337,
+          "stars_today": 233,
+          "description_zh": "免费开源的分布式 RESTful 搜索引擎"
+        },
+        {
+          "rank": 10,
+          "name": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "description_en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "language": "TypeScript",
+          "stars_total": 2794,
+          "stars_today": 200,
+          "description_zh": "MiniMax Code：在成本和注意力约束下交付智能"
+        },
+        {
+          "rank": 11,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars_total": 91981,
+          "stars_today": 104,
+          "description_zh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地缘政治、冲突、航运咽喉要道、市场和国家风险。"
+        },
+        {
+          "rank": 12,
+          "name": "forcedotcom/sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "description_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+          "language": "Python",
+          "stars_total": 1236,
+          "stars_today": 4,
+          "description_zh": "Salesforce 精心策划的用于构建应用程序的智能体技能集合。针对 Agentforce Vibes 优化，兼容所有 AI 工具。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "summary_zh": "今日GitHub热榜聚焦AI智能体与本地化部署：开源推理引擎让大模型跑在普通电脑上，智能体记忆、多智能体编排及上下文优化工具涌现，本地AI工作室与多平台机器人开发平台受关注。",
       "projects": [
@@ -4441,122 +4567,6 @@
           "stars_total": 11867,
           "stars_today": 184,
           "description_zh": "面向所有人（由所有人打造）的个人理财应用"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "summary_zh": "今日趋势聚焦AI智能体生态：Agent技能库、浏览器自动化、设计系统与Claude快速上手项目亮眼，另有WiFi感知、股票分析与智能家居自动化。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "sherlock-project/sherlock",
-          "url": "https://github.com/sherlock-project/sherlock",
-          "description_en": "Hunt down social media accounts by username across social networks",
-          "language": "Python",
-          "stars_total": 106232,
-          "stars_today": 4294,
-          "description_zh": "通过用户名在各大社交网络中追踪社交媒体账号"
-        },
-        {
-          "rank": 2,
-          "name": "meta/astryx",
-          "url": "https://github.com/meta/astryx",
-          "description_en": "An open source design system that's fully customizable and agent ready",
-          "language": "TypeScript",
-          "stars_total": 18762,
-          "stars_today": 3324,
-          "description_zh": "一个完全可定制且面向代理的开源设计系统"
-        },
-        {
-          "rank": 3,
-          "name": "milind-soni/OpenMausBot",
-          "url": "https://github.com/milind-soni/OpenMausBot",
-          "description_en": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-          "language": "TypeScript",
-          "stars_total": 19321,
-          "stars_today": 1589,
-          "description_zh": "开源Grok Bot替代方案，配备可供机器人使用的虚拟机"
-        },
-        {
-          "rank": 4,
-          "name": "anthropics/skills",
-          "url": "https://github.com/anthropics/skills",
-          "description_en": "Public repository for Agent Skills",
-          "language": "Python",
-          "stars_total": 190361,
-          "stars_today": 1052,
-          "description_zh": "Agent Skills的公共仓库"
-        },
-        {
-          "rank": 5,
-          "name": "vercel-labs/agent-browser",
-          "url": "https://github.com/vercel-labs/agent-browser",
-          "description_en": "Browser automation CLI for AI agents",
-          "language": "Rust",
-          "stars_total": 48205,
-          "stars_today": 914,
-          "description_zh": "面向AI代理的浏览器自动化CLI"
-        },
-        {
-          "rank": 6,
-          "name": "google-deepmind/mujoco",
-          "url": "https://github.com/google-deepmind/mujoco",
-          "description_en": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
-          "language": "C++",
-          "stars_total": 16771,
-          "stars_today": 579,
-          "description_zh": "带接触的多关节动力学。一个通用物理模拟器。"
-        },
-        {
-          "rank": 7,
-          "name": "anthropics/claude-quickstarts",
-          "url": "https://github.com/anthropics/claude-quickstarts",
-          "description_en": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-          "language": "Python",
-          "stars_total": 19808,
-          "stars_today": 560,
-          "description_zh": "一组项目，旨在帮助开发者快速上手使用Claude API构建可部署的应用程序"
-        },
-        {
-          "rank": 8,
-          "name": "ZhuLinsen/daily_stock_analysis",
-          "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-          "description_en": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-          "language": "Python",
-          "stars_total": 68560,
-          "stars_today": 505,
-          "description_zh": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。"
-        },
-        {
-          "rank": 9,
-          "name": "garrytan/gbrain",
-          "url": "https://github.com/garrytan/gbrain",
-          "description_en": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
-          "language": "TypeScript",
-          "stars_total": 31932,
-          "stars_today": 215,
-          "description_zh": "Garry 带有个人主见的 OpenClaw/Hermes Agent 大脑"
-        },
-        {
-          "rank": 10,
-          "name": "ruvnet/RuView",
-          "url": "https://github.com/ruvnet/RuView",
-          "description_en": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-          "language": "Rust",
-          "stars_total": 103223,
-          "stars_today": 203,
-          "description_zh": "π RuView 将普通 WiFi 信号转化为实时空间智能、生命体征监测和存在检测——全程无需任何视频像素。"
-        },
-        {
-          "rank": 11,
-          "name": "homeassistant-ai/ha-mcp",
-          "url": "https://github.com/homeassistant-ai/ha-mcp",
-          "description_en": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
-          "language": "Python",
-          "stars_total": 5638,
-          "stars_today": 31,
-          "description_zh": "使用 Claude、ChatGPT 及其他 AI 助手配置和自动化 Home Assistant。"
         }
       ]
     }
