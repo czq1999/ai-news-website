@@ -1,6 +1,132 @@
 {
   "days": [
     {
+      "date": "2026-12-11",
+      "summary_zh": "今日趋势聚焦AI智能体生态：聊天机器人集成、本地推理引擎、智能体记忆与技能库，以及AI副业指南和Rust GPU界面框架。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "description_en": "Hindsight: Agent Memory That Learns",
+          "language": "Python",
+          "stars_total": 70007,
+          "stars_today": 2235,
+          "description_zh": "Hindsight：会学习的智能体记忆"
+        },
+        {
+          "rank": 2,
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars_total": 16963,
+          "stars_today": 1741,
+          "description_zh": "开源推理引擎，可将模型分布到你的 GPU、内存和 SSD 上，使其能在日常 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel，或仅使用 CPU。"
+        },
+        {
+          "rank": 3,
+          "name": "XiaomingX/ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "description_en": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "language": "CSS",
+          "stars_total": 11606,
+          "stars_today": 1184,
+          "description_zh": "AI 副业赚钱大集合，教你如何利用 AI 做一些副业项目，赚取更多额外收益。利用 AI 副业赚钱终极指南：学习如何借助 AI 开展一些有趣的副业，赚取额外收入。查看英文版了解更多见解。"
+        },
+        {
+          "rank": 4,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description_en": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars_total": 7730,
+          "stars_today": 1102,
+          "description_zh": "面向桌面的全能本地 AI 工作室：集聊天、图像和视频生成以及编码智能体于一体的免费开源应用。支持 Windows 和 Linux。无需 Docker、无需终端、无需云服务。"
+        },
+        {
+          "rank": 5,
+          "name": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "description_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+          "language": "Rust",
+          "stars_total": 4933,
+          "stars_today": 948,
+          "description_zh": "一个 GPU 加速的开源 Rust UI 框架，结合了即时模式和保留模式。🚀"
+        },
+        {
+          "rank": 6,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "stars_total": 22424,
+          "stars_today": 832,
+          "description_zh": "在你的聊天中工作的 AI 智能体 - 让 AI 在对话里干活 / 工作流、Agent、知识库编排、插件系统 / 支持 Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 等平台的机器人，例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+        },
+        {
+          "rank": 7,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars_total": 36034,
+          "stars_today": 438,
+          "description_zh": "免费的本地插件，可将工具输出隔离在编码智能体的上下文窗口之外。提供沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 种智能体。零遥测。"
+        },
+        {
+          "rank": 8,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description_en": "The agent that grows with you",
+          "language": "Python",
+          "stars_total": 270470,
+          "stars_today": 384,
+          "description_zh": "与你共同成长的智能体"
+        },
+        {
+          "rank": 9,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars_total": 92539,
+          "stars_today": 239,
+          "description_zh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地缘政治、冲突、航运咽喉要道、市场和国家风险。"
+        },
+        {
+          "rank": 10,
+          "name": "elastic/elasticsearch",
+          "url": "https://github.com/elastic/elasticsearch",
+          "description_en": "Free and Open Source, Distributed, RESTful Search Engine",
+          "language": "Java",
+          "stars_total": 79478,
+          "stars_today": 238,
+          "description_zh": "免费开源的分布式 RESTful 搜索引擎"
+        },
+        {
+          "rank": 11,
+          "name": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "description_en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "language": "TypeScript",
+          "stars_total": 3148,
+          "stars_today": 201,
+          "description_zh": "MiniMax Code：在成本与注意力约束下交付智能"
+        },
+        {
+          "rank": 12,
+          "name": "forcedotcom/sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "description_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+          "language": "Python",
+          "stars_total": 1419,
+          "stars_today": 6,
+          "description_zh": "Salesforce 精心策划的用于构建应用的智能体技能集合。针对 Agentforce Vibes 优化，兼容所有 AI 工具。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "summary_zh": "今日热榜聚焦AI智能体生态：多平台机器人开发、本地推理引擎、Agent记忆与技能库，以及AI副业指南和Rust GPU界面框架。",
       "projects": [
@@ -4441,132 +4567,6 @@
           "stars_total": 11694,
           "stars_today": 20,
           "description_zh": "OpenAI 的 Codex Security CLI 和 TypeScript SDK，用于发现、验证和修复安全漏洞。npm：https://www.npmjs.com/package/@openai/codex-security"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-10",
-      "summary_zh": "今日GitHub趋势聚焦AI智能体生态：设计系统、技能库、浏览器自动化及Claude快速上手项目涌现，同时涵盖物理仿真、个人理财与Web框架。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "meta/astryx",
-          "url": "https://github.com/meta/astryx",
-          "description_en": "An open source design system that's fully customizable and agent ready",
-          "language": "TypeScript",
-          "stars_total": 22626,
-          "stars_today": 3111,
-          "description_zh": "一个完全可定制且面向智能体设计的开源设计系统"
-        },
-        {
-          "rank": 2,
-          "name": "sherlock-project/sherlock",
-          "url": "https://github.com/sherlock-project/sherlock",
-          "description_en": "Hunt down social media accounts by username across social networks",
-          "language": "Python",
-          "stars_total": 108870,
-          "stars_today": 2387,
-          "description_zh": "通过用户名跨社交网络追踪社交媒体账号"
-        },
-        {
-          "rank": 3,
-          "name": "anthropics/skills",
-          "url": "https://github.com/anthropics/skills",
-          "description_en": "Public repository for Agent Skills",
-          "language": "Python",
-          "stars_total": 192245,
-          "stars_today": 1676,
-          "description_zh": "Agent Skills 的公共仓库"
-        },
-        {
-          "rank": 4,
-          "name": "mattpocock/skills",
-          "url": "https://github.com/mattpocock/skills",
-          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
-          "language": "Shell",
-          "stars_total": 320841,
-          "stars_today": 1223,
-          "description_zh": "面向真正工程师的技能。直接来自我的.agents目录。"
-        },
-        {
-          "rank": 5,
-          "name": "homeassistant-ai/ha-mcp",
-          "url": "https://github.com/homeassistant-ai/ha-mcp",
-          "description_en": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
-          "language": "Python",
-          "stars_total": 6593,
-          "stars_today": 792,
-          "description_zh": "使用 Claude、ChatGPT 及其他 AI 助手配置和自动化 Home Assistant。"
-        },
-        {
-          "rank": 6,
-          "name": "vercel-labs/agent-browser",
-          "url": "https://github.com/vercel-labs/agent-browser",
-          "description_en": "Browser automation CLI for AI agents",
-          "language": "Rust",
-          "stars_total": 49152,
-          "stars_today": 775,
-          "description_zh": "面向 AI 智能体的浏览器自动化命令行工具"
-        },
-        {
-          "rank": 7,
-          "name": "anthropics/claude-quickstarts",
-          "url": "https://github.com/anthropics/claude-quickstarts",
-          "description_en": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-          "language": "Python",
-          "stars_total": 20457,
-          "stars_today": 530,
-          "description_zh": "一系列项目，旨在帮助开发者快速上手使用 Claude API 构建可部署的应用程序"
-        },
-        {
-          "rank": 8,
-          "name": "addyosmani/agent-skills",
-          "url": "https://github.com/addyosmani/agent-skills",
-          "description_en": "Production-grade engineering skills for AI coding agents.",
-          "language": "JavaScript",
-          "stars_total": 115100,
-          "stars_today": 465,
-          "description_zh": "面向AI编码代理的生产级工程技能。"
-        },
-        {
-          "rank": 9,
-          "name": "google-deepmind/mujoco",
-          "url": "https://github.com/google-deepmind/mujoco",
-          "description_en": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
-          "language": "C++",
-          "stars_total": 17319,
-          "stars_today": 453,
-          "description_zh": "带接触的多关节动力学。一个通用物理模拟器。"
-        },
-        {
-          "rank": 10,
-          "name": "ranxianglei/billion-context",
-          "url": "https://github.com/ranxianglei/billion-context",
-          "description_en": "A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need",
-          "language": "TypeScript",
-          "stars_total": 6268,
-          "stars_today": 374,
-          "description_zh": "一个上下文压缩插件，适用于长达数月的单次会话（数十亿token）、小型上下文窗口（100K上下文已足够）以及节省token（token减少5倍）。上下文压缩插件，月级长会话，兼顾小窗口（100k上下文足矣）省token（省5倍token）。billion-context is all you need"
-        },
-        {
-          "rank": 11,
-          "name": "tokio-rs/topcoat",
-          "url": "https://github.com/tokio-rs/topcoat",
-          "description_en": "A batteries-included framework for building web apps",
-          "language": "Rust",
-          "stars_total": 6763,
-          "stars_today": 192,
-          "description_zh": "一个开箱即用的Web应用构建框架"
-        },
-        {
-          "rank": 12,
-          "name": "we-promise/sure",
-          "url": "https://github.com/we-promise/sure",
-          "description_en": "The personal finance app for everyone (by everyone)",
-          "language": "Ruby",
-          "stars_total": 11867,
-          "stars_today": 184,
-          "description_zh": "面向所有人（由所有人打造）的个人理财应用"
         }
       ]
     }
