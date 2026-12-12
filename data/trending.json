@@ -1,6 +1,162 @@
 {
   "days": [
     {
+      "date": "2026-12-12",
+      "summary_zh": "今日趋势聚焦AI代理技能与记忆工具：上下文优化、安全审计、多平台聊天机器人、实时情报面板及离线代理框架。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "stars_total": 23201,
+          "stars_today": 1556,
+          "description_zh": "在你的聊天中工作的 AI 代理 - 让 AI 在对话里干活 / 工作流、Agent、知识库编排、插件系统 / 支持 Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 等平台的机器人，例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+        },
+        {
+          "rank": 2,
+          "name": "XiaomingX/ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "description_en": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "language": "CSS",
+          "stars_total": 12245,
+          "stars_today": 1312,
+          "description_zh": "AI 副业赚钱大集合，教你如何利用 AI 做一些副业项目，赚取更多额外收益。利用 AI 副业赚钱的终极指南：学习如何借助 AI 开展一些酷炫的副业，赚取额外收入。查看英文版以获取更多见解。"
+        },
+        {
+          "rank": 3,
+          "name": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "description_en": "Hindsight: Agent Memory That Learns",
+          "language": "Python",
+          "stars_total": 70929,
+          "stars_today": 1279,
+          "description_zh": "Hindsight：会学习的代理记忆"
+        },
+        {
+          "rank": 4,
+          "name": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "description_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+          "language": "Rust",
+          "stars_total": 5512,
+          "stars_today": 1080,
+          "description_zh": "一个 GPU 加速的开源 Rust UI 框架，结合了即时模式和保留模式。🚀"
+        },
+        {
+          "rank": 5,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars_total": 93044,
+          "stars_today": 675,
+          "description_zh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地缘政治、冲突、航运咽喉要道、市场和国家级风险。"
+        },
+        {
+          "rank": 6,
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "language": "JavaScript",
+          "stars_total": 209566,
+          "stars_today": 643,
+          "description_zh": "让你的 AI 代理像房间里最懒的资深开发者一样思考。最好的代码是你从未写过的代码。"
+        },
+        {
+          "rank": 7,
+          "name": "xtool-org/xtool",
+          "url": "https://github.com/xtool-org/xtool",
+          "description_en": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+          "language": "Swift",
+          "stars_total": 17555,
+          "stars_today": 530,
+          "description_zh": "跨平台 Xcode 替代品。在 Linux、Windows、macOS 上使用 SwiftPM 构建和部署 iOS 应用。"
+        },
+        {
+          "rank": 8,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars_total": 37003,
+          "stars_today": 468,
+          "description_zh": "免费的本地插件，可将工具输出隔离在编码代理的上下文窗口之外。提供沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 种代理。零遥测。"
+        },
+        {
+          "rank": 9,
+          "name": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "description_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+          "language": "JavaScript",
+          "stars_total": 85423,
+          "stars_today": 462,
+          "description_zh": "一个用于多阶段安全审计的编码代理技能，提供经过独立验证、机器可读的发现结果"
+        },
+        {
+          "rank": 10,
+          "name": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "description_en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "language": "TypeScript",
+          "stars_total": 3384,
+          "stars_today": 413,
+          "description_zh": "MiniMax Code：在成本与注意力约束下交付智能"
+        },
+        {
+          "rank": 11,
+          "name": "forcedotcom/sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "description_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+          "language": "Python",
+          "stars_total": 1540,
+          "stars_today": 213,
+          "description_zh": "Salesforce 精心策划的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 优化，兼容所有 AI 工具。"
+        },
+        {
+          "rank": 12,
+          "name": "KKKKhazix/khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "description_en": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+          "language": "Python",
+          "stars_total": 23522,
+          "stars_today": 178,
+          "description_zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — 支持 Claude Code、Codex 及 40+ 代理"
+        },
+        {
+          "rank": 13,
+          "name": "weave-os/router",
+          "url": "https://github.com/weave-os/router",
+          "description_en": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+          "language": "Go",
+          "stars_total": 6067,
+          "stars_today": 33,
+          "description_zh": "面向代理系统的模型路由器。在 <50ms 内将每个提示路由到正确的模型。仅需更改端点即可将成本降低 40-70%。"
+        },
+        {
+          "rank": 14,
+          "name": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "description_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+          "language": "Python",
+          "stars_total": 10069,
+          "stars_today": 24,
+          "description_zh": "面向高度监管团队的私有 AI 代理，也适合任何希望在自己电脑上运行 AI 的人。可完全离线运行的开源 Python 代理框架。"
+        },
+        {
+          "rank": 15,
+          "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "description_en": "",
+          "language": "Lua",
+          "stars_total": 2116,
+          "stars_today": 17,
+          "description_zh": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "summary_zh": "今日趋势聚焦AI智能体生态：聊天机器人集成、本地推理引擎、智能体记忆与技能库，以及AI副业指南和Rust GPU界面框架。",
       "projects": [
@@ -4461,112 +4617,6 @@
           "stars_total": 1920,
           "stars_today": 94,
           "description_zh": "面向 Metal、CUDA 和 Vulkan 的 LLM 推理引擎。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-11",
-      "summary_zh": "今日趋势聚焦AI智能体生态：设计系统、工程技能、浏览器自动化与安全工具涌现，另有股票分析、个人理财等实用项目。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "meta/astryx",
-          "url": "https://github.com/meta/astryx",
-          "description_en": "An open source design system that's fully customizable and agent ready",
-          "language": "TypeScript",
-          "stars_total": 24916,
-          "stars_today": 2842,
-          "description_zh": "一个完全可定制且面向智能体设计的开源设计系统"
-        },
-        {
-          "rank": 2,
-          "name": "we-promise/sure",
-          "url": "https://github.com/we-promise/sure",
-          "description_en": "The personal finance app for everyone (by everyone)",
-          "language": "Ruby",
-          "stars_total": 12929,
-          "stars_today": 1079,
-          "description_zh": "面向所有人（由所有人打造）的个人理财应用"
-        },
-        {
-          "rank": 3,
-          "name": "addyosmani/agent-skills",
-          "url": "https://github.com/addyosmani/agent-skills",
-          "description_en": "Production-grade engineering skills for AI coding agents.",
-          "language": "JavaScript",
-          "stars_total": 115915,
-          "stars_today": 788,
-          "description_zh": "面向 AI 编程智能体的生产级工程技能。"
-        },
-        {
-          "rank": 4,
-          "name": "vercel-labs/agent-browser",
-          "url": "https://github.com/vercel-labs/agent-browser",
-          "description_en": "Browser automation CLI for AI agents",
-          "language": "Rust",
-          "stars_total": 49843,
-          "stars_today": 712,
-          "description_zh": "面向 AI 智能体的浏览器自动化 CLI"
-        },
-        {
-          "rank": 5,
-          "name": "homeassistant-ai/ha-mcp",
-          "url": "https://github.com/homeassistant-ai/ha-mcp",
-          "description_en": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
-          "language": "Python",
-          "stars_total": 7343,
-          "stars_today": 640,
-          "description_zh": "使用 Claude、ChatGPT 和其他 AI 助手配置和自动化 Home Assistant。"
-        },
-        {
-          "rank": 6,
-          "name": "ZhuLinsen/daily_stock_analysis",
-          "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-          "description_en": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-          "language": "Python",
-          "stars_total": 70189,
-          "stars_today": 429,
-          "description_zh": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。"
-        },
-        {
-          "rank": 7,
-          "name": "shadcn/improve",
-          "url": "https://github.com/shadcn/improve",
-          "description_en": "Use your most capable model to audit your codebase and write plans for cheaper models to execute.",
-          "language": "",
-          "stars_total": 10842,
-          "stars_today": 333,
-          "description_zh": "使用你能力最强的模型来审计代码库，并编写供更廉价模型执行的计划。"
-        },
-        {
-          "rank": 8,
-          "name": "GoogleChrome/modern-web-guidance-src",
-          "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-          "description_en": "",
-          "language": "TypeScript",
-          "stars_total": 1722,
-          "stars_today": 133,
-          "description_zh": ""
-        },
-        {
-          "rank": 9,
-          "name": "TheAlgorithms/Java",
-          "url": "https://github.com/TheAlgorithms/Java",
-          "description_en": "All Algorithms implemented in Java",
-          "language": "Java",
-          "stars_total": 67005,
-          "stars_today": 108,
-          "description_zh": "所有算法的 Java 实现"
-        },
-        {
-          "rank": 10,
-          "name": "openai/codex-security",
-          "url": "https://github.com/openai/codex-security",
-          "description_en": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
-          "language": "TypeScript",
-          "stars_total": 11694,
-          "stars_today": 20,
-          "description_zh": "OpenAI 的 Codex Security CLI 和 TypeScript SDK，用于发现、验证和修复安全漏洞。npm：https://www.npmjs.com/package/@openai/codex-security"
         }
       ]
     }
