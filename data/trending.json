@@ -2,156 +2,126 @@
   "days": [
     {
       "date": "2026-12-12",
-      "summary_zh": "今日趋势聚焦AI代理技能与记忆工具：上下文优化、安全审计、多平台聊天机器人、实时情报面板及离线代理框架。",
+      "summary_zh": "今日GitHub趋势聚焦AI智能体生态：上下文优化插件、多平台聊天机器人、自主渗透测试与安全审计技能，以及开源可自托管AI机器人替代方案，强调本地化与零遥测。",
       "projects": [
         {
           "rank": 1,
-          "name": "langbot-app/LangBot",
-          "url": "https://github.com/langbot-app/LangBot",
-          "description_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-          "language": "Python",
-          "stars_total": 23201,
-          "stars_today": 1556,
-          "description_zh": "在你的聊天中工作的 AI 代理 - 让 AI 在对话里干活 / 工作流、Agent、知识库编排、插件系统 / 支持 Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 等平台的机器人，例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars_total": 9709,
+          "stars_today": 1638,
+          "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 面向图片、视频、ASMR、小说和游戏资源的跨平台成人内容客户端；统一搜索、排行榜、阅读、播放、订阅、离线下载和隐私控制"
         },
         {
           "rank": 2,
-          "name": "XiaomingX/ai-money-maker-handbook",
-          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-          "description_en": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-          "language": "CSS",
-          "stars_total": 12245,
-          "stars_today": 1312,
-          "description_zh": "AI 副业赚钱大集合，教你如何利用 AI 做一些副业项目，赚取更多额外收益。利用 AI 副业赚钱的终极指南：学习如何借助 AI 开展一些酷炫的副业，赚取额外收入。查看英文版以获取更多见解。"
-        },
-        {
-          "rank": 3,
-          "name": "hindsightai/hindsight",
-          "url": "https://github.com/hindsightai/hindsight",
-          "description_en": "Hindsight: Agent Memory That Learns",
-          "language": "Python",
-          "stars_total": 70929,
-          "stars_today": 1279,
-          "description_zh": "Hindsight：会学习的代理记忆"
-        },
-        {
-          "rank": 4,
-          "name": "zed-industries/gpui",
-          "url": "https://github.com/zed-industries/gpui",
-          "description_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-          "language": "Rust",
-          "stars_total": 5512,
-          "stars_today": 1080,
-          "description_zh": "一个 GPU 加速的开源 Rust UI 框架，结合了即时模式和保留模式。🚀"
-        },
-        {
-          "rank": 5,
-          "name": "koala73/worldmonitor",
-          "url": "https://github.com/koala73/worldmonitor",
-          "description_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-          "language": "TypeScript",
-          "stars_total": 93044,
-          "stars_today": 675,
-          "description_zh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地缘政治、冲突、航运咽喉要道、市场和国家级风险。"
-        },
-        {
-          "rank": 6,
-          "name": "DietrichGebert/ponytail",
-          "url": "https://github.com/DietrichGebert/ponytail",
-          "description_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "language": "JavaScript",
-          "stars_total": 209566,
-          "stars_today": 643,
-          "description_zh": "让你的 AI 代理像房间里最懒的资深开发者一样思考。最好的代码是你从未写过的代码。"
-        },
-        {
-          "rank": 7,
-          "name": "xtool-org/xtool",
-          "url": "https://github.com/xtool-org/xtool",
-          "description_en": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-          "language": "Swift",
-          "stars_total": 17555,
-          "stars_today": 530,
-          "description_zh": "跨平台 Xcode 替代品。在 Linux、Windows、macOS 上使用 SwiftPM 构建和部署 iOS 应用。"
-        },
-        {
-          "rank": 8,
-          "name": "mksglu/context-mode",
-          "url": "https://github.com/mksglu/context-mode",
-          "description_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-          "language": "JavaScript",
-          "stars_total": 37003,
-          "stars_today": 468,
-          "description_zh": "免费的本地插件，可将工具输出隔离在编码代理的上下文窗口之外。提供沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 种代理。零遥测。"
-        },
-        {
-          "rank": 9,
           "name": "cloudflare/security-audit-skill",
           "url": "https://github.com/cloudflare/security-audit-skill",
           "description_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
           "language": "JavaScript",
-          "stars_total": 85423,
-          "stars_today": 462,
+          "stars_total": 86200,
+          "stars_today": 1418,
           "description_zh": "一个用于多阶段安全审计的编码代理技能，提供经过独立验证、机器可读的发现结果"
         },
         {
-          "rank": 10,
-          "name": "MiniMax-AI/minimax-code",
-          "url": "https://github.com/MiniMax-AI/minimax-code",
-          "description_en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "rank": 3,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars_total": 37808,
+          "stars_today": 1273,
+          "description_zh": "免费的本地插件，可将工具输出隔离在编码代理的上下文窗口之外。提供沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 种代理。零遥测。"
+        },
+        {
+          "rank": 4,
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "language": "JavaScript",
+          "stars_total": 210460,
+          "stars_today": 1110,
+          "description_zh": "让你的 AI 代理像房间里最懒的资深开发者一样思考。最好的代码是你从未写过的代码。"
+        },
+        {
+          "rank": 5,
+          "name": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "description_en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "language": "Go",
+          "stars_total": 39033,
+          "stars_today": 1068,
+          "description_zh": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、有证据支持的发现。Autumn-27/ARTEX 的社区延续版本，AGPL-3.0。"
+        },
+        {
+          "rank": 6,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "stars_total": 23840,
+          "stars_today": 926,
+          "description_zh": "在你的聊天中工作的 AI 代理 - 让 AI 在对话里干活 / 工作流、Agent、知识库编排、插件系统 / 支持 Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 等平台的机器人，例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+        },
+        {
+          "rank": 7,
+          "name": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "description_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+          "language": "Rust",
+          "stars_total": 5929,
+          "stars_today": 648,
+          "description_zh": "一个 GPU 加速的开源 Rust UI 框架，结合了即时模式和保留模式。🚀"
+        },
+        {
+          "rank": 8,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
           "language": "TypeScript",
-          "stars_total": 3384,
-          "stars_today": 413,
-          "description_zh": "MiniMax Code：在成本与注意力约束下交付智能"
+          "stars_total": 93448,
+          "stars_today": 608,
+          "description_zh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地缘政治、冲突、航运咽喉要道、市场和国家级风险。"
         },
         {
-          "rank": 11,
-          "name": "forcedotcom/sf-skills",
-          "url": "https://github.com/forcedotcom/sf-skills",
-          "description_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+          "rank": 9,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description_en": "The agent that grows with you",
           "language": "Python",
-          "stars_total": 1540,
-          "stars_today": 213,
-          "description_zh": "Salesforce 精心策划的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 优化，兼容所有 AI 工具。"
+          "stars_total": 271065,
+          "stars_today": 336,
+          "description_zh": "与你共同成长的智能体"
         },
         {
-          "rank": 12,
-          "name": "KKKKhazix/khazix-skills",
-          "url": "https://github.com/KKKKhazix/khazix-skills",
-          "description_en": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-          "language": "Python",
-          "stars_total": 23522,
-          "stars_today": 178,
-          "description_zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — 支持 Claude Code、Codex 及 40+ 代理"
-        },
-        {
-          "rank": 13,
+          "rank": 10,
           "name": "weave-os/router",
           "url": "https://github.com/weave-os/router",
           "description_en": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
           "language": "Go",
-          "stars_total": 6067,
-          "stars_today": 33,
+          "stars_total": 6256,
+          "stars_today": 293,
           "description_zh": "面向代理系统的模型路由器。在 <50ms 内将每个提示路由到正确的模型。仅需更改端点即可将成本降低 40-70%。"
         },
         {
-          "rank": 14,
-          "name": "MervinPraison/PraisonAI",
-          "url": "https://github.com/MervinPraison/PraisonAI",
-          "description_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-          "language": "Python",
-          "stars_total": 10069,
-          "stars_today": 24,
-          "description_zh": "面向高度监管团队的私有 AI 代理，也适合任何希望在自己电脑上运行 AI 的人。可完全离线运行的开源 Python 代理框架。"
+          "rank": 11,
+          "name": "CopilotKit/OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "description_en": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+          "language": "TypeScript",
+          "stars_total": 15483,
+          "stars_today": 223,
+          "description_zh": "封闭式 AI 机器人的开放、可自托管替代方案。生产就绪、完全可定制，可接入任何技术栈：任何智能体、任何模型、任何工具。"
         },
         {
-          "rank": 15,
+          "rank": 12,
           "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
           "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
           "description_en": "",
           "language": "Lua",
-          "stars_total": 2116,
-          "stars_today": 17,
+          "stars_total": 2179,
+          "stars_today": 108,
           "description_zh": ""
         }
       ]
