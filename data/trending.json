@@ -1,6 +1,132 @@
 {
   "days": [
     {
+      "date": "2026-12-13",
+      "summary_zh": "今日趋势聚焦AI智能体工具：上下文优化、安全审计与渗透测试、本地私有部署，以及金融与全球情报等垂直应用。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars_total": 10488,
+          "stars_today": 1618,
+          "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护"
+        },
+        {
+          "rank": 2,
+          "name": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "description_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+          "language": "JavaScript",
+          "stars_total": 86577,
+          "stars_today": 1416,
+          "description_zh": "一个用于多阶段安全审计的编码代理技能，具备独立验证、机器可读的发现结果"
+        },
+        {
+          "rank": 3,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars_total": 38340,
+          "stars_today": 1274,
+          "description_zh": "免费的本地插件，可将工具输出隔离在编码代理的上下文窗口之外。提供沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 种代理。零遥测。"
+        },
+        {
+          "rank": 4,
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "language": "JavaScript",
+          "stars_total": 211133,
+          "stars_today": 1109,
+          "description_zh": "让你的 AI 代理像房间里最懒的资深开发者一样思考。最好的代码就是你从未写过的代码。"
+        },
+        {
+          "rank": 5,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars_total": 93775,
+          "stars_today": 607,
+          "description_zh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地缘政治、冲突、航运咽喉要道、市场和国家风险。"
+        },
+        {
+          "rank": 6,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description_en": "The agent that grows with you",
+          "language": "Python",
+          "stars_total": 271344,
+          "stars_today": 342,
+          "description_zh": "与你共同成长的代理"
+        },
+        {
+          "rank": 7,
+          "name": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "description_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+          "language": "Python",
+          "stars_total": 10142,
+          "stars_today": 203,
+          "description_zh": "面向高度监管团队以及任何希望在自己电脑上使用 AI 的人的私有 AI 代理。完全离线运行的开源 Python 代理框架。"
+        },
+        {
+          "rank": 8,
+          "name": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "description_en": "Hundreds of models & providers. One command to find what runs on your hardware.",
+          "language": "Rust",
+          "stars_total": 39964,
+          "stars_today": 193,
+          "description_zh": "数百个模型和提供商。一条命令即可找出能在你的硬件上运行的模型。"
+        },
+        {
+          "rank": 9,
+          "name": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "description_en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+          "language": "Go",
+          "stars_total": 3796,
+          "stars_today": 169,
+          "description_zh": "开源、自托管的客户支持工单系统，以单一二进制文件形式提供。Intercom、Zendesk、Chatwoot 的轻量级替代方案。"
+        },
+        {
+          "rank": 10,
+          "name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description_en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "language": "TypeScript",
+          "stars_total": 53092,
+          "stars_today": 78,
+          "description_zh": "Shannon 是一款针对 Web 应用和 API 的 AI 渗透测试工具。它分析你的源代码，识别攻击向量，并执行真实漏洞利用，在生产环境上线前证明漏洞存在。"
+        },
+        {
+          "rank": 11,
+          "name": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "description_en": "Kronos: A Foundation Model for the Language of Financial Markets",
+          "language": "Python",
+          "stars_total": 48889,
+          "stars_today": 65,
+          "description_zh": "Kronos：金融市场语言的基础模型"
+        },
+        {
+          "rank": 12,
+          "name": "antoniaci/blackbird",
+          "url": "https://github.com/antoniaci/blackbird",
+          "description_en": "An OSINT tool to search for accounts by username and email in social networks.",
+          "language": "Python",
+          "stars_total": 10546,
+          "stars_today": 61,
+          "description_zh": "一款 OSINT 工具，可通过用户名和电子邮件在社交网络中搜索账户。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "summary_zh": "今日GitHub趋势聚焦AI智能体生态：上下文优化插件、多平台聊天机器人、自主渗透测试与安全审计技能，以及开源可自托管AI机器人替代方案，强调本地化与零遥测。",
       "projects": [
@@ -4451,142 +4577,6 @@
           "stars_total": 4134,
           "stars_today": 60,
           "description_zh": "面向股票投资者和交易者的 Claude Code 技能——市场分析、技术图表、经济日历、筛选器和交易策略开发。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "summary_zh": "今日GitHub热榜聚焦AI编码代理生态：OpenAI安全工具、Qwen终端代理、代理技能库及代理友好设计系统涌现，Node.js生态持续活跃。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "meta/astryx",
-          "url": "https://github.com/meta/astryx",
-          "description_en": "An open source design system that's fully customizable and agent ready",
-          "language": "TypeScript",
-          "stars_total": 26449,
-          "stars_today": 1789,
-          "description_zh": "一个完全可定制且面向智能体设计的开源设计系统"
-        },
-        {
-          "rank": 2,
-          "name": "we-promise/sure",
-          "url": "https://github.com/we-promise/sure",
-          "description_en": "The personal finance app for everyone (by everyone)",
-          "language": "Ruby",
-          "stars_total": 13860,
-          "stars_today": 974,
-          "description_zh": "面向所有人的个人理财应用（由所有人共建）"
-        },
-        {
-          "rank": 3,
-          "name": "addyosmani/agent-skills",
-          "url": "https://github.com/addyosmani/agent-skills",
-          "description_en": "Production-grade engineering skills for AI coding agents.",
-          "language": "JavaScript",
-          "stars_total": 116631,
-          "stars_today": 812,
-          "description_zh": "面向 AI 编码智能体的生产级工程技能。"
-        },
-        {
-          "rank": 4,
-          "name": "GoogleChrome/modern-web-guidance-src",
-          "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-          "description_en": "Keep your coding agent up to date with the latest web best practices",
-          "language": "TypeScript",
-          "stars_total": 2811,
-          "stars_today": 799,
-          "description_zh": "让你的编码智能体及时掌握最新的 Web 最佳实践"
-        },
-        {
-          "rank": 5,
-          "name": "openai/codex-security",
-          "url": "https://github.com/openai/codex-security",
-          "description_en": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
-          "language": "TypeScript",
-          "stars_total": 12368,
-          "stars_today": 663,
-          "description_zh": "OpenAI 的 Codex Security CLI 和 TypeScript SDK，用于发现、验证和修复安全漏洞。npm: https://www.npmjs.com/package/@openai/codex-security"
-        },
-        {
-          "rank": 6,
-          "name": "Alishahryar1/free-claude-code",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "description_en": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-          "language": "Python",
-          "stars_total": 69237,
-          "stars_today": 461,
-          "description_zh": "从你的终端、应用、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 种 harness）（13 亿+ 免费 token），现在还支持通过原生浏览器会话在浏览器中使用（多 harness + 多模型），类似 OpenClaw（支持语音 + 符合服务条款）"
-        },
-        {
-          "rank": 7,
-          "name": "pookjw/HermesEnabler",
-          "url": "https://github.com/pookjw/HermesEnabler",
-          "description_en": "Enable Hermès Watch Faces on any Apple Watch devices",
-          "language": "Objective-C",
-          "stars_total": 1512,
-          "stars_today": 300,
-          "description_zh": "在任何 Apple Watch 设备上启用 Hermès 表盘"
-        },
-        {
-          "rank": 8,
-          "name": "CopilotKit/OpenBot",
-          "url": "https://github.com/CopilotKit/OpenBot",
-          "description_en": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
-          "language": "TypeScript",
-          "stars_total": 11552,
-          "stars_today": 291,
-          "description_zh": "开源 AI 同事，每个都拥有自己的计算机：浏览器、文件和工具，每个操作在执行前都会先决定、执行后都会被记录。支持任意 AG-UI 代理。"
-        },
-        {
-          "rank": 9,
-          "name": "ggml-org/llama.cpp",
-          "url": "https://github.com/ggml-org/llama.cpp",
-          "description_en": "LLM inference in C/C++",
-          "language": "C++",
-          "stars_total": 134516,
-          "stars_today": 287,
-          "description_zh": "使用 C/C++ 进行 LLM 推理"
-        },
-        {
-          "rank": 10,
-          "name": "QwenLM/qwen-code",
-          "url": "https://github.com/QwenLM/qwen-code",
-          "description_en": "An open-source AI coding agent that lives in your terminal.",
-          "language": "TypeScript",
-          "stars_total": 29772,
-          "stars_today": 151,
-          "description_zh": "一个驻留在你终端中的开源 AI 编码代理。"
-        },
-        {
-          "rank": 11,
-          "name": "nodejs/node",
-          "url": "https://github.com/nodejs/node",
-          "description_en": "Node.js JavaScript runtime ✨🐢🚀✨",
-          "language": "JavaScript",
-          "stars_total": 123585,
-          "stars_today": 133,
-          "description_zh": "Node.js JavaScript 运行时 ✨🐢🚀✨"
-        },
-        {
-          "rank": 12,
-          "name": "nvm-sh/nvm",
-          "url": "https://github.com/nvm-sh/nvm",
-          "description_en": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-          "language": "Shell",
-          "stars_total": 95999,
-          "stars_today": 107,
-          "description_zh": "Node 版本管理器 - 符合 POSIX 规范的 bash 脚本，用于管理多个活跃的 node.js 版本。"
-        },
-        {
-          "rank": 13,
-          "name": "ashhart/TensorFold",
-          "url": "https://github.com/ashhart/TensorFold",
-          "description_en": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-          "language": "Zig",
-          "stars_total": 1920,
-          "stars_today": 94,
-          "description_zh": "面向 Metal、CUDA 和 Vulkan 的 LLM 推理引擎。"
         }
       ]
     }
