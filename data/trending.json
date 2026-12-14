@@ -1,6 +1,132 @@
 {
   "days": [
     {
+      "date": "2026-12-14",
+      "summary_zh": "今日GitHub热榜聚焦AI智能体生态：上下文优化插件、安全审计与AI渗透测试工具、本地离线智能体框架，以及金融大模型和全球情报仪表盘等垂直应用。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars_total": 12080,
+          "stars_today": 1646,
+          "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护"
+        },
+        {
+          "rank": 2,
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "language": "JavaScript",
+          "stars_total": 212143,
+          "stars_today": 1316,
+          "description_zh": "让你的 AI 代理像房间里最懒的资深开发者一样思考。最好的代码是你从未写过的代码。"
+        },
+        {
+          "rank": 3,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars_total": 39227,
+          "stars_today": 1059,
+          "description_zh": "免费的本地插件，可将工具输出隔离在编码代理的上下文窗口之外。提供沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 4 种以上代理。零遥测。"
+        },
+        {
+          "rank": 4,
+          "name": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "description_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+          "language": "JavaScript",
+          "stars_total": 87106,
+          "stars_today": 820,
+          "description_zh": "一种编码代理技能，用于多阶段安全审计，提供经过独立验证的机器可读发现结果"
+        },
+        {
+          "rank": 5,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars_total": 94265,
+          "stars_today": 604,
+          "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器——实时地缘政治、冲突、航运咽喉要道、市场和国家风险。"
+        },
+        {
+          "rank": 6,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description_en": "The agent that grows with you",
+          "language": "Python",
+          "stars_total": 271722,
+          "stars_today": 576,
+          "description_zh": "与你共同成长的代理"
+        },
+        {
+          "rank": 7,
+          "name": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "description_en": "Hundreds of models & providers. One command to find what runs on your hardware.",
+          "language": "Rust",
+          "stars_total": 40271,
+          "stars_today": 202,
+          "description_zh": "数百个模型和提供商。一条命令即可找出适合你硬件运行的方案。"
+        },
+        {
+          "rank": 8,
+          "name": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "description_en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+          "language": "Go",
+          "stars_total": 4284,
+          "stars_today": 134,
+          "description_zh": "开源、自托管的客户支持台，以单一二进制文件运行。Intercom、Zendesk、Chatwoot 的轻量级替代方案。"
+        },
+        {
+          "rank": 9,
+          "name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description_en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "language": "TypeScript",
+          "stars_total": 53486,
+          "stars_today": 83,
+          "description_zh": "Shannon 是一款针对 Web 应用和 API 的 AI 渗透测试工具。它分析你的源代码，识别攻击向量，并执行真实漏洞利用，在生产环境上线前证明漏洞存在。"
+        },
+        {
+          "rank": 10,
+          "name": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "description_en": "Kronos: A Foundation Model for the Language of Financial Markets",
+          "language": "Python",
+          "stars_total": 49114,
+          "stars_today": 67,
+          "description_zh": "Kronos：金融市场的语言基础模型"
+        },
+        {
+          "rank": 11,
+          "name": "antoniaci/blackbird",
+          "url": "https://github.com/antoniaci/blackbird",
+          "description_en": "An OSINT tool to search for accounts by username and email in social networks.",
+          "language": "Python",
+          "stars_total": 10936,
+          "stars_today": 67,
+          "description_zh": "一款 OSINT 工具，可通过用户名和电子邮件在社交网络中搜索账户。"
+        },
+        {
+          "rank": 12,
+          "name": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "description_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+          "language": "Python",
+          "stars_total": 10327,
+          "stars_today": 31,
+          "description_zh": "面向高度监管团队的私有 AI 代理，也适合任何希望在自己电脑上运行 AI 的人。开源 Python 代理框架，可完全离线运行。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "summary_zh": "今日趋势聚焦AI智能体工具：上下文优化、安全审计与渗透测试、本地私有部署，以及金融与全球情报等垂直应用。",
       "projects": [
@@ -4451,132 +4577,6 @@
           "stars_total": 17319,
           "stars_today": 9,
           "description_zh": "AG-UI：智能体-用户交互协议。将智能体引入前端应用。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "summary_zh": "今日GitHub热榜聚焦AI智能体与开发工具：阿里开源代码审查工具、OpenAI安全CLI、LLM股票分析与交易技能，以及自托管监控和Tailscale网络工具。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "GoogleChrome/modern-web-guidance-src",
-          "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-          "description_en": "Keep your coding agent up to date with the latest web best practices",
-          "language": "TypeScript",
-          "stars_total": 4760,
-          "stars_today": 1875,
-          "description_zh": "让你的编码代理随时掌握最新的 Web 最佳实践"
-        },
-        {
-          "rank": 2,
-          "name": "we-promise/sure",
-          "url": "https://github.com/we-promise/sure",
-          "description_en": "The personal finance app for everyone (by everyone)",
-          "language": "Ruby",
-          "stars_total": 14698,
-          "stars_today": 944,
-          "description_zh": "面向所有人（由所有人打造）的个人理财应用"
-        },
-        {
-          "rank": 3,
-          "name": "openai/codex-security",
-          "url": "https://github.com/openai/codex-security",
-          "description_en": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
-          "language": "TypeScript",
-          "stars_total": 13100,
-          "stars_today": 754,
-          "description_zh": "OpenAI 的 Codex Security CLI 和 TypeScript SDK，用于发现、验证和修复安全漏洞。npm：https://www.npmjs.com/package/@openai/codex-security"
-        },
-        {
-          "rank": 4,
-          "name": "tailscale/tailcat",
-          "url": "https://github.com/tailscale/tailcat",
-          "description_en": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
-          "language": "Go",
-          "stars_total": 9429,
-          "stars_today": 324,
-          "description_zh": "类似 netcat，但运行在 Tailscale 的数据平面上，无需 Tailscale 的控制平面"
-        },
-        {
-          "rank": 5,
-          "name": "ZhuLinsen/daily_stock_analysis",
-          "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-          "description_en": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-          "language": "Python",
-          "stars_total": 71551,
-          "stars_today": 272,
-          "description_zh": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。"
-        },
-        {
-          "rank": 6,
-          "name": "Likely7/Veyra-NRVideo",
-          "url": "https://github.com/Likely7/Veyra-NRVideo",
-          "description_en": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.",
-          "language": "C++",
-          "stars_total": 1593,
-          "stars_today": 245,
-          "description_zh": "借助 DLSS 5 让 PS5 GTA6 达到 120FPS。一款先进的 Windows 视频播放器和采集增强工具，支持视频、图像和采集卡源的实时预览。结合 AI 驱动的超分辨率、DLSS5 图像增强和帧生成，带来下一代视觉体验。"
-        },
-        {
-          "rank": 7,
-          "name": "alibaba/open-code-review",
-          "url": "https://github.com/alibaba/open-code-review",
-          "description_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "language": "Go",
-          "stars_total": 50562,
-          "stars_today": 206,
-          "description_zh": "安全、快速、高效，经过阿里巴巴规模实战检验。混合架构代码审查工具：确定性流水线 + LLM Agent，精确到行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。"
-        },
-        {
-          "rank": 8,
-          "name": "ChromeDevTools/chrome-devtools-mcp",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-          "description_en": "Chrome DevTools for coding agents",
-          "language": "TypeScript",
-          "stars_total": 55430,
-          "stars_today": 145,
-          "description_zh": "面向编码智能体的 Chrome DevTools"
-        },
-        {
-          "rank": 9,
-          "name": "backnotprop/plannotator",
-          "url": "https://github.com/backnotprop/plannotator",
-          "description_en": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-          "language": "TypeScript",
-          "stars_total": 10421,
-          "stars_today": 100,
-          "description_zh": "用于保持跟进并掌控智能体的工作空间——塑造、决策、规划、标注、审查代码、与团队共享，并一键将所有反馈发送给智能体。"
-        },
-        {
-          "rank": 10,
-          "name": "block/buzz",
-          "url": "https://github.com/block/buzz",
-          "description_en": "A hive mind communication platform",
-          "language": "Rust",
-          "stars_total": 37286,
-          "stars_today": 95,
-          "description_zh": "一个蜂群思维通信平台"
-        },
-        {
-          "rank": 11,
-          "name": "louislam/uptime-kuma",
-          "url": "https://github.com/louislam/uptime-kuma",
-          "description_en": "A fancy self-hosted monitoring tool",
-          "language": "JavaScript",
-          "stars_total": 93830,
-          "stars_today": 61,
-          "description_zh": "一款精美的自托管监控工具"
-        },
-        {
-          "rank": 12,
-          "name": "tradermonty/claude-trading-skills",
-          "url": "https://github.com/tradermonty/claude-trading-skills",
-          "description_en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-          "language": "Python",
-          "stars_total": 4134,
-          "stars_today": 60,
-          "description_zh": "面向股票投资者和交易者的 Claude Code 技能——市场分析、技术图表、经济日历、筛选器和交易策略开发。"
         }
       ]
     }
