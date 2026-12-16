@@ -1,6 +1,122 @@
 {
   "days": [
     {
+      "date": "2026-12-16",
+      "summary_zh": "今日GitHub趋势聚焦AI智能体与技能框架，涵盖红队渗透、视频编辑及上下文优化；另有Rust重写Minecraft、金融基础模型与原生Teams客户端等亮点。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description_en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars_total": 107465,
+          "stars_today": 3193,
+          "description_zh": "开源 AI 视频编辑器：编辑你自己的素材，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 出品。"
+        },
+        {
+          "rank": 2,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars_total": 17988,
+          "stars_today": 2654,
+          "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护"
+        },
+        {
+          "rank": 3,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description_en": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars_total": 16850,
+          "stars_today": 1685,
+          "description_zh": "面向红队的自主黑客智能体"
+        },
+        {
+          "rank": 4,
+          "name": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "description_en": "Minecraft 26.3 rewritten in Rust.",
+          "language": "Rust",
+          "stars_total": 14315,
+          "stars_today": 1216,
+          "description_zh": "用 Rust 重写的 Minecraft 26.3。"
+        },
+        {
+          "rank": 5,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars_total": 41447,
+          "stars_today": 968,
+          "description_zh": "免费本地插件，让工具输出不占用编码智能体的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文中的字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个智能体。零遥测。"
+        },
+        {
+          "rank": 6,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars_total": 348760,
+          "stars_today": 953,
+          "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
+        },
+        {
+          "rank": 7,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description_en": "The agent that grows with you",
+          "language": "Python",
+          "stars_total": 273243,
+          "stars_today": 672,
+          "description_zh": "与你共同成长的智能体"
+        },
+        {
+          "rank": 8,
+          "name": "danieldaeschle/rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "description_en": "A fast, native Microsoft Teams chat client.",
+          "language": "Rust",
+          "stars_total": 2105,
+          "stars_today": 621,
+          "description_zh": "一款快速的原生 Microsoft Teams 聊天客户端。"
+        },
+        {
+          "rank": 9,
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description_en": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars_total": 338807,
+          "stars_today": 588,
+          "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
+        },
+        {
+          "rank": 10,
+          "name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description_en": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars_total": 9393,
+          "stars_today": 106,
+          "description_zh": "OpenAI 插件"
+        },
+        {
+          "rank": 11,
+          "name": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "description_en": "Kronos: A Foundation Model for the Language of Financial Markets",
+          "language": "Python",
+          "stars_total": 49578,
+          "stars_today": 76,
+          "description_zh": "Kronos：金融市场语言的基础模型"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "summary_zh": "今日趋势聚焦AI智能体与技能框架，涵盖红队黑客、视频编辑、上下文优化及金融大模型，另有Rust重写游戏与原生聊天客户端。",
       "projects": [
@@ -4421,132 +4537,6 @@
           "stars_total": 8462,
           "stars_today": 31,
           "description_zh": "现代 Docker 管理，为所有人设计"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "summary_zh": "今日GitHub趋势聚焦AI智能体生态：办公SDK、前端交互协议、编码智能体技能库与代码审查工具百花齐放，凸显智能体协作与工程化落地。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "GoogleChrome/modern-web-guidance-src",
-          "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-          "description_en": "Keep your coding agent up to date with the latest web best practices",
-          "language": "TypeScript",
-          "stars_total": 7070,
-          "stars_today": 1220,
-          "description_zh": "让你的编码智能体随时掌握最新的 Web 最佳实践"
-        },
-        {
-          "rank": 2,
-          "name": "dream-num/univer",
-          "url": "https://github.com/dream-num/univer",
-          "description_en": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-          "language": "TypeScript",
-          "stars_total": 25550,
-          "stars_today": 1041,
-          "description_zh": "使用 Univer Office SDK 构建你自己的 AI 办公套件。将编辑、计算、协作和文件处理能力带入你的产品，服务于用户和 AI 智能体。基于可扩展的开源核心构建。"
-        },
-        {
-          "rank": 3,
-          "name": "backnotprop/plannotator",
-          "url": "https://github.com/backnotprop/plannotator",
-          "description_en": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-          "language": "TypeScript",
-          "stars_total": 11781,
-          "stars_today": 860,
-          "description_zh": "保持与智能体同步并掌控全局的工作空间——塑造、决策、规划、标注、审查代码、与团队共享，并一键将所有反馈发送给智能体。"
-        },
-        {
-          "rank": 4,
-          "name": "ChromeDevTools/chrome-devtools-mcp",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-          "description_en": "Chrome DevTools for coding agents",
-          "language": "TypeScript",
-          "stars_total": 56861,
-          "stars_today": 718,
-          "description_zh": "面向编码智能体的 Chrome DevTools"
-        },
-        {
-          "rank": 5,
-          "name": "tradermonty/claude-trading-skills",
-          "url": "https://github.com/tradermonty/claude-trading-skills",
-          "description_en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-          "language": "Python",
-          "stars_total": 5460,
-          "stars_today": 707,
-          "description_zh": "面向股票投资者和交易者的 Claude Code 技能——市场分析、技术图表、经济日历、筛选器和交易策略开发。"
-        },
-        {
-          "rank": 6,
-          "name": "alibaba/open-code-review",
-          "url": "https://github.com/alibaba/open-code-review",
-          "description_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "language": "Go",
-          "stars_total": 51987,
-          "stars_today": 688,
-          "description_zh": "安全、快速、高效，经阿里巴巴规模实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精确到行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。"
-        },
-        {
-          "rank": 7,
-          "name": "Tencent/LoopForge",
-          "url": "https://github.com/Tencent/LoopForge",
-          "description_en": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-          "language": "Go",
-          "stars_total": 1423,
-          "stars_today": 484,
-          "description_zh": "面向编码智能体交付的自托管工作流。通过脚本和人工审批关卡编排 CodeBuddy、Codex 和 Claude Code。包含面向编码助手的本地工作流。"
-        },
-        {
-          "rank": 8,
-          "name": "ag-ui-protocol/ag-ui",
-          "url": "https://github.com/ag-ui-protocol/ag-ui",
-          "description_en": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-          "language": "TypeScript",
-          "stars_total": 17797,
-          "stars_today": 393,
-          "description_zh": "AG-UI：智能体-用户交互协议。将智能体引入前端应用。"
-        },
-        {
-          "rank": 9,
-          "name": "google-labs-code/stitch-skills",
-          "url": "https://github.com/google-labs-code/stitch-skills",
-          "description_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-          "language": "TypeScript",
-          "stars_total": 9248,
-          "stars_today": 248,
-          "description_zh": "一个专为 Stitch MCP 服务器设计的 Agent Skills 库。每个技能都遵循 Agent Skills 开放标准，可兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。"
-        },
-        {
-          "rank": 10,
-          "name": "elementalsouls/Claude-BugHunter",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "description_en": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "language": "Python",
-          "stars_total": 6332,
-          "stars_today": 221,
-          "description_zh": "一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包——包含 82 个技能、15 个斜杠命令、681 个跨 24 个核心漏洞类别整理的已披露报告模式，以及企业身份与基础设施攻击矩阵。"
-        },
-        {
-          "rank": 11,
-          "name": "NVIDIA/SkillEvaluator",
-          "url": "https://github.com/NVIDIA/SkillEvaluator",
-          "description_en": "Multi-tier framework for evaluating AI agent skills with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
-          "language": "Python",
-          "stars_total": 1604,
-          "stars_today": 205,
-          "description_zh": "一个多层级框架，用于评估 AI 智能体技能，具备质量门禁、语义重叠检测、合成评估数据集生成，以及衡量技能如何影响智能体行为的实时智能体评估。"
-        },
-        {
-          "rank": 12,
-          "name": "ggml-org/ggml",
-          "url": "https://github.com/ggml-org/ggml",
-          "description_en": "Tensor library for machine learning",
-          "language": "C++",
-          "stars_total": 15884,
-          "stars_today": 53,
-          "description_zh": "用于机器学习的张量库"
         }
       ]
     }
