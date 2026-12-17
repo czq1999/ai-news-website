@@ -2,7 +2,7 @@
   "days": [
     {
       "date": "2026-12-17",
-      "summary_zh": "今日GitHub趋势聚焦AI编程与智能体：OpenAI插件、Claude Code实践、AI视频编辑及自主渗透测试代理，另有Rust重写Minecraft与.NET开源IDE。",
+      "summary_zh": "今日GitHub趋势聚焦AI智能体与技能生态：OpenAI、Gemini技能库及Claude工程实践走热，另有Go框架Fiber、自动驾驶openpilot、安全扫描Trivy与C# IDE等亮点。",
       "projects": [
         {
           "rank": 1,
@@ -10,39 +10,39 @@
           "url": "https://github.com/BitterSecurity/Decepticon",
           "description_en": "Autonomous Hacking Agent for Red Team",
           "language": "Python",
-          "stars_total": 18145,
-          "stars_today": 2614,
+          "stars_total": 18584,
+          "stars_today": 1432,
           "description_zh": "面向红队的自主黑客智能体"
         },
         {
           "rank": 2,
-          "name": "heygen-com/hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "description_en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-          "language": "TypeScript",
-          "stars_total": 108815,
-          "stars_today": 2118,
-          "description_zh": "开源 AI 视频编辑器：编辑你自己的素材，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 出品。"
-        },
-        {
-          "rank": 3,
           "name": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
           "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
           "language": "Shell",
-          "stars_total": 349819,
-          "stars_today": 1313,
+          "stars_total": 350275,
+          "stars_today": 1341,
           "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
         },
         {
+          "rank": 3,
+          "name": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description_en": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "stars_total": 71929,
+          "stars_today": 1270,
+          "description_zh": "从氛围编程到智能体工程——熟能生巧，让 Claude 更完美"
+        },
+        {
           "rank": 4,
-          "name": "horizon-rust/horizon",
-          "url": "https://github.com/horizon-rust/horizon",
-          "description_en": "Minecraft 26.3 rewritten in Rust.",
-          "language": "Rust",
-          "stars_total": 14900,
-          "stars_today": 1040,
-          "description_zh": "用 Rust 重写的 Minecraft 26.3。"
+          "name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description_en": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars_total": 10714,
+          "stars_today": 1238,
+          "description_zh": "OpenAI 插件"
         },
         {
           "rank": 5,
@@ -50,29 +50,29 @@
           "url": "https://github.com/danieldaeschle/rusty-teams",
           "description_en": "A fast, native Microsoft Teams chat client.",
           "language": "Rust",
-          "stars_total": 2678,
-          "stars_today": 825,
+          "stars_total": 2887,
+          "stars_today": 669,
           "description_zh": "一款快速的原生 Microsoft Teams 聊天客户端。"
         },
         {
           "rank": 6,
-          "name": "shanraisshan/claude-code-best-practice",
-          "url": "https://github.com/shanraisshan/claude-code-best-practice",
-          "description_en": "from vibe coding to agentic engineering - practice makes claude perfect",
-          "language": "HTML",
-          "stars_total": 71510,
-          "stars_today": 753,
-          "description_zh": "从氛围编程到智能体工程——熟能生巧，让 Claude 更完美"
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description_en": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars_total": 339455,
+          "stars_today": 576,
+          "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
         },
         {
           "rank": 7,
-          "name": "openai/plugins",
-          "url": "https://github.com/openai/plugins",
-          "description_en": "OpenAI Plugins",
-          "language": "JavaScript",
-          "stars_total": 10288,
-          "stars_today": 620,
-          "description_zh": "OpenAI 插件"
+          "name": "gofiber/fiber",
+          "url": "https://github.com/gofiber/fiber",
+          "description_en": "⚡️ Express inspired web framework written in Go",
+          "language": "Go",
+          "stars_total": 40841,
+          "stars_today": 388,
+          "description_zh": "⚡️ 受 Express 启发、用 Go 编写的 Web 框架"
         },
         {
           "rank": 8,
@@ -80,49 +80,39 @@
           "url": "https://github.com/Zaneris/passenger",
           "description_en": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
           "language": "C#",
-          "stars_total": 1936,
-          "stars_today": 523,
+          "stars_total": 2043,
+          "stars_today": 388,
           "description_zh": "一款基于 Avalonia 构建的开源 C# 和 .NET IDE，支持 Windows、macOS 和 Linux：由 Roslyn 驱动的编辑器、自带支持热重载的调试器、CPU 和内存分析器、面向 Avalonia 和 WPF 的 XAML 工具，以及面向编码智能体的 MCP 服务器。"
         },
         {
           "rank": 9,
-          "name": "jamwithai/production-agentic-rag-course",
-          "url": "https://github.com/jamwithai/production-agentic-rag-course",
-          "description_en": "",
-          "language": "Python",
-          "stars_total": 10984,
-          "stars_today": 173,
-          "description_zh": ""
-        },
-        {
-          "rank": 10,
           "name": "aquasecurity/trivy",
           "url": "https://github.com/aquasecurity/trivy",
           "description_en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
           "language": "Go",
-          "stars_total": 40550,
-          "stars_today": 48,
+          "stars_total": 40670,
+          "stars_today": 366,
           "description_zh": "在容器、Kubernetes、代码仓库、云环境等中查找漏洞、错误配置、密钥和 SBOM"
         },
         {
-          "rank": 11,
-          "name": "gofiber/fiber",
-          "url": "https://github.com/gofiber/fiber",
-          "description_en": "⚡️ Express inspired web framework written in Go",
-          "language": "Go",
-          "stars_total": 40741,
-          "stars_today": 33,
-          "description_zh": "⚡️ 受 Express 启发、用 Go 编写的 Web 框架"
+          "rank": 10,
+          "name": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "description_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "language": "Python",
+          "stars_total": 64935,
+          "stars_today": 359,
+          "description_zh": "openpilot 是一个机器人操作系统。目前，它为 300 多款受支持的汽车升级驾驶辅助系统。"
         },
         {
-          "rank": 12,
-          "name": "vllm-project/vllm-ascend",
-          "url": "https://github.com/vllm-project/vllm-ascend",
-          "description_en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+          "rank": 11,
+          "name": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
           "language": "Python",
-          "stars_total": 3394,
-          "stars_today": 6,
-          "description_zh": "社区维护的华为昇腾平台 vLLM 硬件插件"
+          "stars_total": 5640,
+          "stars_today": 242,
+          "description_zh": "用于 Gemini API、SDK 以及模型/智能体交互的技能"
         }
       ]
     },
