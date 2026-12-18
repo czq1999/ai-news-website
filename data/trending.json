@@ -2,7 +2,7 @@
   "days": [
     {
       "date": "2026-12-18",
-      "summary_zh": "今日GitHub趋势聚焦AI智能体技能框架与工程实践，涵盖Claude/Gemini技能库、智能体开发方法论，以及自动驾驶、本地会议笔记等应用。",
+      "summary_zh": "今日GitHub趋势聚焦AI智能体技能框架与工程实践，涵盖OpenAI插件、Gemini技能、Claude最佳实践及开源本地AI笔记工具，强调从氛围编程迈向智能体工程。",
       "projects": [
         {
           "rank": 1,
@@ -10,7 +10,7 @@
           "url": "https://github.com/mattpocock/skills",
           "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
           "language": "Shell",
-          "stars_total": 351794,
+          "stars_total": 351950,
           "stars_today": 1242,
           "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
         },
@@ -20,7 +20,7 @@
           "url": "https://github.com/shanraisshan/claude-code-best-practice",
           "description_en": "from vibe coding to agentic engineering - practice makes claude perfect",
           "language": "HTML",
-          "stars_total": 73270,
+          "stars_total": 73437,
           "stars_today": 1179,
           "description_zh": "从氛围编程到智能体工程——熟能生巧，让 Claude 更完美"
         },
@@ -30,7 +30,7 @@
           "url": "https://github.com/openai/plugins",
           "description_en": "OpenAI Plugins",
           "language": "JavaScript",
-          "stars_total": 11882,
+          "stars_total": 11955,
           "stars_today": 1117,
           "description_zh": "OpenAI 插件"
         },
@@ -40,7 +40,7 @@
           "url": "https://github.com/Leonxlnx/cinetic",
           "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
           "language": "TypeScript",
-          "stars_total": 3651,
+          "stars_total": 3881,
           "stars_today": 768,
           "description_zh": "由你的编程智能体执导，通过代码生成电影级发布影片和动态设计。"
         },
@@ -50,7 +50,7 @@
           "url": "https://github.com/commaai/openpilot",
           "description_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
           "language": "Python",
-          "stars_total": 65724,
+          "stars_total": 65796,
           "stars_today": 715,
           "description_zh": "openpilot 是一个机器人操作系统。目前，它为 300 多款受支持的汽车升级驾驶辅助系统。"
         },
@@ -60,7 +60,7 @@
           "url": "https://github.com/obra/superpowers",
           "description_en": "An agentic skills framework & software development methodology that works.",
           "language": "Shell",
-          "stars_total": 340274,
+          "stars_total": 340389,
           "stars_today": 715,
           "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
         },
@@ -70,7 +70,7 @@
           "url": "https://github.com/google-gemini/gemini-skills",
           "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
           "language": "Python",
-          "stars_total": 6459,
+          "stars_total": 6534,
           "stars_today": 711,
           "description_zh": "用于 Gemini API、SDK 以及模型/智能体交互的技能"
         },
@@ -80,7 +80,7 @@
           "url": "https://github.com/aquasecurity/trivy",
           "description_en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
           "language": "Go",
-          "stars_total": 41030,
+          "stars_total": 41069,
           "stars_today": 320,
           "description_zh": "在容器、Kubernetes、代码仓库、云等环境中发现漏洞、错误配置、密钥和 SBOM"
         },
@@ -90,7 +90,7 @@
           "url": "https://github.com/unitycatalog/unitycatalog",
           "description_en": "Open, Multi-modal Catalog for Data & AI",
           "language": "Java",
-          "stars_total": 3860,
+          "stars_total": 3951,
           "stars_today": 112,
           "description_zh": "面向数据与 AI 的开放多模态目录"
         },
@@ -100,7 +100,7 @@
           "url": "https://github.com/php/php-src",
           "description_en": "The PHP Interpreter",
           "language": "C",
-          "stars_total": 41958,
+          "stars_total": 41974,
           "stars_today": 41,
           "description_zh": "PHP 解释器"
         },
@@ -110,7 +110,7 @@
           "url": "https://github.com/NVIDIA/physicsnemo",
           "description_en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
           "language": "Python",
-          "stars_total": 3738,
+          "stars_total": 3788,
           "stars_today": 37,
           "description_zh": "PhysicsNeMo 是一个开源框架，用于研究、实现、训练和部署最先进的物理 AI 模型"
         },
@@ -120,7 +120,7 @@
           "url": "https://github.com/vllm-project/vllm-ascend",
           "description_en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
           "language": "Python",
-          "stars_total": 3485,
+          "stars_total": 3502,
           "stars_today": 30,
           "description_zh": "由社区维护的华为昇腾平台 vLLM 硬件插件"
         },
@@ -130,7 +130,7 @@
           "url": "https://github.com/fastrepl/anarlog",
           "description_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
           "language": "Rust",
-          "stars_total": 10389,
+          "stars_total": 10498,
           "stars_today": 16,
           "description_zh": "开源、本地优先的私密会议 AI 记事本。无需机器人、本地 SQLite、自带密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代方案。"
         }
