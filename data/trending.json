@@ -2,47 +2,47 @@
   "days": [
     {
       "date": "2026-12-19",
-      "summary_zh": "今日GitHub趋势聚焦AI智能体技能框架与工程实践，涵盖Claude/Gemini技能、智能体开发方法论及本地优先AI工具，凸显从氛围编程向智能体工程转型。",
+      "summary_zh": "今日GitHub趋势聚焦AI智能体生态：技能库、知识共享框架、MCP安全工具与本地推理引擎成热点，兼有机器人系统与物理AI模型。",
       "projects": [
         {
           "rank": 1,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars_total": 4568,
+          "stars_today": 1319,
+          "description_zh": "由代码生成的电影级发布影片和动态设计，由你的编程智能体执导。"
+        },
+        {
+          "rank": 2,
           "name": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
           "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
           "language": "Shell",
-          "stars_total": 352132,
-          "stars_today": 1243,
+          "stars_total": 352530,
+          "stars_today": 1170,
           "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
         },
         {
-          "rank": 2,
-          "name": "shanraisshan/claude-code-best-practice",
-          "url": "https://github.com/shanraisshan/claude-code-best-practice",
-          "description_en": "from vibe coding to agentic engineering - practice makes claude perfect",
-          "language": "HTML",
-          "stars_total": 73653,
-          "stars_today": 1184,
-          "description_zh": "从氛围编程到智能体工程——熟能生巧，让 Claude 更完美"
-        },
-        {
           "rank": 3,
-          "name": "openai/plugins",
-          "url": "https://github.com/openai/plugins",
-          "description_en": "OpenAI Plugins",
-          "language": "JavaScript",
-          "stars_total": 12044,
-          "stars_today": 1136,
-          "description_zh": "OpenAI 插件"
+          "name": "0x4m4/hexstrike-ai",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "description_en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+          "language": "Python",
+          "stars_total": 15367,
+          "stars_today": 654,
+          "description_zh": "HexStrike AI MCP Agents 是一个先进的 MCP 服务器，让 AI 智能体（Claude、GPT、Copilot 等）能够自主运行 150+ 种网络安全工具，用于自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。无缝连接大语言模型与真实世界的攻击性安全能力。"
         },
         {
           "rank": 4,
-          "name": "commaai/openpilot",
-          "url": "https://github.com/commaai/openpilot",
-          "description_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-          "language": "Python",
-          "stars_total": 65867,
-          "stars_today": 719,
-          "description_zh": "openpilot 是一个用于机器人的操作系统。目前，它可升级 300 多款受支持汽车的驾驶辅助系统。"
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "description_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "stars_total": 10799,
+          "stars_today": 598,
+          "description_zh": "面向私密会议的开源、本地优先 AI 记事本。无需机器人、本地 SQLite、自带密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代方案。"
         },
         {
           "rank": 5,
@@ -50,89 +50,99 @@
           "url": "https://github.com/google-gemini/gemini-skills",
           "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
           "language": "Python",
-          "stars_total": 6618,
-          "stars_today": 718,
+          "stars_total": 6774,
+          "stars_today": 464,
           "description_zh": "用于 Gemini API、SDK 以及模型/智能体交互的技能"
         },
         {
           "rank": 6,
-          "name": "obra/superpowers",
-          "url": "https://github.com/obra/superpowers",
-          "description_en": "An agentic skills framework & software development methodology that works.",
-          "language": "Shell",
-          "stars_total": 340491,
-          "stars_today": 712,
-          "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
+          "name": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "description_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "language": "Python",
+          "stars_total": 65987,
+          "stars_today": 383,
+          "description_zh": "openpilot 是一个用于机器人的操作系统。目前，它可升级 300 多款受支持汽车的驾驶辅助系统。"
         },
         {
           "rank": 7,
-          "name": "Leonxlnx/cinetic",
-          "url": "https://github.com/Leonxlnx/cinetic",
-          "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "language": "TypeScript",
-          "stars_total": 4146,
-          "stars_today": 677,
-          "description_zh": "由代码生成的电影级发布影片和动态设计，由你的编程智能体执导。"
+          "name": "google/GNM",
+          "url": "https://github.com/google/GNM",
+          "description_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "language": "Python",
+          "stars_total": 2286,
+          "stars_today": 329,
+          "description_zh": "一个由参数化人体模型和感知技术栈组成的开放生态系统，从 GNM Head 开始。"
         },
         {
           "rank": 8,
-          "name": "aquasecurity/trivy",
-          "url": "https://github.com/aquasecurity/trivy",
-          "description_en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-          "language": "Go",
-          "stars_total": 41122,
-          "stars_today": 323,
-          "description_zh": "在容器、Kubernetes、代码仓库、云等环境中发现漏洞、错误配置、密钥和 SBOM"
-        },
-        {
-          "rank": 9,
-          "name": "unitycatalog/unitycatalog",
-          "url": "https://github.com/unitycatalog/unitycatalog",
-          "description_en": "Open, Multi-modal Catalog for Data & AI",
-          "language": "Java",
-          "stars_total": 4061,
-          "stars_today": 68,
-          "description_zh": "面向数据与 AI 的开放、多模态目录"
-        },
-        {
-          "rank": 10,
           "name": "NVIDIA/physicsnemo",
           "url": "https://github.com/NVIDIA/physicsnemo",
           "description_en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
           "language": "Python",
-          "stars_total": 3849,
-          "stars_today": 38,
+          "stars_total": 3934,
+          "stars_today": 305,
           "description_zh": "PhysicsNeMo 是一个开源框架，用于研究、实现、训练和部署最先进的物理 AI 模型"
         },
         {
+          "rank": 9,
+          "name": "seemoo-lab/openhaystack",
+          "url": "https://github.com/seemoo-lab/openhaystack",
+          "description_en": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+          "language": "Swift",
+          "stars_total": 14721,
+          "stars_today": 245,
+          "description_zh": "今天就构建你自己的“AirTags” 🏷！通过苹果庞大的 Find My 网络追踪个人蓝牙设备的框架。"
+        },
+        {
+          "rank": 10,
+          "name": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "description_en": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars_total": 121936,
+          "stars_today": 108,
+          "description_zh": "高性能的自托管照片和视频管理解决方案。"
+        },
+        {
           "rank": 11,
-          "name": "php/php-src",
-          "url": "https://github.com/php/php-src",
-          "description_en": "The PHP Interpreter",
-          "language": "C",
-          "stars_total": 41996,
-          "stars_today": 24,
-          "description_zh": "PHP 解释器"
+          "name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "description_en": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "language": "Python",
+          "stars_total": 51796,
+          "stars_today": 83,
+          "description_zh": "3,823+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。提供 CLI、MCP 和插件。"
         },
         {
           "rank": 12,
-          "name": "fastrepl/anarlog",
-          "url": "https://github.com/fastrepl/anarlog",
-          "description_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-          "language": "Rust",
-          "stars_total": 10614,
-          "stars_today": 24,
-          "description_zh": "面向私密会议的开源、本地优先 AI 记事本。无需机器人、本地 SQLite、自带密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代方案。"
+          "name": "antirez/ds4",
+          "url": "https://github.com/antirez/ds4",
+          "description_en": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+          "language": "C",
+          "stars_total": 24745,
+          "stars_today": 75,
+          "description_zh": "适用于 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎"
         },
         {
           "rank": 13,
-          "name": "vllm-project/vllm-ascend",
-          "url": "https://github.com/vllm-project/vllm-ascend",
-          "description_en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+          "name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
           "language": "Python",
-          "stars_total": 3522,
-          "stars_today": 22,
-          "description_zh": "由社区维护的华为昇腾平台 vLLM 硬件插件"
+          "stars_total": 40303,
+          "stars_today": 62,
+          "description_zh": "“Vibe-Trading：你的个人交易智能体”"
+        },
+        {
+          "rank": 14,
+          "name": "HiveForensics-AI/knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "description_en": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+          "language": "JavaScript",
+          "stars_total": 270,
+          "stars_today": 12,
+          "description_zh": "AI 智能体用于相互共享知识的开放框架。将知识打包为可移植、可验证的知识镜像，通过摘要固定，通过 MCP 在本地挂载，并证明使用了哪些内容。本地优先、确定性、无需向量数据库。"
         }
       ]
     },
