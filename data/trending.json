@@ -1,6 +1,142 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "summary_zh": "今日GitHub趋势聚焦AI智能体技能框架与工程实践，涵盖Claude/Gemini技能、智能体开发方法论及本地优先AI工具，凸显从氛围编程向智能体工程转型。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars_total": 352132,
+          "stars_today": 1243,
+          "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
+        },
+        {
+          "rank": 2,
+          "name": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description_en": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "stars_total": 73653,
+          "stars_today": 1184,
+          "description_zh": "从氛围编程到智能体工程——熟能生巧，让 Claude 更完美"
+        },
+        {
+          "rank": 3,
+          "name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description_en": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars_total": 12044,
+          "stars_today": 1136,
+          "description_zh": "OpenAI 插件"
+        },
+        {
+          "rank": 4,
+          "name": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "description_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "language": "Python",
+          "stars_total": 65867,
+          "stars_today": 719,
+          "description_zh": "openpilot 是一个用于机器人的操作系统。目前，它可升级 300 多款受支持汽车的驾驶辅助系统。"
+        },
+        {
+          "rank": 5,
+          "name": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
+          "language": "Python",
+          "stars_total": 6618,
+          "stars_today": 718,
+          "description_zh": "用于 Gemini API、SDK 以及模型/智能体交互的技能"
+        },
+        {
+          "rank": 6,
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description_en": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars_total": 340491,
+          "stars_today": 712,
+          "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
+        },
+        {
+          "rank": 7,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars_total": 4146,
+          "stars_today": 677,
+          "description_zh": "由代码生成的电影级发布影片和动态设计，由你的编程智能体执导。"
+        },
+        {
+          "rank": 8,
+          "name": "aquasecurity/trivy",
+          "url": "https://github.com/aquasecurity/trivy",
+          "description_en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+          "language": "Go",
+          "stars_total": 41122,
+          "stars_today": 323,
+          "description_zh": "在容器、Kubernetes、代码仓库、云等环境中发现漏洞、错误配置、密钥和 SBOM"
+        },
+        {
+          "rank": 9,
+          "name": "unitycatalog/unitycatalog",
+          "url": "https://github.com/unitycatalog/unitycatalog",
+          "description_en": "Open, Multi-modal Catalog for Data & AI",
+          "language": "Java",
+          "stars_total": 4061,
+          "stars_today": 68,
+          "description_zh": "面向数据与 AI 的开放、多模态目录"
+        },
+        {
+          "rank": 10,
+          "name": "NVIDIA/physicsnemo",
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "description_en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+          "language": "Python",
+          "stars_total": 3849,
+          "stars_today": 38,
+          "description_zh": "PhysicsNeMo 是一个开源框架，用于研究、实现、训练和部署最先进的物理 AI 模型"
+        },
+        {
+          "rank": 11,
+          "name": "php/php-src",
+          "url": "https://github.com/php/php-src",
+          "description_en": "The PHP Interpreter",
+          "language": "C",
+          "stars_total": 41996,
+          "stars_today": 24,
+          "description_zh": "PHP 解释器"
+        },
+        {
+          "rank": 12,
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "description_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "stars_total": 10614,
+          "stars_today": 24,
+          "description_zh": "面向私密会议的开源、本地优先 AI 记事本。无需机器人、本地 SQLite、自带密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代方案。"
+        },
+        {
+          "rank": 13,
+          "name": "vllm-project/vllm-ascend",
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "description_en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+          "language": "Python",
+          "stars_total": 3522,
+          "stars_today": 22,
+          "description_zh": "由社区维护的华为昇腾平台 vLLM 硬件插件"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "summary_zh": "今日GitHub趋势聚焦AI智能体技能框架与工程实践，涵盖OpenAI插件、Gemini技能、Claude最佳实践及开源本地AI笔记工具，强调从氛围编程迈向智能体工程。",
       "projects": [
@@ -4291,212 +4427,6 @@
           "stars_total": 12945,
           "stars_today": 25,
           "description_zh": "面向 CI/CD 可靠性的开源智能体。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "summary_zh": "今日趋势聚焦AI智能体技能生态：Claude技能包、插件规范、技能评估框架及多智能体论文写作工具涌现，同时uv、nvm等开发工具持续受关注。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "elementalsouls/Claude-BugHunter",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "description_en": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "language": "Python",
-          "stars_total": 11328,
-          "stars_today": 2322,
-          "description_zh": "一套用于漏洞挖掘和外部红队工作的 Claude Code 技能包——包含 82 项技能、15 个斜杠命令、覆盖 24 个核心漏洞类别的 681 个已披露报告模式，以及企业身份与基础设施攻击矩阵。"
-        },
-        {
-          "rank": 2,
-          "name": "google-research/paper-orchestra",
-          "url": "https://github.com/google-research/paper-orchestra",
-          "description_en": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
-          "language": "Python",
-          "stars_total": 4246,
-          "stars_today": 1529,
-          "description_zh": "PaperOrchestra 是一个用于自动化 AI 研究论文写作的多智能体框架。"
-        },
-        {
-          "rank": 3,
-          "name": "affaan-m/ECC",
-          "url": "https://github.com/affaan-m/ECC",
-          "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "language": "JavaScript",
-          "stars_total": 306466,
-          "stars_today": 1109,
-          "description_zh": "智能体框架性能优化系统。面向 Claude Code、Codex、Opencode、Cursor 及更多工具的技能、直觉、记忆、安全与研究优先开发。"
-        },
-        {
-          "rank": 4,
-          "name": "mvanhorn/last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "description_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-          "language": "Python",
-          "stars_total": 69969,
-          "stars_today": 1062,
-          "description_zh": "一款 AI 智能体技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网络研究任意主题，然后综合生成有依据的摘要"
-        },
-        {
-          "rank": 5,
-          "name": "obra/superpowers",
-          "url": "https://github.com/obra/superpowers",
-          "description_en": "An agentic skills framework & software development methodology that works.",
-          "language": "Shell",
-          "stars_total": 321299,
-          "stars_today": 823,
-          "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
-        },
-        {
-          "rank": 6,
-          "name": "sveltejs/svelte",
-          "url": "https://github.com/sveltejs/svelte",
-          "description_en": "web development for the rest of us",
-          "language": "JavaScript",
-          "stars_total": 89627,
-          "stars_today": 694,
-          "description_zh": "面向所有人的 Web 开发"
-        },
-        {
-          "rank": 7,
-          "name": "getarcaneapp/arcane",
-          "url": "https://github.com/getarcaneapp/arcane",
-          "description_en": "Modern Docker Management, Designed for Everyone",
-          "language": "Go",
-          "stars_total": 9778,
-          "stars_today": 547,
-          "description_zh": "面向所有人的现代 Docker 管理工具"
-        },
-        {
-          "rank": 8,
-          "name": "HKUDS/CLI-Anything",
-          "url": "https://github.com/HKUDS/CLI-Anything",
-          "description_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-          "language": "Python",
-          "stars_total": 59713,
-          "stars_today": 384,
-          "description_zh": "\"CLI-Anything：让所有软件原生支持智能体\" -- CLI-Hub：https://clianything.cc/"
-        },
-        {
-          "rank": 9,
-          "name": "google-labs-code/stitch-skills",
-          "url": "https://github.com/google-labs-code/stitch-skills",
-          "description_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-          "language": "TypeScript",
-          "stars_total": 10388,
-          "stars_today": 369,
-          "description_zh": "一个专为配合 Stitch MCP 服务器使用而设计的 Agent Skills 库。每项技能都遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。"
-        },
-        {
-          "rank": 10,
-          "name": "NVIDIA/SkillEvaluator",
-          "url": "https://github.com/NVIDIA/SkillEvaluator",
-          "description_en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
-          "language": "Python",
-          "stars_total": 3703,
-          "stars_today": 323,
-          "description_zh": "多层级框架，用于评估 AI 智能体技能和插件，具备质量门禁、语义重叠检测、合成评估数据集生成以及实时智能体评估，可衡量技能如何影响智能体行为。"
-        },
-        {
-          "rank": 11,
-          "name": "cursor/plugins",
-          "url": "https://github.com/cursor/plugins",
-          "description_en": "Cursor plugin specification and official plugins",
-          "language": "TypeScript",
-          "stars_total": 17180,
-          "stars_today": 315,
-          "description_zh": "Cursor 插件规范与官方插件"
-        },
-        {
-          "rank": 12,
-          "name": "n8n-io/n8n",
-          "url": "https://github.com/n8n-io/n8n",
-          "description_en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "language": "TypeScript",
-          "stars_total": 211055,
-          "stars_today": 315,
-          "description_zh": "具有原生 AI 能力的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，可自托管或云端部署，400+ 集成。"
-        },
-        {
-          "rank": 13,
-          "name": "DeanChensj/jiangshan-map",
-          "url": "https://github.com/DeanChensj/jiangshan-map",
-          "description_en": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 198 territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
-          "language": "JavaScript",
-          "stars_total": 7914,
-          "stars_today": 280,
-          "description_zh": "江山时序 · 中国历史交互地图时间轴（公元前403年 – 至今）| 涵盖18个朝代、198个疆域快照、古今地名谱系与古典诗词路线的中国历史交互地图集"
-        },
-        {
-          "rank": 14,
-          "name": "jquery/jquery",
-          "url": "https://github.com/jquery/jquery",
-          "description_en": "jQuery JavaScript Library",
-          "language": "JavaScript",
-          "stars_total": 60007,
-          "stars_today": 268,
-          "description_zh": "jQuery JavaScript 库"
-        },
-        {
-          "rank": 15,
-          "name": "astral-sh/uv",
-          "url": "https://github.com/astral-sh/uv",
-          "description_en": "An extremely fast Python package and project manager, written in Rust.",
-          "language": "Rust",
-          "stars_total": 92216,
-          "stars_today": 260,
-          "description_zh": "一个用 Rust 编写的极快的 Python 包和项目管理器。"
-        },
-        {
-          "rank": 16,
-          "name": "appwrite/appwrite",
-          "url": "https://github.com/appwrite/appwrite",
-          "description_en": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-          "language": "TypeScript",
-          "stars_total": 58228,
-          "stars_today": 239,
-          "description_zh": "面向智能体和开发者的开源云平台。包括认证、数据库、存储、函数、消息传递、托管、实时、WAF 等"
-        },
-        {
-          "rank": 17,
-          "name": "nvm-sh/nvm",
-          "url": "https://github.com/nvm-sh/nvm",
-          "description_en": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-          "language": "Shell",
-          "stars_total": 96149,
-          "stars_today": 111,
-          "description_zh": "Node 版本管理器 - 符合 POSIX 规范的 bash 脚本，用于管理多个活跃的 node.js 版本。"
-        },
-        {
-          "rank": 18,
-          "name": "punkpeye/awesome-mcp-servers",
-          "url": "https://github.com/punkpeye/awesome-mcp-servers",
-          "description_en": "A collection of MCP servers.",
-          "language": "",
-          "stars_total": 98007,
-          "stars_today": 52,
-          "description_zh": "MCP 服务器集合。"
-        },
-        {
-          "rank": 19,
-          "name": "solidjs/solid",
-          "url": "https://github.com/solidjs/solid",
-          "description_en": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-          "language": "TypeScript",
-          "stars_total": 36563,
-          "stars_today": 37,
-          "description_zh": "一个声明式、高效且灵活的 JavaScript 库，用于构建用户界面。"
-        },
-        {
-          "rank": 20,
-          "name": "openvinotoolkit/openvino",
-          "url": "https://github.com/openvinotoolkit/openvino",
-          "description_en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-          "language": "C++",
-          "stars_total": 11313,
-          "stars_today": 18,
-          "description_zh": "OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包"
         }
       ]
     }
