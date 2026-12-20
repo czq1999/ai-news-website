@@ -2,7 +2,7 @@
   "days": [
     {
       "date": "2026-12-20",
-      "summary_zh": "今日趋势聚焦AI智能体生态：知识共享框架、交互协议、技能库与安全工具百花齐放，本地优先与多智能体协作成亮点。",
+      "summary_zh": "今日GitHub趋势聚焦AI智能体生态：知识共享框架、交互协议、编码代理工具、可复用技能库及本地推理与安全技能，强调本地优先与多代理协作。",
       "projects": [
         {
           "rank": 1,
@@ -10,7 +10,7 @@
           "url": "https://github.com/Leonxlnx/cinetic",
           "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
           "language": "TypeScript",
-          "stars_total": 6370,
+          "stars_total": 6659,
           "stars_today": 1368,
           "description_zh": "通过代码生成电影级发布影片和动态设计，由你的编程智能体执导。"
         },
@@ -20,7 +20,7 @@
           "url": "https://github.com/google/GNM",
           "description_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
           "language": "Python",
-          "stars_total": 3780,
+          "stars_total": 4021,
           "stars_today": 1241,
           "description_zh": "一个由参数化人体模型和感知技术栈组成的开放生态系统，从 GNM Head 开始。"
         },
@@ -30,7 +30,7 @@
           "url": "https://github.com/immich-app/immich",
           "description_en": "High performance self-hosted photo and video management solution.",
           "language": "TypeScript",
-          "stars_total": 122739,
+          "stars_total": 122880,
           "stars_today": 684,
           "description_zh": "高性能自托管照片和视频管理解决方案。"
         },
@@ -40,7 +40,7 @@
           "url": "https://github.com/debpalash/VoiceStudio",
           "description_en": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
           "language": "Python",
-          "stars_total": 131001,
+          "stars_total": 131276,
           "stars_today": 656,
           "description_zh": "VoiceStudio 是开源的、完全本地化的 ElevenLabs 替代方案——支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声书制作。"
         },
@@ -50,7 +50,7 @@
           "url": "https://github.com/sickn33/agentic-awesome-skills",
           "description_en": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
           "language": "Python",
-          "stars_total": 52561,
+          "stars_total": 52683,
           "stars_today": 613,
           "description_zh": "面向 Claude Code、Codex、Cursor 和 Gemini CLI 的 3,823+ 个可复用 AI 智能体技能。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。提供 CLI、MCP 和插件。"
         },
@@ -60,7 +60,7 @@
           "url": "https://github.com/fastrepl/anarlog",
           "description_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
           "language": "Rust",
-          "stars_total": 11475,
+          "stars_total": 11647,
           "stars_today": 532,
           "description_zh": "开源、本地优先的 AI 记事本，适用于私密会议。无需机器人、本地 SQLite、自带密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代方案。"
         },
@@ -70,7 +70,7 @@
           "url": "https://github.com/openhackai/OpenHack",
           "description_en": "The #1 Open Source Pentest Harness",
           "language": "TypeScript",
-          "stars_total": 2583,
+          "stars_total": 2789,
           "stars_today": 512,
           "description_zh": "排名第一的开源渗透测试框架"
         },
@@ -80,7 +80,7 @@
           "url": "https://github.com/google-research/harness2",
           "description_en": "",
           "language": "Python",
-          "stars_total": 30685,
+          "stars_total": 30809,
           "stars_today": 357,
           "description_zh": ""
         },
@@ -90,7 +90,7 @@
           "url": "https://github.com/HiveForensics-AI/knolo-core",
           "description_en": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
           "language": "JavaScript",
-          "stars_total": 667,
+          "stars_total": 740,
           "stars_today": 326,
           "description_zh": "AI 智能体用于相互共享知识的开放框架。将知识打包为可移植、可验证的知识镜像，通过摘要固定，经由 MCP 在本地挂载，并证明使用了哪些内容。本地优先、确定性、无需向量数据库。"
         },
@@ -100,7 +100,7 @@
           "url": "https://github.com/antirez/ds4",
           "description_en": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
           "language": "C",
-          "stars_total": 24980,
+          "stars_total": 25019,
           "stars_today": 202,
           "description_zh": "面向 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎。"
         },
@@ -110,7 +110,7 @@
           "url": "https://github.com/SnailSploit/Claude-Red",
           "description_en": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
           "language": "Python",
-          "stars_total": 12805,
+          "stars_total": 12880,
           "stars_today": 191,
           "description_zh": "claude-red 是一个为 Claude 技能系统精心策划的进攻性安全技能库。每个技能都是一个结构化的 SKILL.md 文件，为 Claude 注入针对特定攻击面的专家级方法论——从 SQL 注入到 shellcode，从 EDR 规避到漏洞利用开发。"
         },
@@ -120,7 +120,7 @@
           "url": "https://github.com/1jehuang/jcode",
           "description_en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
           "language": "Rust",
-          "stars_total": 22926,
+          "stars_total": 23002,
           "stars_today": 180,
           "description_zh": "用 Rust 编写的高性能编码智能体框架，专为繁重的多智能体开发工作流而构建"
         },
@@ -130,19 +130,9 @@
           "url": "https://github.com/ag-ui-protocol/ag-ui",
           "description_en": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
           "language": "TypeScript",
-          "stars_total": 23205,
+          "stars_total": 23281,
           "stars_today": 91,
           "description_zh": "AG-UI：智能体-用户交互协议。将智能体引入前端应用。"
-        },
-        {
-          "rank": 14,
-          "name": "ZigZagBoi1/V14.00-v14.23-Research",
-          "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
-          "description_en": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-          "language": "Assembly",
-          "stars_total": 880,
-          "stars_today": 42,
-          "description_zh": "开源的 PS5 14.00 内核读写 V14.00-14.23 越狱研究。内核读写已完成。克隆它并构建你自己的版本。"
         }
       ]
     },
