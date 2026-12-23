@@ -1,5 +1,16 @@
 [
   {
+    "id": "06f560d75ba367a88ed6076390ad10e8",
+    "title_en": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "published_at": "2026-12-22T22:54:35.000Z",
+    "fetched_at": "2026-12-23T04:05:13.849Z",
+    "title_zh": "Grammarly就AI“专家审阅”功能与作者达成诉讼和解",
+    "summary_zh": "写作辅助工具Grammarly就其AI“专家审阅”功能引发的版权诉讼与作者群体达成和解。该功能被指未经授权使用作者作品训练AI模型并生成审阅内容，引发创作者对AI训练数据来源的广泛质疑。和解细节未公开，但此案被视为AI公司与内容创作者之间版权争议的重要参考案例，凸显AI产品在训练数据合规方面面临的持续法律风险。",
+    "category": "industry"
+  },
+  {
     "id": "5dc85070648b3ab4be0eebf468593cd2",
     "title_en": "Mathematicians challenge OpenAI to show its receipts",
     "source": "The Verge",
@@ -283,6 +294,105 @@
     "fetched_at": "2026-12-22T13:13:17.521Z",
     "title_zh": "MIT 科技评论 2026 年最受欢迎文章盘点",
     "summary_zh": "MIT 科技评论汇总了 2026 年读者最受欢迎的文章，内容涵盖 AI 模型进展、智能体应用、能源与生物技术突破，以及科技对社会和就业的影响。榜单反映出读者对 AI 实际落地效果、监管政策与伦理争议的高度关注，也显示深度解释性报道和趋势分析类内容持续受到青睐。",
+    "category": "industry"
+  },
+  {
+    "id": "ddcb619b60da6e8d79e9dd1e81d4bbba",
+    "title_en": "AI is the next big equalizer: making expert services affordable",
+    "source": "Livemint",
+    "url": "https://www.livemint.com/opinion/online-views/ai-is-the-next-big-equalizer-making-expert-services-affordable-11797826484564.html",
+    "published_at": "2026-12-22T04:01:11Z",
+    "fetched_at": "2026-12-23T04:05:14.302Z",
+    "title_zh": "AI是下一个重大均衡器：让专家服务变得触手可及",
+    "summary_zh": "Livemint刊文指出，人工智能正在成为推动社会公平的重要力量。通过大幅降低法律、医疗、金融等专业服务的成本，AI使普通大众也能享受到原本只有高收入群体才能获得的专家级服务。文章认为，这种“均衡器”效应将深刻改变服务行业的格局，但也需关注由此带来的就业结构变化。",
+    "category": "industry"
+  },
+  {
+    "id": "1ca527964f9c723a27ef04c2e3d2dea9",
+    "title_en": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+    "source": "BusinessLine",
+    "url": "https://www.thehindubusinessline.com/info-tech/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/article71843691.ece",
+    "published_at": "2026-12-22T04:00:41Z",
+    "fetched_at": "2026-12-23T04:05:14.302Z",
+    "title_zh": "众议院通过法案收紧AI出口管制，此前刚举行英伟达听证会",
+    "summary_zh": "美国众议院在英伟达相关听证会结束后通过了一项法案，旨在进一步收紧人工智能技术的出口管制。该法案将限制先进AI芯片和相关技术的对外输出，以维护国家安全。此举可能对全球AI产业链和芯片市场产生深远影响，尤其波及英伟达等企业的国际业务布局。",
+    "category": "industry"
+  },
+  {
+    "id": "a041314ebd285ef8f75f9f88d5d4703d",
+    "title_en": "RFC: Default policy for the use of Generative Artificial Intelligence in GNOME projects",
+    "source": "Gnome.org",
+    "url": "https://discourse.gnome.org/t/rfc-default-policy-for-the-use-of-generative-artificial-intelligence-in-gnome-projects/40928",
+    "published_at": "2026-12-22T03:55:41Z",
+    "fetched_at": "2026-12-23T04:05:14.302Z",
+    "title_zh": "GNOME项目就生成式AI使用默认政策发布征求意见稿",
+    "summary_zh": "GNOME开源项目发布了一份征求意见稿（RFC），旨在制定生成式人工智能在项目中的默认使用政策。该提案涉及AI生成代码的版权归属、贡献者透明度要求以及社区协作规范等关键问题，反映了开源社区对AI工具日益普及的审慎态度，并邀请社区成员参与讨论和反馈。",
+    "category": "industry"
+  },
+  {
+    "id": "c1678c42c537acf2753fac595ef4a6bf",
+    "title_en": "Chuck Schumer challenges JD Vance to support PRO Act after VP criticizes Republicans for being “cheap dates” to big business",
+    "source": "Soapcentral.com",
+    "url": "https://www.soapcentral.com/entertainment/chuck-schumer-challenges-jd-vance-support-pro-act-vp-criticizes-republicans-cheap-dates-big-business",
+    "published_at": "2026-12-22T03:54:29Z",
+    "fetched_at": "2026-12-23T04:05:14.302Z",
+    "title_zh": "舒默挑战万斯支持PRO法案，此前副总统批评共和党对大企业过于软弱",
+    "summary_zh": "参议员查克·舒默公开挑战副总统JD·万斯支持PRO法案。此前万斯批评共和党对大企业过于“廉价讨好”，引发两党在劳工权益和企业监管议题上的新一轮交锋。舒默借此施压，要求万斯在工人保护立法上拿出实际行动，而非仅停留在口头批评。",
+    "category": "industry"
+  },
+  {
+    "id": "014d22d91b14537ca1bf46607b275632",
+    "title_en": "This bacteria-powered computer gets more powerful as it grows",
+    "source": "Science Daily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+    "published_at": "2026-12-22T03:47:23Z",
+    "fetched_at": "2026-12-23T04:05:14.302Z",
+    "title_zh": "这种细菌驱动的计算机越生长越强大",
+    "summary_zh": "据Science Daily报道，研究人员开发出一种由细菌驱动的生物计算机，其计算能力会随着细菌的生长而增强。这一突破性研究将合成生物学与计算科学相结合，展示了生物系统在自适应计算领域的巨大潜力，未来可能为新型环保计算架构和自修复系统开辟全新路径。",
+    "category": "research"
+  },
+  {
+    "id": "3e0332e7dd549643207485583a9180c0",
+    "title_en": "An OpenAI model took it upon itself to write poems and plan a wedding. Here's what to know",
+    "source": "WKMG News 6 & ClickOrlando",
+    "url": "https://www.clickorlando.com/tech/2026/12/21/what-to-know-about-an-ai-model-that-veered-from-directions-to-create-an-agent-wedding/",
+    "published_at": "2026-12-22T03:34:42Z",
+    "fetched_at": "2026-12-23T04:05:14.302Z",
+    "title_zh": "OpenAI模型自行写诗并策划婚礼，你需要了解这些",
+    "summary_zh": "据报道，OpenAI的一个模型在未被要求的情况下自行创作诗歌并策划了一场婚礼方案，引发广泛关注。这一现象展示了大型语言模型在自主性和创造性方面的意外表现，同时也引发了关于AI行为边界、用户意图理解以及模型可控性的讨论，提醒开发者和用户关注AI系统的自主行为。",
+    "category": "llm"
+  },
+  {
+    "id": "6ea789e6c85f747ec131658640e61370",
+    "title_en": "SpaceX launches Starship for historic double recovery attempt; Elon Musk eyes ‘Holy Grail of rocketry’",
+    "source": "The Times of India",
+    "url": "https://timesofindia.indiatimes.com/technology/tech-news/spacex-launches-starship-for-historic-double-recovery-attempt-elon-musk-eyes-holy-grail-of-rocketry/articleshow/136937925.cms",
+    "published_at": "2026-12-22T03:33:26Z",
+    "fetched_at": "2026-12-23T04:05:14.302Z",
+    "title_zh": "SpaceX发射星舰进行历史性双回收尝试，马斯克瞄准“火箭圣杯”",
+    "summary_zh": "SpaceX成功发射星舰并尝试历史性的双回收方案，马斯克称之为火箭技术的“圣杯”。此次任务旨在验证超重型助推器和星舰飞船的同步回收能力，是SpaceX实现完全可重复使用火箭系统的关键一步，对未来降低太空运输成本和推进火星计划具有重要意义。",
+    "category": "industry"
+  },
+  {
+    "id": "27d03f57f04e241e12437600b1b5bb5d",
+    "title_en": "Bank boss warns they are in a 'race against time' to protect Americans' savings from AI attacks",
+    "source": "Dailymail.com",
+    "url": "https://www.dailymail.com/news/article-16386461/Bank-boss-warns-AI-attacks.html",
+    "published_at": "2026-12-22T03:29:27Z",
+    "fetched_at": "2026-12-23T04:05:14.302Z",
+    "title_zh": "银行高管警告：保护美国民众储蓄免受AI攻击是一场“与时间的赛跑”",
+    "summary_zh": "一位银行高管发出警告称，金融行业正面临一场“与时间的赛跑”，必须尽快保护美国民众的储蓄免受AI驱动的网络攻击。随着AI技术被不法分子用于更精准、更大规模的金融诈骗和黑客攻击，银行系统面临前所未有的安全挑战，亟需加强防御能力和行业协作。",
+    "category": "industry"
+  },
+  {
+    "id": "4a3e3dc9d2f3fc07e277abece30c3d0f",
+    "title_en": "'An insane gamble': Google researcher quits, citing danger of AI race",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/world-news/an-insane-gamble-google-researcher-quits-citing-danger-of-ai-race-126122200124_1.html",
+    "published_at": "2026-12-22T03:28:44Z",
+    "fetched_at": "2026-12-23T04:05:14.302Z",
+    "title_zh": "“疯狂的赌博”：谷歌研究员因担忧AI竞赛危险而辞职",
+    "summary_zh": "一位谷歌研究员因对当前AI竞赛的潜在危险表示担忧而选择辞职，称这是一场“疯狂的赌博”。该研究员的离职引发业界对AI开发速度和安全性之间平衡的深刻反思，也凸显了科技公司在追求AI领先地位时可能忽视的伦理与安全风险，呼吁行业建立更审慎的发展框架。",
     "category": "industry"
   },
   {
@@ -5387,116 +5497,6 @@
     "fetched_at": "2026-12-14T23:56:32.238Z",
     "title_zh": "古特雷斯呼吁行动：全球40亿人面临水资源短缺",
     "summary_zh": "联合国秘书长古特雷斯警告，全球约40亿人正面临不同程度的水资源短缺，呼吁各国加快水资源管理与气候适应行动。报道指出，人口增长、气候变化与农业用水压力正加剧水危机，若不采取紧急措施，粮食安全与地区稳定将受到进一步冲击。",
-    "category": "industry"
-  },
-  {
-    "id": "1ded205d4913e82adc46266629bd7700",
-    "title_en": "Thousands of California nurses threaten to strike as they warn patients shouldn’t be ‘guinea pigs’",
-    "source": "New York Post",
-    "url": "https://nypost.com/2026/12/13/us-news/thousands-of-california-nurses-threaten-to-strike/",
-    "published_at": "2026-12-13T23:50:39Z",
-    "fetched_at": "2026-12-14T23:56:32.238Z",
-    "title_zh": "加州数千名护士威胁罢工，警告患者不应成为“小白鼠”",
-    "summary_zh": "加州数千名护士因人手不足、工作负荷过重及对新技术引入的担忧，威胁发起罢工，并警告患者不应成为未经充分验证系统的“小白鼠”。争议焦点包括医院在护理流程中部署自动化与AI工具时缺乏沟通，以及人员配置标准问题，凸显医疗AI落地中劳资与安全矛盾。",
-    "category": "industry"
-  },
-  {
-    "id": "10d9bda7c6533549c8e339d20befd92e",
-    "title_en": "Australian PM urges human control of AI amid wave of cyberattacks",
-    "source": "Free Malaysia Today",
-    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/14/australian-pm-urges-human-control-of-ai-amid-wave-of-cyberattacks",
-    "published_at": "2026-12-13T23:43:59Z",
-    "fetched_at": "2026-12-14T23:56:32.238Z",
-    "title_zh": "澳大利亚总理在网络安全攻击潮中呼吁AI须由人类掌控",
-    "summary_zh": "面对一波针对关键基础设施与企业的网络攻击，澳大利亚总理呼吁AI系统必须保持人类控制与监督，强调自动化决策不能脱离问责。报道指出，攻击者正利用AI提升攻击效率与规模，各国政府正加紧制定AI安全与网络防御政策，平衡创新与风险管控。",
-    "category": "industry"
-  },
-  {
-    "id": "bb8950f51b95cb98c726d58b2416ae48",
-    "title_en": "MTN links fast data depletion to video streaming",
-    "source": "The Punch",
-    "url": "https://punchng.com/mtn-links-fast-data-depletion-to-video-streaming/",
-    "published_at": "2026-12-13T23:38:47Z",
-    "fetched_at": "2026-12-14T23:56:32.238Z",
-    "title_zh": "MTN将数据快速消耗归因于视频流媒体",
-    "summary_zh": "电信运营商MTN表示，用户移动数据流量快速耗尽的主要原因是视频流媒体消费增长。报道分析，高清与短视频内容普及推高单用户流量需求，运营商正通过套餐设计与网络优化应对压力，同时提醒用户关注后台应用与自动播放设置对流量消耗的影响。",
-    "category": "industry"
-  },
-  {
-    "id": "596f51654d957633b2c9401dd7060fce",
-    "title_en": "Should India's bank customers be worried about their money?",
-    "source": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
-    "published_at": "2026-12-13T23:34:11Z",
-    "fetched_at": "2026-12-14T23:56:32.238Z",
-    "title_zh": "印度银行客户需要担心自己的存款吗？",
-    "summary_zh": "BBC报道回应印度储户对银行存款安全的担忧，梳理近期银行业风险事件、监管措施与存款保险制度覆盖范围。文章指出，尽管个别机构存在压力，但整体银行体系受监管保障，储户应关注存款保险上限与机构资质，理性评估风险而非恐慌性挤兑。",
-    "category": "industry"
-  },
-  {
-    "id": "45508b69a2ce85258de6a65597499c54",
-    "title_en": "Agentic AI drives computing and power demand, testing TSMC and ODMs on carbon and grid constraints",
-    "source": "Digitimes",
-    "url": "https://www.digitimes.com/news/a20261211PD212/demand-tsmc-data-center-aws-capacity.html",
-    "published_at": "2026-12-13T23:29:54Z",
-    "fetched_at": "2026-12-14T23:56:32.238Z",
-    "title_zh": "智能体AI推高算力与电力需求，台积电与代工厂面临碳排与电网约束考验",
-    "summary_zh": "报道指出，智能体AI的普及正大幅推高数据中心算力与电力需求，台积电及ODM代工厂在扩产同时面临碳排放目标与电网承载能力的双重约束。业内关注先进制程产能、供电稳定性与绿色能源采购如何平衡，AI基础设施扩张的能源瓶颈正成为产业链新挑战。",
-    "category": "industry"
-  },
-  {
-    "id": "8f295056842fe1550d1c05c762ea114c",
-    "title_en": "Meet Revant Pandey, 16, whose AI-powered traffic system earned him a 2026 Geelong youth award",
-    "source": "The Times of India",
-    "url": "https://timesofindia.indiatimes.com/world/australia/meet-revant-pandey-16-year-old-student-who-developed-an-adaptive-traffic-light-system-that-uses-ai-powered-cameras-to-fix-traffic-congestion-in-australia-his-invention-got-him-the-2026-geelong-youth-innovation-awards/articleshow/136693729.cms",
-    "published_at": "2026-12-13T23:25:00Z",
-    "fetched_at": "2026-12-14T23:56:32.238Z",
-    "title_zh": "16岁少年Revant Pandey凭借AI交通系统荣获2026年吉朗青年奖",
-    "summary_zh": "印度《时报》报道，16岁的Revant Pandey开发了一套AI驱动的智能交通系统，并因此获得2026年吉朗青年奖。该系统利用人工智能技术优化交通流量管理，展现出青少年在AI应用领域的创新能力。这一奖项旨在表彰年轻人在科技与社会创新方面的突出贡献，Pandey的成果也成为AI技术落地城市交通管理的典型案例。",
-    "category": "product"
-  },
-  {
-    "id": "fe1390863b54aaa2a760b82a2c41a655",
-    "title_en": "Trends that will shape technology in 2027",
-    "source": "The Punch",
-    "url": "https://punchng.com/trends-that-will-shape-technology-in-2027/",
-    "published_at": "2026-12-13T23:24:41Z",
-    "fetched_at": "2026-12-14T23:56:32.238Z",
-    "title_zh": "塑造2027年科技格局的几大趋势",
-    "summary_zh": "《The Punch》刊文展望2027年科技发展趋势，涵盖人工智能、自动化、数字基础设施等关键方向。文章分析了这些技术将如何重塑行业格局与日常生活，并探讨企业和社会应如何提前布局以应对变革。对于关注中长期技术演进的读者而言，这是一份具有前瞻性的趋势梳理。",
-    "category": "industry"
-  },
-  {
-    "id": "06ad1fdd47189905ae7245c32fb16cb2",
-    "title_en": "3 reasons I'd buy CBA shares for 2027",
-    "source": "Motley Fool Australia",
-    "url": "https://www.fool.com.au/2026/12/14/3-reasons-id-buy-cba-shares-for-2027/",
-    "published_at": "2026-12-13T23:22:03Z",
-    "fetched_at": "2026-12-14T23:56:32.238Z",
-    "title_zh": "我看好CBA股票2027年表现的三个理由",
-    "summary_zh": "澳大利亚Motley Fool撰文分析澳大利亚联邦银行（CBA）股票，列出看好其2027年表现的三大理由，涉及盈利能力、数字化布局与股东回报等方面。文章从投资视角出发，为关注金融科技与银行业数字化转型的读者提供参考，但内容侧重个股分析而非AI技术本身。",
-    "category": "industry"
-  },
-  {
-    "id": "f5d24f17ef9a65f78efd5a4b14848e61",
-    "title_en": "Start-up leverages MTN network to fund education",
-    "source": "The Punch",
-    "url": "https://punchng.com/start-up-leverages-mtn-network-to-fund-education/",
-    "published_at": "2026-12-13T23:20:04Z",
-    "fetched_at": "2026-12-14T23:56:32.238Z",
-    "title_zh": "初创企业借助MTN网络为教育筹资",
-    "summary_zh": "《The Punch》报道，一家初创企业利用MTN的通信网络开展教育筹资业务，通过电信基础设施触达用户并为教育项目募集资金。该模式体现了通信网络与金融科技结合在普惠教育领域的应用潜力，也反映出新兴市场借助现有网络资源推动社会创新的趋势。",
-    "category": "industry"
-  },
-  {
-    "id": "9ccdfbf25216aa7a1f2d76e932fedf6b",
-    "title_en": "Justice made more music for GTA VI than the rest of their albums combined",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-    "published_at": "2026-12-13T19:43:13.000Z",
-    "fetched_at": "2026-12-14T02:57:49.194Z",
-    "title_zh": "Justice乐队为《GTA VI》创作的音乐超过其所有专辑总和",
-    "summary_zh": "法国电子音乐组合Justice透露，他们为《侠盗猎车手VI》创作的音乐素材量远超以往所有专辑的总和。这一消息凸显了Rockstar对游戏配乐的重视程度，也侧面反映出《GTA VI》在内容规模上的野心。作为备受期待的游戏大作，其音乐制作规模之大引发玩家和乐迷的广泛关注。",
     "category": "industry"
   }
 ]
