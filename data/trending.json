@@ -2,237 +2,177 @@
   "days": [
     {
       "date": "2026-12-24",
-      "summary_zh": "今日GitHub趋势聚焦AI工程与LLM推理部署，MLflow、vLLM、n8n领衔；数据验证、流处理及前端框架亦受关注。",
+      "summary_zh": "今日趋势聚焦AI智能体与技能生态：UI/UX设计技能、Gemini演示工具、谷歌Agent技能、NVIDIA电脑操作智能体、多机器人编排及代码审查工具，提示词社区与实时换脸亦受关注。",
       "projects": [
         {
           "rank": 1,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars_total": 209812,
+          "stars_today": 3007,
+          "description_zh": "Orca 让你使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一组机器人。支持桌面端、移动端和远程运行时。"
+        },
+        {
+          "rank": 2,
           "name": "NVIDIA/NOCA",
           "url": "https://github.com/NVIDIA/NOCA",
           "description_en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
           "language": "Python",
-          "stars_total": 11333,
-          "stars_today": 2957,
+          "stars_total": 11750,
+          "stars_today": 1654,
           "description_zh": "NVIDIA 开放计算机智能体（NOCA）：一个计算机使用智能体和 CLI，用于在隔离的目标机器上执行桌面、浏览器和终端工作流。"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "name": "nextlevelbuilder/ui-ux-pro-max-skill",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
           "description_en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
           "language": "Python",
-          "stars_total": 168743,
-          "stars_today": 1249,
+          "stars_total": 169225,
+          "stars_today": 1267,
           "description_zh": "一个 AI 技能，为跨多个平台构建专业 UI/UX 提供设计智能。"
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "description_en": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "language": "TypeScript",
+          "stars_total": 110401,
+          "stars_today": 1050,
+          "description_zh": "从任何电脑或手机控制 Claude Code、Codex 等工具的最佳方式"
+        },
+        {
+          "rank": 5,
           "name": "kalil0321/reverse-api-engineer",
           "url": "https://github.com/kalil0321/reverse-api-engineer",
           "description_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
           "language": "Python",
-          "stars_total": 8815,
+          "stars_total": 9342,
           "stars_today": 851,
           "description_zh": "将任何网站逆向工程为带类型的 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。"
         },
         {
-          "rank": 4,
-          "name": "ruvnet/RuView",
-          "url": "https://github.com/ruvnet/RuView",
-          "description_en": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-          "language": "Rust",
-          "stars_total": 110142,
-          "stars_today": 649,
-          "description_zh": "π RuView 将普通 WiFi 信号转化为实时空间智能、生命体征监测和存在检测——完全无需任何视频像素。"
-        },
-        {
-          "rank": 5,
-          "name": "earendil-works/pi",
-          "url": "https://github.com/earendil-works/pi",
-          "description_en": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-          "language": "TypeScript",
-          "stars_total": 129047,
-          "stars_today": 526,
-          "description_zh": "AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI"
-        },
-        {
           "rank": 6,
+          "name": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab",
+          "description_en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "language": "JavaScript",
+          "stars_total": 8981,
+          "stars_today": 550,
+          "description_zh": "用于构建和复现 Gemini 模型演示的技能、提示词和脚本"
+        },
+        {
+          "rank": 7,
+          "name": "hacksider/Deep-Live-Cam",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "description_en": "real time face swap and one-click video deepfake with only a single image",
+          "language": "Python",
+          "stars_total": 101611,
+          "stars_today": 447,
+          "description_zh": "仅需一张图片即可实现实时换脸和一键视频深度伪造"
+        },
+        {
+          "rank": 8,
           "name": "alibaba/open-code-review",
           "url": "https://github.com/alibaba/open-code-review",
           "description_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
           "language": "Go",
-          "stars_total": 60464,
-          "stars_today": 414,
+          "stars_total": 60647,
+          "stars_today": 440,
           "description_zh": "安全、快速、高效，并已在阿里巴巴规模下经过实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精确到行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。"
         },
         {
-          "rank": 7,
-          "name": "mrdoob/three.js",
-          "url": "https://github.com/mrdoob/three.js",
-          "description_en": "JavaScript 3D Library.",
-          "language": "JavaScript",
-          "stars_total": 122364,
-          "stars_today": 150,
-          "description_zh": "JavaScript 3D 库。"
-        },
-        {
-          "rank": 8,
-          "name": "n8n-io/n8n",
-          "url": "https://github.com/n8n-io/n8n",
-          "description_en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "language": "TypeScript",
-          "stars_total": 215200,
-          "stars_today": 139,
-          "description_zh": "具有原生 AI 能力的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，支持自托管或云端部署，提供 400 多种集成。"
-        },
-        {
           "rank": 9,
-          "name": "vllm-project/vllm",
-          "url": "https://github.com/vllm-project/vllm",
-          "description_en": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-          "language": "Python",
-          "stars_total": 99451,
-          "stars_today": 55,
-          "description_zh": "面向大语言模型的高吞吐量、高内存效率推理与服务引擎"
+          "name": "anthropics/sandbox-runtime",
+          "url": "https://github.com/anthropics/sandbox-runtime",
+          "description_en": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+          "language": "TypeScript",
+          "stars_total": 8128,
+          "stars_today": 429,
+          "description_zh": "一款轻量级沙箱工具，可在操作系统层面强制对任意进程实施文件系统和网络限制，无需容器。"
         },
         {
           "rank": 10,
-          "name": "golang/go",
-          "url": "https://github.com/golang/go",
-          "description_en": "The Go programming language",
-          "language": "Go",
-          "stars_total": 138429,
-          "stars_today": 45,
-          "description_zh": "Go 编程语言"
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "description_en": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "language": "TypeScript",
+          "stars_total": 129192,
+          "stars_today": 424,
+          "description_zh": "AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI"
         },
         {
           "rank": 11,
-          "name": "pydantic/pydantic",
-          "url": "https://github.com/pydantic/pydantic",
-          "description_en": "Data validation using Python type hints",
+          "name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "description_en": "Public repository for Agent Skills",
           "language": "Python",
-          "stars_total": 30236,
-          "stars_today": 34,
-          "description_zh": "使用 Python 类型提示进行数据验证"
+          "stars_total": 211541,
+          "stars_today": 417,
+          "description_zh": "智能体技能的公共仓库"
         },
         {
           "rank": 12,
-          "name": "appwrite/appwrite",
-          "url": "https://github.com/appwrite/appwrite",
-          "description_en": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-          "language": "TypeScript",
-          "stars_total": 59260,
-          "stars_today": 34,
-          "description_zh": "面向智能体和开发者的开源云平台。包括认证、数据库、存储、函数、消息、托管、实时通信、WAF 等"
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "description_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "stars_total": 13927,
+          "stars_today": 378,
+          "description_zh": "开源、本地优先的 AI 记事本，适用于私密会议。无需机器人、本地 SQLite、自带密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代方案。"
         },
         {
           "rank": 13,
-          "name": "sveltejs/svelte",
-          "url": "https://github.com/sveltejs/svelte",
-          "description_en": "web development for the rest of us",
-          "language": "JavaScript",
-          "stars_total": 90257,
-          "stars_today": 24,
-          "description_zh": "为所有人打造的 Web 开发"
+          "name": "google/skills",
+          "url": "https://github.com/google/skills",
+          "description_en": "Agent Skills for Google products and technologies",
+          "language": "Python",
+          "stars_total": 27240,
+          "stars_today": 265,
+          "description_zh": "适用于 Google 产品和技术的智能体技能"
         },
         {
           "rank": 14,
-          "name": "keycloak/keycloak",
-          "url": "https://github.com/keycloak/keycloak",
-          "description_en": "Open Source Identity and Access Management For Modern Applications and Services",
-          "language": "Java",
-          "stars_total": 38636,
-          "stars_today": 23,
-          "description_zh": "面向现代应用和服务的开源身份与访问管理"
+          "name": "f/prompts.chat",
+          "url": "https://github.com/f/prompts.chat",
+          "description_en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+          "language": "MDX",
+          "stars_total": 180794,
+          "stars_today": 146,
+          "description_zh": "前身为 Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示词。免费且开源——可为你的组织自托管，完全保护隐私。"
         },
         {
           "rank": 15,
-          "name": "apache/kafka",
-          "url": "https://github.com/apache/kafka",
-          "description_en": "Apache Kafka - A distributed event streaming platform",
-          "language": "Java",
-          "stars_total": 34477,
-          "stars_today": 17,
-          "description_zh": "Apache Kafka——分布式事件流平台"
+          "name": "pydantic/monty",
+          "url": "https://github.com/pydantic/monty",
+          "description_en": "A secure Python sandbox, written in Rust, for code written by AI.",
+          "language": "Rust",
+          "stars_total": 9747,
+          "stars_today": 124,
+          "description_zh": "用 Rust 编写的安全 Python 沙箱，用于运行 AI 编写的代码。"
         },
         {
           "rank": 16,
-          "name": "electron/electron",
-          "url": "https://github.com/electron/electron",
-          "description_en": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-          "language": "C++",
-          "stars_total": 124549,
-          "stars_today": 17,
-          "description_zh": "使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用"
+          "name": "BerriAI/litellm",
+          "url": "https://github.com/BerriAI/litellm",
+          "description_en": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+          "language": "Python",
+          "stars_total": 65678,
+          "stars_today": 80,
+          "description_zh": "最快、最轻量的 AI 网关。采用 Rust 核心与 Python SDK。以 OpenAI（或原生）格式调用 100+ LLM API，支持成本追踪、防护栏、负载均衡和日志记录 [Bedrock、Azure、OpenAI、Anthropic、OpenAI、VertexAI、vLLM、Nvidia NIM]"
         },
         {
           "rank": 17,
-          "name": "mlflow/mlflow",
-          "url": "https://github.com/mlflow/mlflow",
-          "description_en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+          "name": "x119/OpenIHU",
+          "url": "https://github.com/x119/OpenIHU",
+          "description_en": "Take control of your Volvo.",
           "language": "Python",
-          "stars_total": 29625,
-          "stars_today": 14,
-          "description_zh": "面向智能体、大语言模型和机器学习模型的开源 AI 工程平台。MLflow 让各种规模的团队都能调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型和数据的访问。"
-        },
-        {
-          "rank": 18,
-          "name": "gohugoio/hugo",
-          "url": "https://github.com/gohugoio/hugo",
-          "description_en": "The world’s fastest framework for building websites.",
-          "language": "Go",
-          "stars_total": 90929,
-          "stars_today": 14,
-          "description_zh": "世界上构建网站最快的框架。"
-        },
-        {
-          "rank": 19,
-          "name": "mongodb/mongo",
-          "url": "https://github.com/mongodb/mongo",
-          "description_en": "The MongoDB Database",
-          "language": "C++",
-          "stars_total": 28801,
-          "stars_today": 7,
-          "description_zh": "MongoDB 数据库"
-        },
-        {
-          "rank": 20,
-          "name": "dmlc/xgboost",
-          "url": "https://github.com/dmlc/xgboost",
-          "description_en": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-          "language": "C++",
-          "stars_total": 29190,
-          "stars_today": 5,
-          "description_zh": "可扩展、可移植且分布式的梯度提升（GBDT、GBRT 或 GBM）库，支持 Python、R、Java、Scala、C 等多种语言。可在单机、Hadoop、Spark、Dask、Flink 和 DataFlow 上运行"
-        },
-        {
-          "rank": 21,
-          "name": "eslint/eslint",
-          "url": "https://github.com/eslint/eslint",
-          "description_en": "Find and fix problems in your JavaScript code.",
-          "language": "JavaScript",
-          "stars_total": 27787,
-          "stars_today": 4,
-          "description_zh": "查找并修复 JavaScript 代码中的问题。"
-        },
-        {
-          "rank": 22,
-          "name": "evanw/esbuild",
-          "url": "https://github.com/evanw/esbuild",
-          "description_en": "An extremely fast bundler for the web",
-          "language": "Go",
-          "stars_total": 40340,
-          "stars_today": 4,
-          "description_zh": "一个极快的 Web 打包工具"
-        },
-        {
-          "rank": 23,
-          "name": "solidjs/solid",
-          "url": "https://github.com/solidjs/solid",
-          "description_en": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-          "language": "TypeScript",
-          "stars_total": 37219,
-          "stars_today": 1,
-          "description_zh": "一个声明式、高效且灵活的 JavaScript 库，用于构建用户界面。"
+          "stars_total": 177,
+          "stars_today": 37,
+          "description_zh": "掌控你的沃尔沃。"
         }
       ]
     },
