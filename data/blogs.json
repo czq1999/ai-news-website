@@ -1,5 +1,126 @@
 [
   {
+    "id": "fb9b58d707e36837305faadad49d238b",
+    "title_en": "2026年上半年全球常规被利用漏洞全景分析",
+    "source": "secrss.com",
+    "url": "https://www.secrss.com/articles/90749",
+    "published_at": "2026-12-25T22:19:55.941Z",
+    "fetched_at": "2026-12-25T22:19:55.941Z",
+    "title_zh": "2026年上半年全球常规被利用漏洞全景分析",
+    "summary_zh": "本文从全球视角梳理2026年上半年常规被利用漏洞的趋势，分析漏洞类型分布、受影响产品类别、利用链组合方式以及补丁滞后带来的风险。内容强调基于在野利用证据的优先级排序，结合资产暴露面与缓解措施，提出面向企业的漏洞修复节奏与监控建议，为安全运营和风险管理提供数据支撑。",
+    "topic": "security"
+  },
+  {
+    "id": "5bc34d9cbc65be6a1ccf522deb39899d",
+    "title_en": "CVE-2026-123007 Nginx HTTP/2 流控窗口整数下溢漏洞 ...",
+    "source": "xz.aliyun.com",
+    "url": "https://xz.aliyun.com/news/93402",
+    "published_at": "2026-12-25T22:19:55.941Z",
+    "fetched_at": "2026-12-25T22:19:55.941Z",
+    "title_zh": "CVE-2026-123007 Nginx HTTP/2流控窗口整数下溢漏洞分析",
+    "summary_zh": "本文分析CVE-2026-123007，Nginx HTTP/2流控窗口整数下溢漏洞的成因与影响。文章解析HTTP/2流控窗口计算中的整数下溢如何被触发，可能导致连接异常、资源耗尽或拒绝服务，并给出受影响版本、复现思路与缓解措施，包括升级补丁、限制HTTP/2暴露面及监控异常连接行为，帮助运维与安全人员快速评估风险。",
+    "topic": "security"
+  },
+  {
+    "id": "1509d35772d7331b6e79be5063a82af5",
+    "title_en": "安全加固手册",
+    "source": "ieisystem.com",
+    "url": "https://www.ieisystem.com/global/file/2024-08-12/17234501006262c975afc90a667f4477019145a18b921b11.pdf",
+    "published_at": "2026-12-25T22:19:55.940Z",
+    "fetched_at": "2026-12-25T22:19:55.940Z",
+    "title_zh": "安全加固手册",
+    "summary_zh": "该安全加固手册面向服务器与操作系统环境，系统整理账号口令、SSH与远程访问、防火墙与端口、服务裁剪、内核参数、日志审计及文件权限等加固项。手册提供逐项配置说明与检查命令，强调变更前备份、灰度验证与回滚方案，适合运维与安全团队作为基线落地和合规检查的操作参考。",
+    "topic": "security"
+  },
+  {
+    "id": "6a2990fdfd543fa3ae11bed852ab4556",
+    "title_en": "2026年上半年全球常规被利用漏洞全景分析",
+    "source": "zone.ci",
+    "url": "https://zone.ci/secarticles/wx/620706.html",
+    "published_at": "2026-12-25T22:19:55.940Z",
+    "fetched_at": "2026-12-25T22:19:55.941Z",
+    "title_zh": "2026年上半年全球常规被利用漏洞全景分析",
+    "summary_zh": "本文对2026年上半年全球常规被利用漏洞进行全景分析，统计高危漏洞的分布、利用时间窗口与攻击链特征，重点覆盖远程代码执行、权限提升与边界设备漏洞。文章结合CVE编号、补丁状态与在野利用证据，给出优先级修复建议和暴露面收敛思路，帮助安全团队优化漏洞管理与应急响应策略。",
+    "topic": "security"
+  },
+  {
+    "id": "e5a791bee62ab069e7b1b1e62ce9455f",
+    "title_en": "从0到1构建Kubernetes中间件运维平台：标准化",
+    "source": "tech.dewu.com",
+    "url": "https://tech.dewu.com/article?id=164",
+    "published_at": "2026-12-25T22:19:55.939Z",
+    "fetched_at": "2026-12-25T22:19:55.939Z",
+    "title_zh": "从0到1构建Kubernetes中间件运维平台：标准化",
+    "summary_zh": "本文分享从零构建Kubernetes中间件运维平台的标准化实践，重点介绍中间件（如数据库、消息队列、缓存）在K8s上的部署规范、Operator与CRD抽象、配置与密钥管理、版本升级与灰度发布流程。文章还讨论了监控告警、备份恢复、容量评估与多集群管理，强调通过标准化模板和自动化流水线降低运维复杂度，提升中间件服务的稳定性与可复制性。",
+    "topic": "ops"
+  },
+  {
+    "id": "6c304e88fd0134aad9bf52c6c7eb13cc",
+    "title_en": "国产操作系统安全基线手册正式发布",
+    "source": "secrss.com",
+    "url": "https://www.secrss.com/articles/84615",
+    "published_at": "2026-12-25T22:19:55.939Z",
+    "fetched_at": "2026-12-25T22:19:55.939Z",
+    "title_zh": "国产操作系统安全基线手册正式发布",
+    "summary_zh": "国产操作系统安全基线手册正式发布，内容覆盖账号与口令策略、权限最小化、服务与端口收敛、内核参数加固、日志审计与文件完整性校验等关键控制项。手册针对国产发行版给出可执行的配置建议与核查方法，帮助政企用户建立统一的安全基线，降低配置漂移带来的风险，并为合规审计与等保测评提供技术依据。",
+    "topic": "security"
+  },
+  {
+    "id": "fd1ed34a56e5a7d9fd0b3b45beab4e5e",
+    "title_en": "操作系统加固概述| 文档",
+    "source": "docs.openeuler.org",
+    "url": "https://docs.openeuler.org/zh/docs/25.09/server/security/secharden/os_hardening_overview.html",
+    "published_at": "2026-12-25T22:19:55.939Z",
+    "fetched_at": "2026-12-25T22:19:55.939Z",
+    "title_zh": "操作系统加固概述",
+    "summary_zh": "本文档概述操作系统加固的整体思路与实施框架，从攻击面收敛、身份认证强化、访问控制、内核与网络参数调优、审计日志和补丁管理等方面展开。内容强调基线配置、最小权限原则与持续核查机制，并给出加固前后的验证方法，帮助管理员在可用性与安全性之间取得平衡，形成可复用的加固流程。",
+    "topic": "security"
+  },
+  {
+    "id": "23a08c6c72a826a7b42b6d5a97cf9c1c",
+    "title_en": "从入门到转型之Linux性能优化实践学习指南 - 腾讯云",
+    "source": "cloud.tencent.com",
+    "url": "https://cloud.tencent.com/developer/article/2129526",
+    "published_at": "2026-12-25T22:19:55.938Z",
+    "fetched_at": "2026-12-25T22:19:55.938Z",
+    "title_zh": "从入门到转型之Linux性能优化实践学习指南",
+    "summary_zh": "本文面向希望转型性能优化方向的Linux工程师，系统介绍CPU、内存、磁盘I/O与网络四大子系统的分析方法论。内容涵盖负载与上下文切换、内存泄漏与swap、IO调度与文件系统缓存、网络丢包与连接状态等典型问题，并结合perf、vmstat、sar、tcpdump等工具给出实践步骤，帮助读者建立从指标采集到根因定位的完整排障链路。",
+    "topic": "ops"
+  },
+  {
+    "id": "d46aed763b3c40e2ae24d558e07c7ae3",
+    "title_en": "Linux 系统日常运维9 大技能，搞定90% 日常运维",
+    "source": "cnblogs.com",
+    "url": "https://www.cnblogs.com/88223100/p/9-Daily-Operation-and-Maintenance-Skills-for-Linux-System.html",
+    "published_at": "2026-12-25T22:19:54.400Z",
+    "fetched_at": "2026-12-25T22:19:54.400Z",
+    "title_zh": "Linux系统日常运维9大技能，搞定90%日常运维",
+    "summary_zh": "本文总结Linux日常运维中最常用的九项核心技能，包括进程与资源监控、磁盘与文件系统管理、日志排查、网络诊断、用户与权限管理、服务与定时任务、包管理、备份恢复及基础性能调优。文章结合常用命令与排障思路，强调通过top、iostat、journalctl、ss等工具快速定位问题，适合运维工程师作为日常巡检与故障处理的实用清单。",
+    "topic": "ops"
+  },
+  {
+    "id": "21cd689e57bcedf1de559827ea1a99ba",
+    "title_en": "2026年国产大模型十大进展盘点：从技术突破走向产业应用",
+    "source": "feng.ifeng.com",
+    "url": "https://feng.ifeng.com/c/8z5q7ROQFMG",
+    "published_at": "2026-12-25T22:19:54.399Z",
+    "fetched_at": "2026-12-25T22:19:54.399Z",
+    "title_zh": "2026年国产大模型十大进展盘点：从技术突破走向产业应用",
+    "summary_zh": "本文系统梳理2026年国产大模型领域的十项关键进展，涵盖基础模型架构创新、长上下文与多模态能力提升、推理成本优化以及Agent与RAG等工程化落地路径。文章重点分析了从实验室指标到真实业务场景的转化过程，包括行业微调、私有化部署和推理加速方案，并对比了主流国产模型在中文理解、代码生成与工具调用上的表现，为技术选型与产业落地提供参考。",
+    "topic": "ai"
+  },
+  {
+    "id": "25880350389fe28b475f62ff5c6b81e1",
+    "title_en": "从「一人公司」到「睡大觉」，2026 年的AI 大模型到底改变了 ...",
+    "source": "163.com",
+    "url": "https://www.163.com/dy/article/LETU6GIR05118O8G.html",
+    "published_at": "2026-12-25T22:19:54.399Z",
+    "fetched_at": "2026-12-25T22:19:54.399Z",
+    "title_zh": "从「一人公司」到「睡大觉」：2026年AI大模型到底改变了什么",
+    "summary_zh": "文章探讨2026年AI大模型对个人与小团队生产方式的实质影响，聚焦自动化工作流、Agent编排与低代码集成如何让单人完成过去需要团队协作的任务。内容涉及模型API调用成本下降、多Agent协同、任务调度与人工审核节点设计，并讨论了可靠性、幻觉控制与数据安全等工程挑战，帮助读者理解AI提效背后的技术边界与落地方法。",
+    "topic": "ai"
+  },
+  {
     "id": "39917a0c15f262e8b012e009d664f9ac",
     "title_en": "自进化智能运维Agent：理念、架构与实践",
     "source": "zhuanlan.zhihu.com",
@@ -2077,126 +2198,5 @@
     "title_zh": "2026年全球AI大模型深度研究报告",
     "summary_zh": "该研究报告深入分析2026年全球AI大模型的技术演进与产业格局，涵盖训练算力需求、数据治理、对齐方法与推理优化等关键议题。通过厂商对比与基准测试数据，评估模型能力边界与商业化路径，为技术决策者提供系统性参考。",
     "topic": "ai"
-  },
-  {
-    "id": "1dfcf194da779d88465c24e33cef3a67",
-    "title_en": "AI Agent 开发教程：从ReAct 到多Agent 编排| 前言",
-    "source": "waylandz.com",
-    "url": "https://waylandz.com/ai-agent-book/%E5%89%8D%E8%A8%80/",
-    "published_at": "2026-12-24T04:11:56.578Z",
-    "fetched_at": "2026-12-24T04:11:56.578Z",
-    "title_zh": "AI Agent 开发教程：从ReAct 到多Agent 编排| 前言",
-    "summary_zh": "本教程从ReAct范式出发，系统讲解AI Agent的开发方法，涵盖思维链推理、工具调用与多Agent编排架构。重点分析状态管理、任务分解与协作协议的设计要点，并结合实战案例说明如何构建可扩展、可观测的Agent系统。",
-    "topic": "ai"
-  },
-  {
-    "id": "d9e980f12154de47a777ec4b79dbca74",
-    "title_en": "AI Agent 通识教程— 从基础认知到面试通关（29章渐进式教程）",
-    "source": "ai-agent-guide.xiaofuge.cn",
-    "url": "https://ai-agent-guide.xiaofuge.cn/",
-    "published_at": "2026-12-24T04:11:56.578Z",
-    "fetched_at": "2026-12-24T04:11:56.578Z",
-    "title_zh": "AI Agent 通识教程— 从基础认知到面试通关（29章渐进式教程）",
-    "summary_zh": "该教程以29章渐进式结构系统讲解AI Agent，从基础概念、提示工程到工具调用、记忆机制与多Agent协作。内容兼顾理论深度与面试实战，涵盖常见架构模式、性能优化与工程落地要点，适合开发者系统学习与求职准备。",
-    "topic": "ai"
-  },
-  {
-    "id": "21ea51c7c84bcc7aa478c1654fdff7f9",
-    "title_en": "AgentGuide | AI Agent 学习路线、项目实战与面试指南",
-    "source": "adongwanai.github.io",
-    "url": "https://adongwanai.github.io/AgentGuide/",
-    "published_at": "2026-12-24T04:11:56.578Z",
-    "fetched_at": "2026-12-24T04:11:56.578Z",
-    "title_zh": "AgentGuide | AI Agent 学习路线、项目实战与面试指南",
-    "summary_zh": "该指南提供AI Agent的完整学习路线，涵盖核心概念、框架选型、项目实战与面试要点。内容聚焦工具调用、记忆管理、多Agent编排与评估方法，结合实战项目讲解工程实现细节，帮助开发者构建可落地的Agent应用。",
-    "topic": "ai"
-  },
-  {
-    "id": "4e4752b95617209f5b18d7c2f8c2f508",
-    "title_en": "AI Agent 开发实战与教程",
-    "source": "learnagent.org",
-    "url": "https://learnagent.org/library/playbooks/",
-    "published_at": "2026-12-24T04:11:56.578Z",
-    "fetched_at": "2026-12-24T04:11:56.578Z",
-    "title_zh": "AI Agent 开发实战与教程",
-    "summary_zh": "本教程聚焦AI Agent开发实战，讲解提示设计、工具集成、状态管理与多Agent协作等关键技术。通过具体项目案例，分析Agent在真实业务场景中的架构设计与性能优化方法，帮助开发者掌握从原型到生产的完整流程。",
-    "topic": "ai"
-  },
-  {
-    "id": "72a1c74e29ba927968c4a9e7b567cf47",
-    "title_en": "datawhalechina/Agent-Learning-Hub: AI Agent 学习路线与 ...",
-    "source": "github.com",
-    "url": "https://github.com/datawhalechina/Agent-Learning-Hub",
-    "published_at": "2026-12-24T04:11:56.578Z",
-    "fetched_at": "2026-12-24T04:11:56.578Z",
-    "title_zh": "datawhalechina/Agent-Learning-Hub: AI Agent 学习路线与 ...",
-    "summary_zh": "该开源项目提供AI Agent系统学习路线，整合核心理论、框架实践与项目案例。内容涵盖提示工程、工具调用、记忆机制与多Agent编排，并配套代码示例与练习，适合开发者按路径渐进学习并动手实践。",
-    "topic": "ai"
-  },
-  {
-    "id": "c9466b41b30337bb31c5b0faf0bff1a7",
-    "title_en": "第01 章AI 原生应用的新阶段· AI Agent Handbook",
-    "source": "aliyun.github.io",
-    "url": "https://aliyun.github.io/ai-agent-handbook/architecture/chapter-01.html",
-    "published_at": "2026-12-24T04:11:56.578Z",
-    "fetched_at": "2026-12-24T04:11:56.578Z",
-    "title_zh": "第01 章AI 原生应用的新阶段· AI Agent Handbook",
-    "summary_zh": "本章探讨AI原生应用的新阶段，重点分析Agent架构如何重塑应用开发范式。内容涵盖任务规划、工具调用、记忆管理与多Agent协作等核心机制，并结合工程实践讨论可观测性、评估方法与落地挑战。",
-    "topic": "ai"
-  },
-  {
-    "id": "0902d55d318ddbb684815d92f3632c88",
-    "title_en": "Linux内核本地提权漏洞预警分析（CVE-2019-8912） - 腾讯云",
-    "source": "cloud.tencent.com",
-    "url": "https://cloud.tencent.com/developer/article/1423266",
-    "published_at": "2026-12-23T22:26:37.806Z",
-    "fetched_at": "2026-12-23T22:26:37.806Z",
-    "title_zh": "Linux内核本地提权漏洞预警分析（CVE-2019-8912）",
-    "summary_zh": "本文针对CVE-2019-8912漏洞进行预警分析，该漏洞存在于Linux内核的crypto_user模块中，攻击者可通过AF_ALG套接字接口触发释放后重用（UAF）问题，进而实现本地权限提升。文章详细剖析了漏洞成因、触发路径及影响范围，并给出内核版本排查方法与修复建议，对安全运维人员评估系统风险、及时打补丁具有直接参考价值。",
-    "topic": "security"
-  },
-  {
-    "id": "0f6a0a9538e11a02d6445e5b67c206ac",
-    "title_en": "Linux内核安全机制与探讨",
-    "source": "my.oschina.net",
-    "url": "https://my.oschina.net/emacs_8799450/blog/17291512",
-    "published_at": "2026-12-23T22:26:37.806Z",
-    "fetched_at": "2026-12-23T22:26:37.806Z",
-    "title_zh": "Linux内核安全机制与探讨",
-    "summary_zh": "本文系统梳理了Linux内核的核心安全机制，涵盖能力（Capability）模型、SELinux/AppArmor等访问控制框架、命名空间与cgroup隔离、seccomp过滤以及内核地址空间布局随机化等。文章结合内核源码与配置项，探讨各机制的适用场景与局限性，帮助读者理解如何通过多层防御构建更健壮的系统安全基线。",
-    "topic": "security"
-  },
-  {
-    "id": "1b9a737c7e4c6cd375454038baf86bb7",
-    "title_en": "CVE-2020-8835: Linux Kernel 信息泄漏/权限提升漏洞分析",
-    "source": "anquanke.com",
-    "url": "https://www.anquanke.com/post/id/203599",
-    "published_at": "2026-12-23T22:26:37.806Z",
-    "fetched_at": "2026-12-23T22:26:37.806Z",
-    "title_zh": "CVE-2020-8835：Linux内核信息泄漏与权限提升漏洞分析",
-    "summary_zh": "本文深入分析CVE-2020-8835漏洞，该漏洞源于Linux内核eBPF验证器对32位寄存器边界跟踪的缺陷，攻击者可构造恶意BPF程序实现越界读写，进而造成信息泄漏与本地权限提升。文章还原了漏洞触发原理、利用链构造过程及受影响内核版本，并给出缓解措施，对理解eBPF安全边界与漏洞挖掘思路具有较高参考价值。",
-    "topic": "security"
-  },
-  {
-    "id": "9648789ca2a045a789ff1495a0c8ea03",
-    "title_en": "嵌入式系统的安全技术分析（一）",
-    "source": "zhuanlan.zhihu.com",
-    "url": "https://zhuanlan.zhihu.com/p/38641533",
-    "published_at": "2026-12-23T22:26:37.806Z",
-    "fetched_at": "2026-12-23T22:26:37.806Z",
-    "title_zh": "嵌入式系统安全技术分析（一）",
-    "summary_zh": "本文作为嵌入式系统安全技术系列的开篇，分析了嵌入式设备面临的安全威胁与防护要点，涉及安全启动、固件签名与校验、TrustZone等硬件隔离机制、安全通信以及固件更新流程。文章结合典型应用场景讨论各技术的实现方式与工程取舍，为嵌入式开发者构建端到端安全方案提供思路。",
-    "topic": "security"
-  },
-  {
-    "id": "353cc9de6dbfd5d5ebcbd35f48c8e87a",
-    "title_en": "Linux内核二进制分析与安全检测",
-    "source": "wenku.csdn.net",
-    "url": "https://wenku.csdn.net/column/92nro2vueg",
-    "published_at": "2026-12-23T22:26:37.806Z",
-    "fetched_at": "2026-12-23T22:26:37.806Z",
-    "title_zh": "Linux内核二进制分析与安全检测",
-    "summary_zh": "本文探讨Linux内核二进制分析与安全检测方法，介绍如何对vmlinux及内核模块进行反汇编、符号恢复与结构体识别，并结合静态分析与动态插桩技术检测潜在漏洞与恶意代码。文章还讨论了内核完整性校验、模块签名验证等检测手段，对内核安全研究与固件安全审计具有实践指导意义。",
-    "topic": "security"
   }
 ]
