@@ -110,6 +110,116 @@
     "category": "research"
   },
   {
+    "id": "11fba5db12e0f6b5575dcb70911ec4e5",
+    "title_en": "Netherlands orders Meta to halt smart glasses sales over privacy risks",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/world-news/netherlands-orders-meta-to-halt-smart-glasses-sales-over-privacy-risks-126122500101_1.html",
+    "published_at": "2026-12-25T03:52:41Z",
+    "fetched_at": "2026-12-26T03:53:27.077Z",
+    "title_zh": "荷兰以隐私风险为由要求Meta停止销售智能眼镜",
+    "summary_zh": "荷兰监管机构以隐私风险为由，要求Meta暂停销售其智能眼镜产品。监管方担忧此类设备在未经充分告知的情况下采集他人影像与音频，可能侵犯公众隐私权。此举是欧洲对可穿戴AI设备监管趋严的最新信号，或对Meta的硬件战略造成影响。",
+    "category": "product"
+  },
+  {
+    "id": "7b5d549f5711a74ceb026140a011bfc2",
+    "title_en": "The Man With An Asteroid Named After Him Says AI Doomers Have It Backwards",
+    "source": "Zerohedge.com",
+    "url": "https://www.zerohedge.com/geopolitical/man-asteroid-named-after-him-says-ai-doomers-have-it-backwards",
+    "published_at": "2026-12-25T03:40:00Z",
+    "fetched_at": "2026-12-26T03:53:27.077Z",
+    "title_zh": "有一颗小行星以其命名的人士称：AI末日论者把方向搞反了",
+    "summary_zh": "一位拥有以自己名字命名小行星的科技界人士公开表示，AI末日论者的担忧方向搞反了。他认为真正的风险不在于AI失控毁灭人类，而在于人类如何善用AI带来的机遇。这一观点与当前主流AI安全讨论形成对照，引发关于技术乐观主义与风险防范之间平衡的思考。",
+    "category": "industry"
+  },
+  {
+    "id": "5285018b8b0d3d7afdd480766a47a596",
+    "title_en": "Harmfulness-Refusal-Guided-Token-Deletion",
+    "source": "Kitploit.com",
+    "url": "https://kitploit.com/en/tools/github/1752124/harmfulness-refusal-guided-token-deletion",
+    "published_at": "2026-12-25T03:39:11Z",
+    "fetched_at": "2026-12-26T03:53:27.077Z",
+    "title_zh": "基于有害性拒绝引导的Token删除技术",
+    "summary_zh": "该研究提出一种名为“有害性拒绝引导的Token删除”的技术方法，旨在通过识别并删除模型输出中与有害内容相关的Token，提升大语言模型的安全性。该方法试图在保持模型正常生成能力的同时，降低有害内容的输出概率，为AI安全对齐提供了新的技术思路。",
+    "category": "research"
+  },
+  {
+    "id": "cae421293b8dd4fd07412ebbd2829166",
+    "title_en": "From fake videos to AI-driven hiring: How India's proposed AI law could protect citizens from digital deception, discrimination and decisions they cannot easily challenge",
+    "source": "The Times of India",
+    "url": "https://timesofindia.indiatimes.com/technology/aiq/from-fake-videos-to-ai-driven-hiring-how-indias-proposed-ai-law-could-protect-citizens-from-digital-deception-discrimination-and-decisions-they-cannot-easily-challenge/articleshow/137031849.cms",
+    "published_at": "2026-12-25T03:38:12Z",
+    "fetched_at": "2026-12-26T03:53:27.077Z",
+    "title_zh": "从虚假视频到AI驱动招聘：印度拟议AI法案如何保护公民免受数字欺骗与歧视",
+    "summary_zh": "印度拟议中的AI法案聚焦数字欺骗、算法歧视与自动化决策等问题，试图保护公民免受深度伪造视频、AI驱动招聘中的偏见以及难以申诉的自动化决策侵害。该法案反映出新兴市场在AI治理上的积极探索，也为全球AI立法提供了值得关注的参考样本。",
+    "category": "industry"
+  },
+  {
+    "id": "498c95eff13e92012b9292c6301b167b",
+    "title_en": "Don’t buy the doom and gloom — Americans enter 2027 thriving in almost every single way",
+    "source": "New York Post",
+    "url": "https://nypost.com/2026/12/24/opinion/dont-buy-the-doom-and-gloom-americans-enter-2027-thriving-in-almost-every-single-way/",
+    "published_at": "2026-12-25T03:23:40Z",
+    "fetched_at": "2026-12-26T03:53:27.077Z",
+    "title_zh": "别被悲观论调带偏——美国人正以几乎全方位的方式迈入2027年",
+    "summary_zh": "该评论文章反驳了当前弥漫的悲观情绪，指出美国人在几乎所有维度上都在向好发展。文章试图以乐观视角回应AI冲击、经济不确定性等焦虑，强调技术进步与生活改善的积极面，为讨论AI时代的社会前景提供了另一种叙事框架。",
+    "category": "industry"
+  },
+  {
+    "id": "aaeaa1dd3cfae2fdfbbb545c40b66119",
+    "title_en": "DataMEDS AI's Corexa Health to Offer Cold Chain 3PL Services to Peptide ...",
+    "source": "Pr-inside.com",
+    "url": "https://www.pr-inside.com/datameds-ai-s-corexa-health-to-offer-cold-chain-3pl-services-to-peptide-r5256475.htm",
+    "published_at": "2026-12-25T03:09:13Z",
+    "fetched_at": "2026-12-26T03:53:27.077Z",
+    "title_zh": "DataMEDS AI旗下Corexa Health将为多肽企业提供冷链第三方物流服务",
+    "summary_zh": "DataMEDS AI旗下的Corexa Health宣布将为多肽相关企业提供冷链第三方物流服务。此举将AI技术与医药冷链物流相结合，瞄准对温控要求严苛的生物医药供应链需求，反映出AI企业在垂直行业物流场景中的商业化探索正在加速落地。",
+    "category": "industry"
+  },
+  {
+    "id": "20487ffb0ab3f71fcca713c188b451e5",
+    "title_en": "TSMC widens foundry lead as AI boom lifts rivals",
+    "source": "Digitimes",
+    "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
+    "published_at": "2026-12-25T02:55:19Z",
+    "fetched_at": "2026-12-26T03:53:27.077Z",
+    "title_zh": "AI热潮带动竞争对手，台积电仍扩大代工领先优势",
+    "summary_zh": "尽管AI热潮提振了多家晶圆代工竞争对手的业绩，台积电依然进一步扩大了其代工领域的领先优势。凭借先进制程与产能优势，台积电在AI芯片需求爆发中持续受益，行业格局的分化也凸显出先进制造能力在AI产业链中的核心地位。",
+    "category": "industry"
+  },
+  {
+    "id": "c4b5b94f9f49dacf747d68ded088ed0b",
+    "title_en": "Copper faces a $332 billion mining investment gap even as prices slide",
+    "source": "Biztoc.com",
+    "url": "https://biztoc.com/x/9389cc9aec14404e",
+    "published_at": "2026-12-25T02:38:30Z",
+    "fetched_at": "2026-12-26T03:53:27.077Z",
+    "title_zh": "铜价下滑之际，铜矿投资仍面临3320亿美元缺口",
+    "summary_zh": "尽管铜价近期走低，全球铜矿投资仍面临高达3320亿美元的缺口。作为AI数据中心、电网与电动车的关键原材料，铜的长期供应紧张与短期价格疲软形成矛盾，这一投资缺口可能对未来AI基础设施建设和能源转型进程构成制约。",
+    "category": "industry"
+  },
+  {
+    "id": "1cd5f1082b58d3d2ce5771cf519a81cb",
+    "title_en": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
+    "source": "SiliconANGLE News",
+    "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
+    "published_at": "2026-12-25T02:35:08Z",
+    "fetched_at": "2026-12-26T03:53:27.077Z",
+    "title_zh": "中国MiniMax正用其最先进的前沿模型助力国产芯片设计",
+    "summary_zh": "中国AI公司MiniMax正利用其最先进的前沿模型来增强国产芯片设计能力。这一做法将大模型应用于芯片设计流程，试图在算力受限背景下提升本土半导体研发效率，反映出中国AI企业在模型能力与产业协同上的新探索。",
+    "category": "llm"
+  },
+  {
+    "id": "f368c47a6f4a68518198f30974e5d0ef",
+    "title_en": "Gift-giving in the age of AI—why it has has remained somewhat of a puzzle among economists",
+    "source": "Livemint",
+    "url": "https://www.livemint.com/opinion/online-views/giftgiving-in-the-age-of-ai-why-it-has-has-remained-somewhat-of-a-puzzle-among-economists-11798120303995.html",
+    "published_at": "2026-12-25T02:30:22Z",
+    "fetched_at": "2026-12-26T03:53:27.077Z",
+    "title_zh": "AI时代的送礼之道——为何经济学家仍对此感到困惑",
+    "summary_zh": "该文章探讨AI时代下的送礼行为，指出这一看似日常的现象至今仍令经济学家感到困惑。文章从信息不对称、偏好表达与社交信号等角度分析送礼决策的复杂性，并思考AI在理解人类偏好与社交互动方面所面临的挑战。",
+    "category": "research"
+  },
+  {
     "id": "29236b439437d39d73897a71ff316594",
     "title_en": "Analyst drops intriguing Bears’ Caleb Williams-Victor Wembanyama comparison",
     "source": "ClutchPoints",
@@ -5388,115 +5498,5 @@
     "title_zh": "The Download：互联网被机器人接管，以及推出AI @ Work专栏",
     "summary_zh": "MIT科技评论《The Download》栏目本期聚焦两大话题：一是互联网流量正被自动化机器人占据，数据证实机器流量已超过人类活动；二是推出全新专栏“AI @ Work”，探讨人工智能在职场与企业中的应用实践。内容涵盖企业基础设施现代化、数据安全等议题，为读者提供AI落地的最新观察。",
     "category": "industry"
-  },
-  {
-    "id": "9f3db9fa0f5406f0a2ec432c9786c1ad",
-    "title_en": "Bots have taken over the internet. The data confirms it",
-    "source": "MIT Tech Review",
-    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "published_at": "2026-12-16T14:00:00.000Z",
-    "fetched_at": "2026-12-16T20:37:40.140Z",
-    "title_zh": "机器人已接管互联网，数据证实了这一趋势",
-    "summary_zh": "MIT科技评论报道称，互联网流量结构已发生根本性转变，自动化机器人的活动量超过人类用户。文章援引多项监测数据，分析了爬虫、AI代理和自动化脚本对网站流量、内容生态和广告体系的影响，指出这一趋势正在重塑网络空间的运行逻辑，并引发对数据真实性与平台治理的新担忧。",
-    "category": "research"
-  },
-  {
-    "id": "da06b1d95f92a2de017dc67c28b3e753",
-    "title_en": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
-    "published_at": "2026-12-16T13:57:42.000Z",
-    "fetched_at": "2026-12-16T20:37:40.063Z",
-    "title_zh": "为罕见病争取医保覆盖的家长们在MAHA中找到盟友",
-    "summary_zh": "为患有神秘罕见病的子女争取医保覆盖的家长们，在MAHA运动中找到了盟友。这些家庭长期面临诊断困难、治疗费用高昂和保险拒赔等问题，而MAHA倡导的医疗改革主张为他们提供了发声平台。文章探讨了罕见病群体如何借助政治与社会运动推动政策改变，以及医保体系在覆盖罕见病方面的结构性缺陷。",
-    "category": "industry"
-  },
-  {
-    "id": "d50986c8553eeaf3c63c1aa3a4912099",
-    "title_en": "Modernizing enterprise infrastructure for AI",
-    "source": "MIT Tech Review",
-    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "published_at": "2026-12-16T13:30:00.000Z",
-    "fetched_at": "2026-12-16T20:37:40.140Z",
-    "title_zh": "为AI时代现代化企业基础设施",
-    "summary_zh": "MIT科技评论探讨企业如何为AI应用现代化其IT基础设施。文章指出，传统架构难以支撑大规模模型训练与推理需求，企业需在算力调度、数据管道、云边协同等方面进行系统性升级。内容还涉及成本控制、可扩展性与安全合规等现实挑战，为技术决策者提供转型思路。",
-    "category": "industry"
-  },
-  {
-    "id": "2b7d99de78e8789826ef64dc88d6f2af",
-    "title_en": "Making data security an advantage in the AI era",
-    "source": "MIT Tech Review",
-    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-    "published_at": "2026-12-16T13:00:00.000Z",
-    "fetched_at": "2026-12-16T20:37:40.140Z",
-    "title_zh": "让数据安全成为AI时代的竞争优势",
-    "summary_zh": "MIT科技评论分析在AI时代如何将数据安全从合规负担转化为竞争优势。文章强调，随着模型训练与推理涉及大量敏感数据，企业需建立更精细的访问控制、隐私保护与审计机制。良好的安全实践不仅能降低风险，还能增强客户信任，成为企业差异化竞争的重要资产。",
-    "category": "industry"
-  },
-  {
-    "id": "900bd7ac49c9acb4f88e64ccd40a7de7",
-    "title_en": " Witchcraft at the stadium? Champions League club issues odd statement",
-    "source": "Onefootball.com",
-    "url": "https://onefootball.com/en/news/witchcraft-at-the-stadium-champions-league-club-issues-odd-statement-43971303",
-    "published_at": "2026-12-16T12:01:00Z",
-    "fetched_at": "2026-12-17T12:06:33.182Z",
-    "title_zh": "球场上的巫术？欧冠俱乐部发布奇怪声明",
-    "summary_zh": "Onefootball 报道称，一家欧冠俱乐部就球场上的“巫术”传闻发布了奇怪声明。该事件属于体育花边新闻，与 AI 技术无关，主要引发球迷和媒体的讨论。",
-    "category": "industry"
-  },
-  {
-    "id": "cd8efe7d28836e12ccea637a9dee3cf3",
-    "title_en": "Who is Pranav Bhasin? All about the director whose Priyanka Chopra Jonas-backed short 'We Were Here' is eyeing an Oscar nomination",
-    "source": "The Times of India",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/who-is-pranav-bhasin-all-about-the-director-whose-priyanka-chopra-jonas-backed-short-we-were-here-is-eyeing-an-oscar-nomination/articleshow/136789218.cms",
-    "published_at": "2026-12-16T12:00:39Z",
-    "fetched_at": "2026-12-17T12:06:33.182Z",
-    "title_zh": "普拉纳夫·巴辛是谁？关于这位导演的一切——其由朴雅卡·乔普拉·乔纳斯支持的短片《我们曾在此》正瞄准奥斯卡提名",
-    "summary_zh": "《印度时报》介绍了导演普拉纳夫·巴辛的背景，其由朴雅卡·乔普拉·乔纳斯支持的短片《我们曾在此》正有望获得奥斯卡提名。该内容属于娱乐资讯，与 AI 技术无关。",
-    "category": "industry"
-  },
-  {
-    "id": "9b3f983491c6cb18d741073e214ba657",
-    "title_en": "Can the government, and billions of dollars, make flying safer and more efficient?",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-    "published_at": "2026-12-16T12:00:01Z",
-    "fetched_at": "2026-12-17T12:06:33.182Z",
-    "title_zh": "政府与数十亿美元能否让飞行更安全、更高效？",
-    "summary_zh": "美国联邦航空管理局（FAA）正推进空中交通管制系统现代化改革，计划投入数十亿美元升级老旧雷达与通信基础设施，引入卫星导航和自动化调度技术。支持者认为此举可缩短航班延误、提升空域容量并降低运营成本；批评者则担忧项目周期长、预算超支风险高，且技术整合难度大。文章探讨政府主导的大规模航空基础设施投资能否真正兑现安全与效率的双重承诺。",
-    "category": "industry"
-  },
-  {
-    "id": "4dfe854e8ea04951385ffc1faba3005d",
-    "title_en": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
-    "published_at": "2026-12-16T12:00:00.000Z",
-    "fetched_at": "2026-12-16T20:37:40.063Z",
-    "title_zh": "日内瓦将向可卡因成瘾者提供可卡因电子烟",
-    "summary_zh": "日内瓦计划向可卡因成瘾者提供可卡因电子烟，作为减害策略的一部分。该试点项目旨在通过受控方式提供低剂量可卡因，减少成瘾者接触街头毒品带来的健康风险与犯罪问题。此举引发争议：支持者认为减害优于惩罚，反对者担忧可能助长成瘾。该项目反映了欧洲在毒品政策上从刑事化向公共卫生导向的转变。",
-    "category": "industry"
-  },
-  {
-    "id": "1dce0beac2b69d73278634baf17cc683",
-    "title_en": "AI Literacy: What We Post, What We Type, and What We Tell Kids About AI",
-    "source": "Coolcatteacher.com",
-    "url": "https://www.coolcatteacher.com/teachai/",
-    "published_at": "2026-12-16T12:00:00Z",
-    "fetched_at": "2026-12-17T12:06:33.182Z",
-    "title_zh": "AI素养：我们发布什么、输入什么，以及如何向孩子讲述AI",
-    "summary_zh": "文章从教育者视角探讨AI素养的三个层面：社交媒体上分享的内容如何被AI抓取训练、用户在日常输入中无意泄露的隐私数据，以及如何向青少年解释AI的工作原理与局限。作者强调，AI素养不只是会用工具，更包括理解数据流向、辨别生成内容真伪、培养批判性思维。文章为教师和家长提供了引导孩子负责任使用AI的实用建议。",
-    "category": "research"
-  },
-  {
-    "id": "859c39a67d2e0c19f5a8d29ebe695c21",
-    "title_en": "Cognitive Defense at Human Speed",
-    "source": "Rand.org",
-    "url": "https://www.rand.org/pubs/commentary/2026/12/cognitive-defense-at-human-speed.html",
-    "published_at": "2026-12-16T12:00:00Z",
-    "fetched_at": "2026-12-17T12:06:33.182Z",
-    "title_zh": "以人类速度进行认知防御",
-    "summary_zh": "兰德公司发布报告，探讨在AI驱动的信息战与认知战背景下，如何构建“人类速度”的认知防御体系。报告指出，对手可利用生成式AI大规模制造虚假信息、操纵舆论，传统事实核查速度难以应对。作者主张结合人机协作、媒体素养教育与制度性预警机制，在信息传播的关键节点快速识别和阻断恶意叙事，以维护公众认知安全与民主决策基础。",
-    "category": "research"
   }
 ]
