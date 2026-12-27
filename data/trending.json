@@ -1,6 +1,162 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "summary_zh": "今日趋势聚焦AI智能体与开发工具：AI新闻雷达、2D游戏美术生成、UI/UX设计技能、代码审查与逆向API工具，以及LLM评估观测平台。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "language": "Python",
+          "stars_total": 13062,
+          "stars_today": 1380,
+          "description_zh": "将任意网站逆向工程为带类型的 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。"
+        },
+        {
+          "rank": 2,
+          "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "description_en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "language": "Python",
+          "stars_total": 173129,
+          "stars_today": 1299,
+          "description_zh": "一个提供设计智能的 AI 技能，用于跨多个平台构建专业的 UI/UX。"
+        },
+        {
+          "rank": 3,
+          "name": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "description_en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+          "language": "Python",
+          "stars_total": 19765,
+          "stars_today": 1276,
+          "description_zh": "📡 你自己的 AI 驱动新闻雷达。每日生成中英文简报。| 用 AI 构建你专属的新闻雷达"
+        },
+        {
+          "rank": 4,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description_en": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars_total": 26886,
+          "stars_today": 938,
+          "description_zh": "生成式 UI 的开放标准"
+        },
+        {
+          "rank": 5,
+          "name": "RxinnotRstar/Rxinns-video-museum",
+          "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+          "description_en": "收录某些奇怪的视频。",
+          "language": "JavaScript",
+          "stars_total": 6368,
+          "stars_today": 930,
+          "description_zh": "收录某些奇怪的视频。"
+        },
+        {
+          "rank": 6,
+          "name": "future-agi/future-agi",
+          "url": "https://github.com/future-agi/future-agi",
+          "description_en": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+          "language": "Python",
+          "stars_total": 6537,
+          "stars_today": 906,
+          "description_zh": "开源端到端平台，用于评估、观测和改进 LLM 及 AI Agent 应用。追踪 · 评估 · 模拟 · 数据集 · 网关 · 护栏。可自托管。Apache 2.0。"
+        },
+        {
+          "rank": 7,
+          "name": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab",
+          "description_en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "language": "JavaScript",
+          "stars_total": 10836,
+          "stars_today": 740,
+          "description_zh": "用于构建和复现 Gemini 模型演示的技能、提示词和脚本"
+        },
+        {
+          "rank": 8,
+          "name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "language": "Python",
+          "stars_total": 8128,
+          "stars_today": 512,
+          "description_zh": "将请求转化为 2D 游戏美术资源的 Agent 技能：角色、动作、地图，以及现在可在浏览器中游玩的完整游戏。"
+        },
+        {
+          "rank": 9,
+          "name": "alibaba/open-code-review",
+          "url": "https://github.com/alibaba/open-code-review",
+          "description_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "language": "Go",
+          "stars_total": 61951,
+          "stars_today": 433,
+          "description_zh": "安全、快速、高效，经阿里巴巴规模实战检验。混合架构代码审查工具：确定性流水线 + LLM Agent，精确到行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。"
+        },
+        {
+          "rank": 10,
+          "name": "anthropics/claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "description_en": "",
+          "language": "TypeScript",
+          "stars_total": 11045,
+          "stars_today": 253,
+          "description_zh": ""
+        },
+        {
+          "rank": 11,
+          "name": "google/or-tools",
+          "url": "https://github.com/google/or-tools",
+          "description_en": "Google's Operations Research tools:",
+          "language": "C++",
+          "stars_total": 15391,
+          "stars_today": 207,
+          "description_zh": "Google 的运筹学工具："
+        },
+        {
+          "rank": 12,
+          "name": "meta/astryx",
+          "url": "https://github.com/meta/astryx",
+          "description_en": "An open source design system that's fully customizable and agent ready",
+          "language": "TypeScript",
+          "stars_total": 37876,
+          "stars_today": 183,
+          "description_zh": "一个完全可定制且面向 Agent 的开源设计系统"
+        },
+        {
+          "rank": 13,
+          "name": "agegr/pi-web",
+          "url": "https://github.com/agegr/pi-web",
+          "description_en": "Web UI for the pi coding agent",
+          "language": "TypeScript",
+          "stars_total": 9340,
+          "stars_today": 157,
+          "description_zh": "pi 编程 Agent 的 Web UI"
+        },
+        {
+          "rank": 14,
+          "name": "sergebulaev/linkedin-skills",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "description_en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+          "language": "Python",
+          "stars_total": 7343,
+          "stars_today": 71,
+          "description_zh": "面向 LinkedIn 的 Claude 技能。12 个 Claude Code 和 Codex 技能，可在终端中撰写自然真实的 LinkedIn 帖子、打造引人注目的评论、分析你的信息流并建立发布节奏。内容工程由 Creative Content Crafts 提供。MIT。"
+        },
+        {
+          "rank": 15,
+          "name": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "description_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "language": "Python",
+          "stars_total": 86435,
+          "stars_today": 71,
+          "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适用于 Agentic 工作流的 LLM 就绪 markdown/JSON。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "summary_zh": "今日GitHub趋势聚焦AI智能体与开发工具：AI新闻雷达、2D游戏美术生成、UI/UX设计智能、代码审查与逆向API等技能项目涌现，Gemini演示与LLM评测平台亦受关注。",
       "projects": [
@@ -4320,172 +4476,6 @@
           "language": "C",
           "stars_total": 33626,
           "stars_today": 148,
-          "description_zh": "NGINX 官方开源仓库。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "summary_zh": "今日GitHub热榜聚焦AI智能体技能生态：Claude技能包、智能体框架、插件规范及数据检索工具涌现，同时轻量LLM训练与AI推理优化受关注。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "elementalsouls/Claude-BugHunter",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "description_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "language": "Python",
-          "stars_total": 24082,
-          "stars_today": 1600,
-          "description_zh": "一套用于漏洞挖掘和外部红队工作的 Claude Code 技能包——包含 85 项技能、16 个斜杠命令、覆盖 24 个核心漏洞类别的 681 个已披露报告模式，以及企业身份与基础设施攻击矩阵。"
-        },
-        {
-          "rank": 2,
-          "name": "firecrawl/firecrawl",
-          "url": "https://github.com/firecrawl/firecrawl",
-          "description_en": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-          "language": "TypeScript",
-          "stars_total": 210667,
-          "stars_today": 1042,
-          "description_zh": "让你的智能体更智能的知识基础设施。通过一个 API 搜索、抓取并访问 550+ 数据提供方。"
-        },
-        {
-          "rank": 3,
-          "name": "cathrynlavery/diagram-design",
-          "url": "https://github.com/cathrynlavery/diagram-design",
-          "description_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-          "language": "HTML",
-          "stars_total": 73636,
-          "stars_today": 951,
-          "description_zh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑级图表设计。52 种图表类型。自包含 HTML + SVG。无阴影。拒绝 Mermaid 式粗制滥造。"
-        },
-        {
-          "rank": 4,
-          "name": "XiaoYouChR/Ghost-Downloader-3",
-          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-          "description_en": "The only downloader you need. 下载器的集大成者。",
-          "language": "Python",
-          "stars_total": 18915,
-          "stars_today": 887,
-          "description_zh": "你唯一需要的下载器。下载器的集大成者。"
-        },
-        {
-          "rank": 5,
-          "name": "obra/superpowers",
-          "url": "https://github.com/obra/superpowers",
-          "description_en": "An agentic skills framework & software development methodology that works.",
-          "language": "Shell",
-          "stars_total": 327193,
-          "stars_today": 853,
-          "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
-        },
-        {
-          "rank": 6,
-          "name": "zhouxiaoka/autoclip",
-          "url": "https://github.com/zhouxiaoka/autoclip",
-          "description_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-          "language": "Python",
-          "stars_total": 16751,
-          "stars_today": 770,
-          "description_zh": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。开源 AI 视频剪辑与内容再利用工具。"
-        },
-        {
-          "rank": 7,
-          "name": "mvanhorn/last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "description_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-          "language": "Python",
-          "stars_total": 75556,
-          "stars_today": 755,
-          "description_zh": "一款 AI 智能体技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网络研究任意主题——然后综合出有依据的摘要"
-        },
-        {
-          "rank": 8,
-          "name": "HKUDS/CLI-Anything",
-          "url": "https://github.com/HKUDS/CLI-Anything",
-          "description_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-          "language": "Python",
-          "stars_total": 66166,
-          "stars_today": 744,
-          "description_zh": "“CLI-Anything：让所有软件原生支持智能体”——CLI-Hub：https://clianything.cc/"
-        },
-        {
-          "rank": 9,
-          "name": "jingyaogong/minimind",
-          "url": "https://github.com/jingyaogong/minimind",
-          "description_en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-          "language": "Python",
-          "stars_total": 71508,
-          "stars_today": 701,
-          "description_zh": "🧠 两小时从 0 训出你的 64M 大模型。"
-        },
-        {
-          "rank": 10,
-          "name": "mjmirza/app-store-compliance",
-          "url": "https://github.com/mjmirza/app-store-compliance",
-          "description_en": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "language": "Shell",
-          "stars_total": 6867,
-          "stars_today": 561,
-          "description_zh": "避免常见的 App Store 和 Google Play 拒审。开放手册与提交前防护，包含 124 个已记录的拒审模式及修复方案、隐私清单与数据安全审查、114 个跟踪截止日期（欧盟 AI 法案、DSA、COPPA、年龄法律），以及面向 AI 编码智能体的技能。"
-        },
-        {
-          "rank": 11,
-          "name": "toeverything/AFFiNE",
-          "url": "https://github.com/toeverything/AFFiNE",
-          "description_en": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-          "language": "TypeScript",
-          "stars_total": 78819,
-          "stars_today": 521,
-          "description_zh": "不止有 Notion 和 Miro。AFFiNE（发音为 [ə‘fain]）是新一代知识库，将规划、整理和创作融为一体。隐私优先、开源、可定制且开箱即用。"
-        },
-        {
-          "rank": 12,
-          "name": "Tracer-Cloud/opensre",
-          "url": "https://github.com/Tracer-Cloud/opensre",
-          "description_en": "The open-source agent for CI/CD reliability.",
-          "language": "Python",
-          "stars_total": 15711,
-          "stars_today": 325,
-          "description_zh": "面向 CI/CD 可靠性的开源智能体。"
-        },
-        {
-          "rank": 13,
-          "name": "google-labs-code/stitch-skills",
-          "url": "https://github.com/google-labs-code/stitch-skills",
-          "description_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-          "language": "TypeScript",
-          "stars_total": 13190,
-          "stars_today": 308,
-          "description_zh": "一个专为配合 Stitch MCP 服务器使用而设计的智能体技能库。每项技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。"
-        },
-        {
-          "rank": 14,
-          "name": "cursor/plugins",
-          "url": "https://github.com/cursor/plugins",
-          "description_en": "Cursor plugin specification and official plugins",
-          "language": "TypeScript",
-          "stars_total": 19709,
-          "stars_today": 268,
-          "description_zh": "Cursor 插件规范与官方插件"
-        },
-        {
-          "rank": 15,
-          "name": "openvinotoolkit/openvino",
-          "url": "https://github.com/openvinotoolkit/openvino",
-          "description_en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-          "language": "C++",
-          "stars_total": 12764,
-          "stars_today": 176,
-          "description_zh": "OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包"
-        },
-        {
-          "rank": 16,
-          "name": "nginx/nginx",
-          "url": "https://github.com/nginx/nginx",
-          "description_en": "The official NGINX Open Source repository.",
-          "language": "C",
-          "stars_total": 33475,
-          "stars_today": 150,
           "description_zh": "NGINX 官方开源仓库。"
         }
       ]
