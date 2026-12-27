@@ -2,157 +2,127 @@
   "days": [
     {
       "date": "2026-12-27",
-      "summary_zh": "今日趋势聚焦AI智能体与开发工具：AI新闻雷达、2D游戏美术生成、UI/UX设计技能、代码审查与逆向API工具，以及LLM评估观测平台。",
+      "summary_zh": "今日GitHub趋势聚焦AI智能体生态：新闻雷达、全网检索、2D游戏生成、LinkedIn内容创作等Agent技能工具涌现，MinerU文档解析与Whisper语音识别持续受关注。",
       "projects": [
         {
           "rank": 1,
-          "name": "kalil0321/reverse-api-engineer",
-          "url": "https://github.com/kalil0321/reverse-api-engineer",
-          "description_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "name": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
           "language": "Python",
-          "stars_total": 13062,
-          "stars_today": 1380,
-          "description_zh": "将任意网站逆向工程为带类型的 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。"
+          "stars_total": 125797,
+          "stars_today": 1925,
+          "description_zh": "让你的 AI 智能体拥有看见整个互联网的眼睛。读取并搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书——一个 CLI，零 API 费用。"
         },
         {
           "rank": 2,
-          "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-          "description_en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-          "language": "Python",
-          "stars_total": 173129,
-          "stars_today": 1299,
-          "description_zh": "一个提供设计智能的 AI 技能，用于跨多个平台构建专业的 UI/UX。"
-        },
-        {
-          "rank": 3,
           "name": "Thysrael/Horizon",
           "url": "https://github.com/Thysrael/Horizon",
           "description_en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
           "language": "Python",
-          "stars_total": 19765,
-          "stars_today": 1276,
+          "stars_total": 20322,
+          "stars_today": 1578,
           "description_zh": "📡 你自己的 AI 驱动新闻雷达。每日生成中英文简报。| 用 AI 构建你专属的新闻雷达"
         },
         {
+          "rank": 3,
+          "name": "HeyPuter/everything",
+          "url": "https://github.com/HeyPuter/everything",
+          "description_en": "We're rebuilding and open-sourcing the world’s software from scratch.",
+          "language": "JavaScript",
+          "stars_total": 13104,
+          "stars_today": 1465,
+          "description_zh": "我们正在从零开始重建并开源全球软件。"
+        },
+        {
           "rank": 4,
-          "name": "thesysdev/openui",
-          "url": "https://github.com/thesysdev/openui",
-          "description_en": "The Open Standard for Generative UI",
-          "language": "TypeScript",
-          "stars_total": 26886,
-          "stars_today": 938,
-          "description_zh": "生成式 UI 的开放标准"
-        },
-        {
-          "rank": 5,
-          "name": "RxinnotRstar/Rxinns-video-museum",
-          "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-          "description_en": "收录某些奇怪的视频。",
-          "language": "JavaScript",
-          "stars_total": 6368,
-          "stars_today": 930,
-          "description_zh": "收录某些奇怪的视频。"
-        },
-        {
-          "rank": 6,
-          "name": "future-agi/future-agi",
-          "url": "https://github.com/future-agi/future-agi",
-          "description_en": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-          "language": "Python",
-          "stars_total": 6537,
-          "stars_today": 906,
-          "description_zh": "开源端到端平台，用于评估、观测和改进 LLM 及 AI Agent 应用。追踪 · 评估 · 模拟 · 数据集 · 网关 · 护栏。可自托管。Apache 2.0。"
-        },
-        {
-          "rank": 7,
-          "name": "google-gemini/demolab",
-          "url": "https://github.com/google-gemini/demolab",
-          "description_en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-          "language": "JavaScript",
-          "stars_total": 10836,
-          "stars_today": 740,
-          "description_zh": "用于构建和复现 Gemini 模型演示的技能、提示词和脚本"
-        },
-        {
-          "rank": 8,
-          "name": "0x0funky/agent-sprite-forge",
-          "url": "https://github.com/0x0funky/agent-sprite-forge",
-          "description_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-          "language": "Python",
-          "stars_total": 8128,
-          "stars_today": 512,
-          "description_zh": "将请求转化为 2D 游戏美术资源的 Agent 技能：角色、动作、地图，以及现在可在浏览器中游玩的完整游戏。"
-        },
-        {
-          "rank": 9,
-          "name": "alibaba/open-code-review",
-          "url": "https://github.com/alibaba/open-code-review",
-          "description_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "language": "Go",
-          "stars_total": 61951,
-          "stars_today": 433,
-          "description_zh": "安全、快速、高效，经阿里巴巴规模实战检验。混合架构代码审查工具：确定性流水线 + LLM Agent，精确到行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。"
-        },
-        {
-          "rank": 10,
-          "name": "anthropics/claude-code-action",
-          "url": "https://github.com/anthropics/claude-code-action",
-          "description_en": "",
-          "language": "TypeScript",
-          "stars_total": 11045,
-          "stars_today": 253,
-          "description_zh": ""
-        },
-        {
-          "rank": 11,
-          "name": "google/or-tools",
-          "url": "https://github.com/google/or-tools",
-          "description_en": "Google's Operations Research tools:",
-          "language": "C++",
-          "stars_total": 15391,
-          "stars_today": 207,
-          "description_zh": "Google 的运筹学工具："
-        },
-        {
-          "rank": 12,
-          "name": "meta/astryx",
-          "url": "https://github.com/meta/astryx",
-          "description_en": "An open source design system that's fully customizable and agent ready",
-          "language": "TypeScript",
-          "stars_total": 37876,
-          "stars_today": 183,
-          "description_zh": "一个完全可定制且面向 Agent 的开源设计系统"
-        },
-        {
-          "rank": 13,
-          "name": "agegr/pi-web",
-          "url": "https://github.com/agegr/pi-web",
-          "description_en": "Web UI for the pi coding agent",
-          "language": "TypeScript",
-          "stars_total": 9340,
-          "stars_today": 157,
-          "description_zh": "pi 编程 Agent 的 Web UI"
-        },
-        {
-          "rank": 14,
-          "name": "sergebulaev/linkedin-skills",
-          "url": "https://github.com/sergebulaev/linkedin-skills",
-          "description_en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-          "language": "Python",
-          "stars_total": 7343,
-          "stars_today": 71,
-          "description_zh": "面向 LinkedIn 的 Claude 技能。12 个 Claude Code 和 Codex 技能，可在终端中撰写自然真实的 LinkedIn 帖子、打造引人注目的评论、分析你的信息流并建立发布节奏。内容工程由 Creative Content Crafts 提供。MIT。"
-        },
-        {
-          "rank": 15,
           "name": "opendatalab/MinerU",
           "url": "https://github.com/opendatalab/MinerU",
           "description_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
           "language": "Python",
-          "stars_total": 86435,
-          "stars_today": 71,
+          "stars_total": 86750,
+          "stars_today": 962,
           "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适用于 Agentic 工作流的 LLM 就绪 markdown/JSON。"
+        },
+        {
+          "rank": 5,
+          "name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "language": "Python",
+          "stars_total": 8497,
+          "stars_today": 770,
+          "description_zh": "将请求转化为 2D 游戏美术资源的 Agent 技能：角色、动作、地图，以及现在可在浏览器中游玩的完整游戏。"
+        },
+        {
+          "rank": 6,
+          "name": "sergebulaev/linkedin-skills",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "description_en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+          "language": "Python",
+          "stars_total": 7594,
+          "stars_today": 679,
+          "description_zh": "面向 LinkedIn 的 Claude 技能。12 个 Claude Code 和 Codex 技能，可在终端中撰写自然真实的 LinkedIn 帖子、打造引人注目的评论、分析你的信息流并建立发布节奏。内容工程由 Creative Content Crafts 提供。MIT。"
+        },
+        {
+          "rank": 7,
+          "name": "google/or-tools",
+          "url": "https://github.com/google/or-tools",
+          "description_en": "Google's Operations Research tools:",
+          "language": "C++",
+          "stars_total": 15677,
+          "stars_today": 645,
+          "description_zh": "Google 的运筹学工具："
+        },
+        {
+          "rank": 8,
+          "name": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab",
+          "description_en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "language": "JavaScript",
+          "stars_total": 11025,
+          "stars_today": 505,
+          "description_zh": "用于构建和复现 Gemini 模型演示的技能、提示词和脚本"
+        },
+        {
+          "rank": 9,
+          "name": "NVIDIA/warp",
+          "url": "https://github.com/NVIDIA/warp",
+          "description_en": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+          "language": "Python",
+          "stars_total": 7772,
+          "stars_today": 208,
+          "description_zh": "一个用于 GPU 加速仿真、机器人和机器学习的 Python 框架。"
+        },
+        {
+          "rank": 10,
+          "name": "agegr/pi-web",
+          "url": "https://github.com/agegr/pi-web",
+          "description_en": "Web UI for the pi coding agent",
+          "language": "TypeScript",
+          "stars_total": 9427,
+          "stars_today": 196,
+          "description_zh": "pi 编程 Agent 的 Web UI"
+        },
+        {
+          "rank": 11,
+          "name": "openai/whisper",
+          "url": "https://github.com/openai/whisper",
+          "description_en": "Robust Speech Recognition via Large-Scale Weak Supervision",
+          "language": "Python",
+          "stars_total": 115913,
+          "stars_today": 148,
+          "description_zh": "通过大规模弱监督实现稳健的语音识别"
+        },
+        {
+          "rank": 12,
+          "name": "lusor-ai/lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "description_en": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "language": "TypeScript",
+          "stars_total": 1315,
+          "stars_today": 46,
+          "description_zh": "将智能体带到移动端。在云端大规模部署真实的 iPhone 和 Android 设备。"
         }
       ]
     },
