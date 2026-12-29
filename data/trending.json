@@ -2,7 +2,7 @@
   "days": [
     {
       "date": "2026-12-29",
-      "summary_zh": "今日GitHub趋势聚焦AI智能体生态：智能体技能、自主黑客、新闻雷达、微信客户端、渲染引擎、RAG数据库、全网检索与设计规范等百花齐放。",
+      "summary_zh": "今日GitHub趋势聚焦AI智能体生态：智能体技能、红队黑客、新闻雷达、微信客户端、RAG数据库与全网检索工具百花齐放。",
       "projects": [
         {
           "rank": 1,
@@ -10,69 +10,69 @@
           "url": "https://github.com/BitterSecurity/Decepticon",
           "description_en": "Autonomous Hacking Agent for Red Team",
           "language": "Python",
-          "stars_total": 29514,
+          "stars_total": 30289,
           "stars_today": 2514,
           "description_zh": "面向红队的自主黑客智能体"
         },
         {
           "rank": 2,
-          "name": "HeyPuter/everything",
-          "url": "https://github.com/HeyPuter/everything",
-          "description_en": "We're rebuilding and open-sourcing the world’s software from scratch.",
-          "language": "JavaScript",
-          "stars_total": 16622,
-          "stars_today": 2380,
-          "description_zh": "我们正在从零开始重建并开源全世界的软件。"
-        },
-        {
-          "rank": 3,
           "name": "0x0funky/agent-sprite-forge",
           "url": "https://github.com/0x0funky/agent-sprite-forge",
           "description_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
           "language": "Python",
-          "stars_total": 12301,
+          "stars_total": 12910,
           "stars_today": 2028,
           "description_zh": "将请求转化为2D游戏美术资源的智能体技能：角色、动作、地图，以及现在可在浏览器中游玩的完整游戏。"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "name": "thisnick/agent-wechat",
           "url": "https://github.com/thisnick/agent-wechat",
           "description_en": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
           "language": "Rust",
-          "stars_total": 4875,
+          "stars_total": 5091,
           "stars_today": 1875,
           "description_zh": "面向桌面端、CLI、API 和 AI 智能体（OpenClaw）的开源微信客户端替代方案 · 开源微信客户端"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "name": "Panniantong/Agent-Reach",
           "url": "https://github.com/Panniantong/Agent-Reach",
           "description_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
           "language": "Python",
-          "stars_total": 129712,
+          "stars_total": 130179,
           "stars_today": 1682,
           "description_zh": "让你的AI智能体拥有看见整个互联网的眼睛。阅读并搜索Twitter、Reddit、YouTube、GitHub、Bilibili、小红书——一个CLI，零API费用。"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "Thysrael/Horizon",
           "url": "https://github.com/Thysrael/Horizon",
           "description_en": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
           "language": "Python",
-          "stars_total": 23355,
+          "stars_total": 23704,
           "stars_today": 1223,
           "description_zh": "📡 你的个人AI新闻雷达。更少噪音，更多信号。| 用 AI 构建你专属的新闻雷达"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
           "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
           "language": "Shell",
-          "stars_total": 360236,
+          "stars_total": 360711,
           "stars_today": 1073,
           "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
+        },
+        {
+          "rank": 7,
+          "name": "HeyPuter/everything",
+          "url": "https://github.com/HeyPuter/everything",
+          "description_en": "We're rebuilding and open-sourcing the world’s software from scratch.",
+          "language": "JavaScript",
+          "stars_total": 17367,
+          "stars_today": 865,
+          "description_zh": "我们正在从零开始重建并开源全世界的软件。"
         },
         {
           "rank": 8,
@@ -80,7 +80,7 @@
           "url": "https://github.com/pbakaus/impeccable",
           "description_en": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
           "language": "Rust",
-          "stars_total": 132585,
+          "stars_total": 132958,
           "stars_today": 528,
           "description_zh": "为你的编程智能体打造的设计词汇表。用 polish 和 bolder 来引导，用 critique 和 audit 来审查，在 AI 垃圾内容发布之前将其拦截。"
         },
@@ -90,7 +90,7 @@
           "url": "https://github.com/NousResearch/hermes-agent",
           "description_en": "The agent that grows with you",
           "language": "Python",
-          "stars_total": 277215,
+          "stars_total": 277465,
           "stars_today": 365,
           "description_zh": "与你共同成长的智能体"
         },
@@ -100,7 +100,7 @@
           "url": "https://github.com/infiniflow/ragflow",
           "description_en": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
           "language": "Go",
-          "stars_total": 96449,
+          "stars_total": 96636,
           "stars_today": 273,
           "description_zh": "RAGFlow 是一个智能体原生数据库：一个检索增强生成（RAG）引擎，已发展为上下文基础设施。"
         },
@@ -110,7 +110,7 @@
           "url": "https://github.com/shinyobjectz/raea",
           "description_en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
           "language": "TypeScript",
-          "stars_total": 7203,
+          "stars_total": 7699,
           "stars_today": 222,
           "description_zh": "渲染万物引擎：告诉你的 AI 要制作什么。以 React 和 TypeScript 形式呈现视频、动态图形、3D 和游戏，在你自己的 GPU 上渲染。基于 Rust + Bevy，支持 macOS、Linux 和 Windows。"
         }
