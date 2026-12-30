@@ -1,5 +1,60 @@
 [
   {
+    "id": "0c42668784d2c980ef31103e5fc0e621",
+    "title_en": "The EPA won’t pull the plug on its online archive just yet",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+    "published_at": "2026-12-30T22:59:07.000Z",
+    "fetched_at": "2026-12-30T23:06:51.001Z",
+    "title_zh": "美国环保署暂不关闭其在线档案库",
+    "summary_zh": "美国环保署（EPA）此前计划关闭其在线档案库，引发公众和研究人员对环境和气候数据可能丢失的担忧。最新消息显示，EPA决定暂时保留该档案库，不会立即下线。此举正值联邦机构数据管理政策受到广泛关注之际，环保数据的可及性对科研和政策制定至关重要。",
+    "category": "industry"
+  },
+  {
+    "id": "c3e0d90a4e3dd2e0170344451aa63591",
+    "title_en": "Trump signs ban on prediction market gambling involving war and death",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "published_at": "2026-12-30T18:25:25.000Z",
+    "fetched_at": "2026-12-30T23:06:51.001Z",
+    "title_zh": "特朗普签署法案禁止涉及战争与死亡的预测市场赌博",
+    "summary_zh": "特朗普签署一项法案，禁止针对战争、死亡等敏感事件进行预测市场赌博。该立法旨在限制类似Polymarket等平台对重大伤亡事件开设投注市场，防止将人道灾难商业化。此举反映出监管层对预测市场伦理边界的关注，可能对相关加密博彩平台的业务模式产生重大影响。",
+    "category": "industry"
+  },
+  {
+    "id": "c98586984796aac2b9dba00834d744ec",
+    "title_en": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "published_at": "2026-12-30T15:23:46.000Z",
+    "fetched_at": "2026-12-30T23:06:51.001Z",
+    "title_zh": "Snapchat将根据儿童安全和解协议为青少年增设90分钟使用时限",
+    "summary_zh": "Snapchat宣布将作为儿童安全和解协议的一部分，为青少年用户增设每日90分钟的使用时限。该措施旨在应对青少年沉迷社交媒体及心理健康问题，回应监管机构和家长对平台责任的质疑。Snapchat还将配套推出家长监控工具，帮助家庭管理使用时长。",
+    "category": "product"
+  },
+  {
+    "id": "faf6d908292ab3e389def097edcf9ca6",
+    "title_en": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "published_at": "2026-12-30T14:28:47.000Z",
+    "fetched_at": "2026-12-30T23:06:51.001Z",
+    "title_zh": "FBI正在调查谷歌Gemini AI代码泄露事件",
+    "summary_zh": "FBI已介入调查谷歌Gemini AI相关的代码泄露事件。据报道，涉及Gemini模型的敏感代码或内部资料遭到未授权访问，引发对AI核心技术安全的担忧。谷歌尚未披露泄露细节，但事件凸显了大型AI模型开发过程中知识产权保护和网络安全面临的严峻挑战。",
+    "category": "industry"
+  },
+  {
+    "id": "f14215d19b6c5fdd0158afb519dce339",
+    "title_en": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+    "published_at": "2026-12-30T14:00:00.000Z",
+    "fetched_at": "2026-12-30T23:06:51.001Z",
+    "title_zh": "SwitchBot新款AI艺术画框让我重新审视彩色电子墨水屏",
+    "summary_zh": "SwitchBot推出新款AI艺术画框，采用彩色电子墨水屏技术，可展示AI生成的艺术作品。评测者表示，该产品让人重新评估彩色E Ink的实用性和观感。设备支持个性化内容更新，兼具低功耗与护眼特性，代表了智能家居显示设备的一个新方向。",
+    "category": "product"
+  },
+  {
     "id": "2801703e3292f843a1392dca93c467a4",
     "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
     "source": "The Verge",
@@ -154,6 +209,28 @@
     "category": "industry"
   },
   {
+    "id": "e604598ce27cfef065ddcbdc6742cd91",
+    "title_en": "Google system breached by hacker who stole Gemini AI code",
+    "source": "Arcamax.com",
+    "url": "https://www.arcamax.com/business/businessnews/s-4375245",
+    "published_at": "2026-12-29T23:00:17Z",
+    "fetched_at": "2026-12-30T23:06:51.686Z",
+    "title_zh": "谷歌系统遭黑客入侵，Gemini AI代码被盗",
+    "summary_zh": "据报道，一名黑客入侵谷歌系统并窃取了Gemini AI相关专有代码。事件涉及核心模型与工程资产，可能影响谷歌在生成式AI竞争中的技术壁垒与安全声誉。若调查证实，谷歌需面对内部访问控制、代码仓库防护与供应链安全等方面的质疑。",
+    "category": "industry"
+  },
+  {
+    "id": "1fea2a2c79d74ed924f2d7c86a6f1311",
+    "title_en": "21 Million Consumers Let AI Triage Bills While Hidden Terms Cost Providers Cash",
+    "source": "pymnts.com",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost-providers-cash/",
+    "published_at": "2026-12-29T22:59:22Z",
+    "fetched_at": "2026-12-30T23:06:51.686Z",
+    "title_zh": "2100万消费者用AI分诊账单，隐藏条款却让服务商付出代价",
+    "summary_zh": "报道称约2100万消费者使用AI工具对账单进行分诊与争议处理，但相关服务中的隐藏条款正给支付与账单服务商带来成本压力。AI介入账单核对虽提升效率，也改变了责任归属与退款流程，监管与合同透明度将成为该赛道扩张的关键变量。",
+    "category": "product"
+  },
+  {
     "id": "1b859f3aee46c4770484779d773aebde",
     "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
     "source": "The Verge",
@@ -162,6 +239,83 @@
     "fetched_at": "2026-12-29T22:57:33.088Z",
     "title_zh": "Meta AI负责人称人类“愚蠢”，并预测AI后社会人类将不再工作",
     "summary_zh": "Meta首席AI科学家Yann LeCun在采访中直言人类“愚蠢”，并预测未来AI主导的社会中人类可能无需工作。此番言论引发广泛争议，凸显科技巨头AI高管对人工智能发展前景的激进态度，也引发公众对AI取代人类就业的深层担忧。",
+    "category": "industry"
+  },
+  {
+    "id": "a15918b49ece76015a316d2e6f042eea",
+    "title_en": "REPORT: FBI Investigating Hacking Theft Of Proprietary Code From Google’s Gemini AI",
+    "source": "The Daily Caller",
+    "url": "https://dailycaller.com/2026/12/29/hacker-google-employee-credentials-steal-gemini-ai-code/",
+    "published_at": "2026-12-29T22:40:35Z",
+    "fetched_at": "2026-12-30T23:06:51.686Z",
+    "title_zh": "报道：FBI正调查谷歌Gemini AI专有代码被黑客窃取案",
+    "summary_zh": "有报道称FBI已就谷歌Gemini AI专有代码遭黑客窃取一事展开调查。案件聚焦入侵路径、被盗代码范围及是否涉及内部人员配合，也引发外界对大型AI公司代码资产防护水平的关注。调查进展可能影响谷歌在AI安全与合规方面的对外表述。",
+    "category": "industry"
+  },
+  {
+    "id": "ee0fdb476d5b9eea9d426d3daa0084ac",
+    "title_en": "BASF’s vision for Canadian agriculture: Can innovation deliver growth without increasing environmental pressures?",
+    "source": "Digital Journal",
+    "url": "https://www.digitaljournal.com/article/basfs-vision-for-canadian-agriculture-can-innovation-deliver-growth-without-increasing-environmental-pressures/",
+    "published_at": "2026-12-29T22:34:00Z",
+    "fetched_at": "2026-12-30T23:06:51.686Z",
+    "title_zh": "巴斯夫对加拿大农业的愿景：创新能否在不加大环境压力下实现增长？",
+    "summary_zh": "化工巨头巴斯夫阐述其对加拿大农业的设想，主张通过数字化、精准农业与生物技术创新提升产量，同时控制环境压力。文章探讨在气候目标与粮食需求双重约束下，农业科技投入能否兼顾增产与减排，以及政策、数据与农户采纳意愿等现实障碍。",
+    "category": "industry"
+  },
+  {
+    "id": "f84997889c34938f04b90901b500c0d2",
+    "title_en": "We had 26 predictions for 2026. Here’s how we did.",
+    "source": "Vox",
+    "url": "https://www.vox.com/future-perfect/515812/fp-annual-predictions-2026-revisited",
+    "published_at": "2026-12-29T22:24:49Z",
+    "fetched_at": "2026-12-30T23:06:51.686Z",
+    "title_zh": "我们曾对2026年做出26项预测，现在来看看结果如何",
+    "summary_zh": "文章回顾此前对2026年做出的26项预测并逐条检验命中情况，涵盖AI发展、科技政策与社会趋势等议题。这种复盘既展示预测的准确与偏差，也提醒读者对技术演进的时间表保持审慎，避免被过度乐观或悲观的叙事牵引。",
+    "category": "industry"
+  },
+  {
+    "id": "d64c295c378a826ab2a2509db0510824",
+    "title_en": "Warning AI Threatens ‘Very Existence of Humanity,’ Sanders Calls On CEOs to Testify Before Panel He’ll Chair",
+    "source": "Common Dreams",
+    "url": "https://www.commondreams.org/news/bernie-sanders-ai-hearing",
+    "published_at": "2026-12-29T22:18:29Z",
+    "fetched_at": "2026-12-30T23:06:51.686Z",
+    "title_zh": "桑德斯警告AI威胁“人类存亡”，要求CEO到其主持的委员会作证",
+    "summary_zh": "美国参议员桑德斯警告AI可能威胁“人类存亡”，并要求相关企业CEO到其将主持的委员会作证。此举反映立法层面对前沿AI风险、企业责任与监管框架的关切升温，听证或将聚焦安全测试、透明度与问责机制，并影响后续立法走向。",
+    "category": "industry"
+  },
+  {
+    "id": "01e57375fd5578a313cb87f21f344b15",
+    "title_en": "Elona & Elin Creator Fears AI Advancements Making Development Experience Less Valuable",
+    "source": "Sankakucomplex.com",
+    "url": "https://news.sankakucomplex.com/n/vGKXmwTck0wxkMC1laKAWg/",
+    "published_at": "2026-12-29T22:17:55Z",
+    "fetched_at": "2026-12-30T23:06:51.686Z",
+    "title_zh": "《Elona》与《Elin》创作者担忧AI进步使开发经验贬值",
+    "summary_zh": "独立游戏《Elona》及续作《Elin》的创作者近日表达了对AI技术快速发展的担忧，认为随着AI编程与内容生成能力的提升，开发者多年积累的实践经验可能不再具有以往的价值。他指出，AI工具正在降低游戏开发门槛，但也可能削弱传统开发技能的意义，引发业界对开发者角色与经验价值的讨论。",
+    "category": "industry"
+  },
+  {
+    "id": "21d27cbc2f149614be609d8aabf0bef7",
+    "title_en": "Anthropic and OpenAI Put Banks on the Encryption Clock",
+    "source": "Biztoc.com",
+    "url": "https://biztoc.com/x/d8a2d3b064eb802c",
+    "published_at": "2026-12-29T22:04:01Z",
+    "fetched_at": "2026-12-30T23:06:51.686Z",
+    "title_zh": "Anthropic与OpenAI让银行面临加密倒计时压力",
+    "summary_zh": "随着Anthropic和OpenAI等AI公司不断推进模型能力，银行业正面临加密技术升级的紧迫压力。报道指出，AI在密码分析方面的潜在进展可能威胁现有加密标准，金融机构需提前评估并迁移至抗量子、抗AI攻击的加密方案，否则客户数据与交易安全将面临长期风险。",
+    "category": "industry"
+  },
+  {
+    "id": "8616b79c636e3cccaa9a2904ad9a2051",
+    "title_en": "Your PlayStation Data Already Training AI",
+    "source": "Dark Horizons",
+    "url": "https://www.darkhorizons.com/your-playstation-data-already-training-ai/",
+    "published_at": "2026-12-29T22:00:45Z",
+    "fetched_at": "2026-12-30T23:06:51.686Z",
+    "title_zh": "你的PlayStation数据已被用于训练AI",
+    "summary_zh": "报道称，PlayStation用户的数据已被用于AI模型训练，引发隐私关注。玩家在平台上的行为、内容与互动数据可能进入训练流程，而用户对此知情有限。此事再次凸显游戏平台在数据使用透明度与用户授权方面的问题，也提醒玩家关注自身数据被用于AI开发的情况。",
     "category": "industry"
   },
   {
@@ -5343,160 +5497,6 @@
     "fetched_at": "2026-12-20T16:32:33.765Z",
     "title_zh": "AI 聊天机器人玩具、Tumbler Ridge、Paradise Media 等：ResearchBuzz AI 更新",
     "summary_zh": "ResearchBuzz 的 AI 资讯更新汇总了多个值得关注的话题，包括 AI 聊天机器人玩具的兴起、Tumbler Ridge 与 Paradise Media 等相关动态。文章为读者梳理了近期 AI 领域的产品、应用与行业新闻，帮助关注技术趋势的读者快速了解最新进展。",
-    "category": "product"
-  },
-  {
-    "id": "e674eaffdcfe224330bdc2110dcc033e",
-    "title_en": "XIs confirmed: Tottenham and Liverpool meet in must-win clash",
-    "source": "Onefootball.com",
-    "url": "https://onefootball.com/en/news/xis-confirmed-tottenham-and-liverpool-meet-in-must-win-clash-43991938",
-    "published_at": "2026-12-19T16:19:00Z",
-    "fetched_at": "2026-12-20T16:32:33.765Z",
-    "title_zh": "首发阵容确认：热刺与利物浦迎来必胜之战",
-    "summary_zh": "Onefootball 报道，热刺与利物浦的首发阵容已经确认，两队即将展开一场不容有失的关键对决。文章介绍了双方本场的排兵布阵和人员选择，并分析了这场比赛对各自赛季目标的重要意义，为球迷提供了赛前的重要参考信息。",
-    "category": "industry"
-  },
-  {
-    "id": "ff4c1a8a5c9772911fd17fc3948702c1",
-    "title_en": "Confirmed XIs: crucial Lombardy clash for top spot at San Siro",
-    "source": "Onefootball.com",
-    "url": "https://onefootball.com/en/news/confirmed-xis-crucial-lombardy-clash-for-top-spot-at-san-siro-43991931",
-    "published_at": "2026-12-19T16:17:00Z",
-    "fetched_at": "2026-12-20T16:32:33.765Z",
-    "title_zh": "首发阵容确认：圣西罗上演争夺榜首的伦巴第关键战",
-    "summary_zh": "Onefootball 报道，圣西罗球场即将上演一场伦巴第德比关键战，双方首发阵容已确认。这场比赛关乎榜首归属，意义重大。文章梳理了两队的首发安排与战术看点，为球迷呈现了这场焦点之战的赛前全貌与关键信息。",
-    "category": "industry"
-  },
-  {
-    "id": "21afef221d23c5356f5377d42c564ba0",
-    "title_en": "graymatter-swissknife 2.0.0",
-    "source": "Pypi.org",
-    "url": "https://pypi.org/project/graymatter-swissknife/",
-    "published_at": "2026-12-19T16:04:56Z",
-    "fetched_at": "2026-12-20T16:32:33.765Z",
-    "title_zh": "graymatter-swissknife 2.0.0 版本发布",
-    "summary_zh": "PyPI 上发布了 graymatter-swissknife 2.0.0 版本。这是一个面向开发者的 Python 工具包，新版本带来了功能更新与改进。该发布信息面向使用 Python 生态的开发者，便于他们了解版本变化并评估是否升级到最新版本。",
-    "category": "product"
-  },
-  {
-    "id": "a85178c8167296c1f2d32b01fe67cbf9",
-    "title_en": " He can't believe it! Bundesliga gem sent off for last-man foul",
-    "source": "Onefootball.com",
-    "url": "https://onefootball.com/en/news/he-cant-believe-it-bundesliga-gem-sent-off-for-last-man-foul-43991867",
-    "published_at": "2026-12-19T16:03:00Z",
-    "fetched_at": "2026-12-20T16:32:33.765Z",
-    "title_zh": "难以置信！德甲新星因破坏单刀犯规被红牌罚下",
-    "summary_zh": "Onefootball 报道，德甲赛场上一位备受瞩目的新星因作为最后一名防守球员犯规而被直接红牌罚下。这一判罚令球员本人难以置信，也改变了比赛走势。文章回顾了这次关键犯规的经过及其对球队的影响，引发球迷热议。",
-    "category": "industry"
-  },
-  {
-    "id": "febcb5ff1c704f4419e30a2f8a8c12cc",
-    "title_en": "Cyber attacks: Onus being put on individuals rather than authorities and businesses – Editorial",
-    "source": "New Zealand Herald",
-    "url": "https://www.nzherald.co.nz/nz/cyber-attacks-onus-being-put-on-individuals-rather-than-authorities-and-businesses-editorial/premium/PBXR63ZNYNEWPH3TYXIDC5TJLM/",
-    "published_at": "2026-12-19T16:00:00Z",
-    "fetched_at": "2026-12-20T16:32:33.765Z",
-    "title_zh": "网络攻击：责任被推给个人而非当局与企业——社论",
-    "summary_zh": "新西兰《先驱报》社论指出，在日益严峻的网络安全形势下，政府机构与企业本应承担主要防护责任，但现实却是普通个人被要求自行防范网络攻击。文章批评这种责任转移的做法，认为个人缺乏足够的资源与专业知识应对复杂攻击，呼吁监管部门和大型企业加强安全投入、完善信息披露与问责机制，而非将风险转嫁给用户。",
-    "category": "industry"
-  },
-  {
-    "id": "f5cfddb967f990f48aa794ce04fcdeb1",
-    "title_en": "The Verge’s 2026 holiday gift guide for kids",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-    "published_at": "2026-12-19T15:00:00.000Z",
-    "fetched_at": "2026-12-19T16:17:15.848Z",
-    "title_zh": "The Verge 2026年儿童节日礼物指南",
-    "summary_zh": "The Verge发布2026年儿童节日礼物选购指南，涵盖智能玩具、教育类电子产品、游戏设备等品类。指南结合当下AI技术普及趋势，为家长推荐兼顾趣味性与安全性的礼物选择，并提示部分联网玩具的隐私风险与使用注意事项，帮助消费者在节日季做出理性购买决策。",
-    "category": "product"
-  },
-  {
-    "id": "7266f9ca1ce32b2e7f56281993f12e5f",
-    "title_en": "The year AI got better, and the backlash got worse",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "published_at": "2026-12-19T15:00:00.000Z",
-    "fetched_at": "2026-12-19T16:17:15.848Z",
-    "title_zh": "AI变得更强的一年，反弹也更激烈",
-    "summary_zh": "The Verge回顾2026年AI发展：模型能力持续跃升，推理、多模态与智能体应用加速落地，但公众与监管层的反弹同步升级。文章梳理版权诉讼、能耗争议、就业焦虑与内容真实性危机等矛盾，指出技术进步与社会信任之间的张力正成为行业下一阶段的核心议题。",
-    "category": "industry"
-  },
-  {
-    "id": "d66321bf5f6667d28829d8f5c1b41d4b",
-    "title_en": "Of course AI can’t make GTA VI",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "published_at": "2026-12-19T14:00:00.000Z",
-    "fetched_at": "2026-12-19T16:17:15.849Z",
-    "title_zh": "AI当然做不出《GTA VI》",
-    "summary_zh": "针对“AI能否生成《GTA VI》级别游戏”的讨论，The Verge指出这类说法忽视了大型游戏背后的工程复杂度：数亿美元预算、数千人协作、多年迭代打磨与精细的世界设计与叙事。生成式AI可辅助素材与原型制作，但无法替代Rockstar式的系统性创作与品质把控。",
-    "category": "industry"
-  },
-  {
-    "id": "e0d300e88a9c2854b9f1d4f9e5634b1c",
-    "title_en": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-    "published_at": "2026-12-19T14:00:00.000Z",
-    "fetched_at": "2026-12-19T16:17:15.849Z",
-    "title_zh": "LG今年早些时候疑似在电视跑分上作弊",
-    "summary_zh": "The Verge报道称，多项测试显示LG部分电视在运行基准测试时会识别测试场景并切换至特定画质模式，从而获得更高评分，实际观影表现与跑分不符。该做法引发对电视厂商评测透明度的质疑，也提醒消费者与评测机构警惕“应试模式”对客观比较的干扰。",
-    "category": "industry"
-  },
-  {
-    "id": "79f2cbb157b8b96fd643e855ad22c729",
-    "title_en": "Our favorite Installer things of 2026",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "published_at": "2026-12-19T13:00:00.000Z",
-    "fetched_at": "2026-12-19T16:17:15.849Z",
-    "title_zh": "我们2026年最爱的Installer精选好物",
-    "summary_zh": "The Verge的Installer栏目盘点2026年度编辑最喜爱的科技产品与工具，覆盖智能家居、效率软件、音频设备与AI辅助应用等。榜单强调实用性与日常体验，而非参数堆砌，为读者提供经过长期使用验证的选购参考，也折射出今年消费科技的真实关注点。",
-    "category": "product"
-  },
-  {
-    "id": "39a529f286d731122020709418dda326",
-    "title_en": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-    "published_at": "2026-12-19T13:00:00.000Z",
-    "fetched_at": "2026-12-19T16:17:16.221Z",
-    "title_zh": "边境管控数据泄露事件中，名人并非最糟糕的部分",
-    "summary_zh": "Wired报道指出，近期边境管控数据泄露事件中，公众注意力集中在名人信息曝光上，但真正令人担忧的是大量普通民众的敏感个人数据被暴露。这些数据包括旅行记录、身份信息等，可能被用于身份盗窃、跟踪和其他恶意用途。文章呼吁关注数据保护的系统性缺陷，而非仅仅聚焦于名人效应。",
-    "category": "industry"
-  },
-  {
-    "id": "7133f01d8641e7c89d82c0cb25928104",
-    "title_en": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
-    "published_at": "2026-12-19T12:30:00.000Z",
-    "fetched_at": "2026-12-19T16:17:16.221Z",
-    "title_zh": "《沙丘3》影评：视觉震撼，故事单薄",
-    "summary_zh": "Wired对《沙丘：第三部》的影评认为，影片在视觉效果和场面调度上依然令人叹为观止，延续了系列宏大的科幻美学，但在叙事层面显得较为单薄，角色发展和情节推进缺乏深度。影评指出，虽然作为视觉盛宴值得一看，但故事线的薄弱可能让期待更丰富叙事的观众感到失望。",
-    "category": "product"
-  },
-  {
-    "id": "78c3df1aafc7eeed11848acd92682a4b",
-    "title_en": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
-    "published_at": "2026-12-19T12:00:00.000Z",
-    "fetched_at": "2026-12-19T16:17:16.221Z",
-    "title_zh": "你的手机现在自带晕动症缓解功能",
-    "summary_zh": "Wired报道称，部分新款智能手机开始内置晕动症缓解功能，通过屏幕边缘的视觉提示点帮助用户在乘车时减轻眩晕感。该技术利用视觉感知原理，在手机屏幕两侧显示动态圆点，与车辆运动同步，从而缓解视觉与前庭系统之间的冲突。这一功能为易晕车的用户提供了便捷的解决方案。",
-    "category": "product"
-  },
-  {
-    "id": "a014830077959fb5f5523af24ead2b28",
-    "title_en": "Best AT&T Plan (2026): From Value to Elite",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/best-atandt-plan/",
-    "published_at": "2026-12-19T11:30:00.000Z",
-    "fetched_at": "2026-12-19T16:17:16.221Z",
-    "title_zh": "最佳AT&T套餐推荐（2026）：从经济型到旗舰型",
-    "summary_zh": "Wired发布了2026年AT&T手机套餐的全面评测与推荐，涵盖从经济实惠的基础套餐到高端旗舰套餐的多个选项。文章对比了各套餐的数据流量、热点共享、国际漫游和附加服务，帮助不同需求的用户选择最适合自己的方案，并分析了各档位套餐的性价比和适用场景。",
     "category": "product"
   }
 ]
