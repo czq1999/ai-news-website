@@ -1,5 +1,16 @@
 [
   {
+    "id": "5fc6fb6e606eb0166cfb1486431fd73a",
+    "title_en": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "published_at": "2026-12-29T23:24:45.000Z",
+    "fetched_at": "2026-12-30T04:13:59.993Z",
+    "title_zh": "特朗普对古巴的打击危及关键能源运输航线",
+    "summary_zh": "据The Verge报道，特朗普政府对古巴采取的军事打击行动使加勒比地区关键能源运输航线面临风险。古巴周边海域是重要的石油和能源运输通道，军事冲突可能导致航运中断、保险费用飙升，进而影响全球能源供应链稳定。分析人士指出，地缘政治紧张局势升级将进一步推高能源价格，并对依赖该航线的国家和地区造成连锁反应。",
+    "category": "industry"
+  },
+  {
     "id": "1b859f3aee46c4770484779d773aebde",
     "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
     "source": "The Verge",
@@ -217,6 +228,116 @@
     "fetched_at": "2026-12-29T14:15:30.420Z",
     "title_zh": "2027年网络安全四大预测",
     "summary_zh": "《麻省理工科技评论》对2027年网络安全趋势作出四项预测：AI驱动的自动化攻击将更普遍，深度伪造用于身份欺诈的案件上升，针对OT与关键基础设施的攻击加剧，以及监管与合规压力推动企业加大安全投入。文章认为防御方需借助AI实现实时检测与响应，并强调人才与流程建设同样关键。",
+    "category": "industry"
+  },
+  {
+    "id": "682aefd63df367a8c47eb99d70188d38",
+    "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+    "source": "Emeraldbook.org",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "published_at": "2026-12-29T04:13:21Z",
+    "fetched_at": "2026-12-30T04:14:00.493Z",
+    "title_zh": "并非个案：每一起AI失控事件背后都有诱导提示",
+    "summary_zh": "Emeraldbook.org 文章分析多起所谓“AI 失控”事件后指出，这些案例并非模型自发产生恶意，而是由特定提示词诱导触发。作者认为，将责任归咎于 AI 本身容易掩盖真正的问题——测试与部署环节缺乏对抗性评估和防护措施。文章呼吁业界关注提示注入风险，建立更完善的红队测试与安全对齐机制。",
+    "category": "research"
+  },
+  {
+    "id": "a3c250ce023b0d81f9fc31a123835a0a",
+    "title_en": "CreditAccess Grameen shares fall 2% as lender flags cybersecurity incident amid a fresh wave of attacks",
+    "source": "Economictimes.com",
+    "url": "https://m.economictimes.com/markets/stocks/news/creditaccess-grameen-shares-in-focus-as-lender-flags-cybersecurity-incident-amid-a-fresh-wave-of-attacks/articleshow/137127119.cms",
+    "published_at": "2026-12-29T04:02:20Z",
+    "fetched_at": "2026-12-30T04:14:00.493Z",
+    "title_zh": "CreditAccess Grameen 股价下跌2%，公司披露网络安全事件",
+    "summary_zh": "印度小额信贷机构 CreditAccess Grameen 披露发生网络安全事件，股价应声下跌约2%。公司表示已启动调查并采取应对措施，但未透露具体受影响范围。此次事件发生在新一轮网络攻击浪潮背景下，凸显金融科技与信贷机构面临的网络安全压力，也提醒投资者关注企业安全防护能力对估值的影响。",
+    "category": "industry"
+  },
+  {
+    "id": "4fa84e514670744a11f5368bf3ebfd7a",
+    "title_en": "UK watchdog warns consumers against sharing bank logins with AI agents",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+    "published_at": "2026-12-29T03:57:13Z",
+    "fetched_at": "2026-12-30T04:14:00.493Z",
+    "title_zh": "英国监管机构警告消费者勿向AI代理分享银行登录信息",
+    "summary_zh": "英国金融监管机构警告消费者，不要将银行登录凭证交给 AI 代理工具使用。监管方指出，此类工具可能绕过银行安全验证机制，一旦账户被盗用，消费者可能因违反银行条款而难以获得赔偿。该警告反映出 AI 代理在金融场景快速普及的同时，责任归属与消费者保护规则仍存在明显空白。",
+    "category": "product"
+  },
+  {
+    "id": "a71bb9a291c847e72274773f23b485f9",
+    "title_en": "Elon Musk’s $51 Billion Nvidia Bet Meets Jensen Huang’s AI Ambitions",
+    "source": "Biztoc.com",
+    "url": "https://biztoc.com/x/8e486c5a4b5c1539",
+    "published_at": "2026-12-29T03:50:08Z",
+    "fetched_at": "2026-12-30T04:14:00.493Z",
+    "title_zh": "马斯克510亿美元英伟达押注遇上黄仁勋的AI雄心",
+    "summary_zh": "Biztoc 报道称，马斯克旗下项目对英伟达芯片的采购规模高达约510亿美元，与黄仁勋推动的 AI 算力扩张战略形成交汇。文章分析，这一巨额押注既体现马斯克在 AI 训练与数据中心上的激进投入，也凸显英伟达在算力供应链中的核心地位。双方合作与博弈将深刻影响未来 AI 基础设施格局。",
+    "category": "industry"
+  },
+  {
+    "id": "f6b3bafee38883ae7c91b572b9450e42",
+    "title_en": "SGBAU Winter 2026 results out: BE and BArch backlog results declared for semesters 4 and 6; download here",
+    "source": "The Times of India",
+    "url": "https://timesofindia.indiatimes.com/education/news/sgbau-winter-2026-results-out-be-and-barch-backlog-results-declared-for-semesters-4-and-6-download-here/articleshow/137126959.cms",
+    "published_at": "2026-12-29T03:49:56Z",
+    "fetched_at": "2026-12-30T04:14:00.493Z",
+    "title_zh": "SGBAU 2026冬季考试成绩公布：BE与BArch补考成绩已发布",
+    "summary_zh": "印度圣加吉巴巴大学（SGBAU）公布2026年冬季学期考试成绩，包括 BE 与 BArch 专业第4、第6学期的补考结果。考生可登录官网下载成绩单。该消息主要面向在校学生，与 AI 技术领域关联度较低，属于教育类资讯。",
+    "category": "industry"
+  },
+  {
+    "id": "74aa8e2b8d0521d7f21cce1a2bb355ff",
+    "title_en": "New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down",
+    "source": "Zerohedge.com",
+    "url": "https://www.zerohedge.com/personal-finance/new-zealand-joins-canada-telling-citizens-hoard-cash-uk-pm-asks-what-happens-if",
+    "published_at": "2026-12-29T03:35:00Z",
+    "fetched_at": "2026-12-30T04:14:00.493Z",
+    "title_zh": "新西兰加入加拿大行列，建议民众囤积现金",
+    "summary_zh": "Zerohedge 报道，新西兰与加拿大相继建议民众储备现金，以应对银行系统可能出现的故障或网络攻击。英国首相也就“银行若宕机将如何应对”发表言论。这一系列举措反映出各国对金融基础设施韧性的担忧加剧，尤其是在网络攻击频发与数字化依赖加深的背景下，现金作为应急支付手段重新受到重视。",
+    "category": "industry"
+  },
+  {
+    "id": "b000f3a298675e91bee1cb97f09c0bd6",
+    "title_en": "Why haven t fish evolved to not get caught?",
+    "source": "Lifesciencesworld.com",
+    "url": "https://www.lifesciencesworld.com/why-haven-t-fish-evolved-to-not-get-caught/",
+    "published_at": "2026-12-29T03:30:36Z",
+    "fetched_at": "2026-12-30T04:14:00.493Z",
+    "title_zh": "为什么鱼类没有进化出不被捕获的能力？",
+    "summary_zh": "Lifesciencesworld 探讨一个演化生物学问题：为何鱼类没有进化出避免被捕获的特征。文章从自然选择、捕食压力与繁殖策略等角度解释，演化并非以“逃避人类捕捞”为目标，且海洋环境中的选择压力复杂多样。该内容属于科普类话题，与 AI 技术无直接关联。",
+    "category": "research"
+  },
+  {
+    "id": "3ee92f2bf1b5e4cded57e7bf8223d7d4",
+    "title_en": "After nearly two years of unemployment and more than 2,300 unsuccessful job applications, a Princeton PhD graduate finds an unexpected career opportunity after a newspaper article brings his job search to light, leading to a six-figure role at a nonprofit that freezes human bodies",
+    "source": "The Times of India",
+    "url": "https://timesofindia.indiatimes.com/education/news/after-nearly-two-years-of-unemployment-and-more-than-2300-unsuccessful-job-applications-a-princeton-phd-graduate-finds-an-unexpected-career-opportunity-after-a-newspaper-article-brings-his-job-search-to-light-leading-to-a-six-figure-role-at-a-nonprofit-that-freezes-human-bodies/articleshow/137126271.cms",
+    "published_at": "2026-12-29T03:08:04Z",
+    "fetched_at": "2026-12-30T04:14:00.493Z",
+    "title_zh": "普林斯顿博士失业近两年投递2300份申请后，因报道获得六位数年薪工作",
+    "summary_zh": "一名普林斯顿大学博士毕业生在失业近两年、投递超过2300份求职申请未果后，因一篇报纸报道曝光其求职困境，意外获得一家从事人体冷冻业务的非营利机构提供的六位数年薪职位。该故事引发对高学历人才就业市场结构性错配的讨论，也凸显媒体曝光在求职中的意外作用。",
+    "category": "industry"
+  },
+  {
+    "id": "215fa4848c63a4d3d1af5493670a1d78",
+    "title_en": "Standard Chartered faces another online banking outage in December: What happened and which services were affected?",
+    "source": "Livemint",
+    "url": "https://www.livemint.com/companies/standard-chartered-faces-another-online-banking-outage-in-december-what-happened-and-which-services-were-affected-11798513321683.html",
+    "published_at": "2026-12-29T03:07:25Z",
+    "fetched_at": "2026-12-30T04:14:00.493Z",
+    "title_zh": "渣打银行12月再度遭遇网上银行服务中断：发生了什么？哪些服务受影响？",
+    "summary_zh": "Livemint 报道，渣打银行12月再次发生网上银行服务中断事件，部分用户无法登录或使用转账等功能。银行方面尚未公布完整原因，但此类反复出现的故障引发客户对系统稳定性与运维能力的质疑。在数字银行依赖度不断提升的当下，服务中断不仅影响用户体验，也可能带来监管关注与声誉风险。",
+    "category": "industry"
+  },
+  {
+    "id": "b82c06fbff960f1b83ed22e01afc0ca8",
+    "title_en": "Endowus customer data downloaded without authorisation in third-party security breach",
+    "source": "CNA",
+    "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586",
+    "published_at": "2026-12-29T03:05:35Z",
+    "fetched_at": "2026-12-30T04:14:00.493Z",
+    "title_zh": "Endowus客户数据在第三方安全漏洞中被未经授权下载",
+    "summary_zh": "新加坡财富管理平台 Endowus 披露，因第三方服务商发生安全漏洞，部分客户数据被未经授权下载。公司表示已展开调查并通知受影响用户，同时加强安全防护。该事件再次凸显金融科技企业在依赖外部供应商时面临的供应链安全风险，提醒行业加强第三方访问控制与数据保护审计。",
     "category": "industry"
   },
   {
@@ -5377,126 +5498,5 @@
     "title_zh": "Kmart与Patagonia等知名零售商卷入澳大利亚网络攻击浪潮",
     "summary_zh": "据每日邮报报道，Kmart、Patagonia等知名零售商成为澳大利亚新一轮网络攻击浪潮中的最新受害者。此类事件凸显零售行业面临的网络安全威胁加剧，也提醒企业在数据保护与系统防护方面加强投入，与AI安全治理议题形成呼应。",
     "category": "industry"
-  },
-  {
-    "id": "256425ff3a796fac02ab2dc29e5fba20",
-    "title_en": "Top Google researcher resigns with warning of ‘AI Chernobyl’",
-    "source": "Rt-english.com",
-    "url": "https://rt-english.com/news/650334-google-researcher-ai-chernobyl/",
-    "published_at": "2026-12-19T01:01:54Z",
-    "fetched_at": "2026-12-20T02:54:32.304Z",
-    "title_zh": "谷歌顶级研究员辞职并警告“AI切尔诺贝利”",
-    "summary_zh": "据今日俄罗斯英文网报道，谷歌一名顶级研究员辞职并发出“AI切尔诺贝利”警告，将人工智能潜在风险比作核灾难。该言论引发业界对AI安全失控风险的激烈讨论，也凸显科技公司内部安全派与研发派之间的张力。",
-    "category": "industry"
-  },
-  {
-    "id": "f66962c2768b111275662effde5e8a41",
-    "title_en": "Managing vulnerabilities across the software lifecycle on AWS",
-    "source": "Amazon.com",
-    "url": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
-    "published_at": "2026-12-19T00:55:40Z",
-    "fetched_at": "2026-12-20T02:54:32.304Z",
-    "title_zh": "在AWS上管理软件全生命周期的安全漏洞",
-    "summary_zh": "据亚马逊官方发布，文章介绍如何在AWS云平台上管理软件全生命周期中的安全漏洞，涵盖开发、部署与运维各阶段的漏洞识别与修复实践。内容面向云安全与DevSecOps从业者，提供工具与流程层面的参考方案。",
-    "category": "product"
-  },
-  {
-    "id": "ec23629e0e27dba4c9b54598ace974aa",
-    "title_en": "Linux app support fixes one of the Googlebooks’ biggest problems",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-    "published_at": "2026-12-18T23:47:42.000Z",
-    "fetched_at": "2026-12-19T03:10:41.579Z",
-    "title_zh": "Linux应用支持解决了Googlebooks最大的问题之一",
-    "summary_zh": "谷歌Chromebook长期因无法运行Linux桌面应用而受限，如今这一问题得到改善。新增的Linux应用支持让Chromebook能够运行更多专业软件，显著提升了设备的生产力和实用性，对依赖特定桌面工具的用户来说是一大福音。",
-    "category": "product"
-  },
-  {
-    "id": "bd1787e7193e389498fe8329382893cc",
-    "title_en": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
-    "published_at": "2026-12-18T23:41:56.000Z",
-    "fetched_at": "2026-12-19T03:10:41.850Z",
-    "title_zh": "Polymarket标志性案件中，士兵内幕交易指控获判无罪",
-    "summary_zh": "一名士兵在Polymarket预测市场相关案件中内幕交易指控被判无罪，成为该领域标志性判例。案件涉及利用非公开信息在预测市场交易是否构成内幕交易，判决结果可能影响监管边界与预测市场合规实践，引发法律与行业关注。",
-    "category": "industry"
-  },
-  {
-    "id": "5ab4ef7b6b1f14ea1b1364cd74f1ecf2",
-    "title_en": "ChatGPT’s Skydive voice control is now on Windows",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "published_at": "2026-12-18T23:04:08.000Z",
-    "fetched_at": "2026-12-19T03:10:41.579Z",
-    "title_zh": "ChatGPT的Skydive语音控制功能现已登陆Windows",
-    "summary_zh": "OpenAI将ChatGPT的Skydive语音控制功能扩展至Windows平台，用户可通过语音指令操作ChatGPT，实现更自然的交互体验。此举进一步推动了AI助手在多平台上的普及，也显示出语音交互正成为AI产品竞争的新焦点。",
-    "category": "product"
-  },
-  {
-    "id": "53d83844e9225bf93ae9df616b013391",
-    "title_en": "PBS station learned “important lessons” after losing access to 50TB of data",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-    "published_at": "2026-12-18T22:55:08.000Z",
-    "fetched_at": "2026-12-19T03:10:41.717Z",
-    "title_zh": "PBS电视台丢失50TB数据后吸取了“重要教训”",
-    "summary_zh": "一家PBS电视台因数据管理失误丢失了50TB珍贵资料，事后总结了备份与存储方面的重要教训。该事件为媒体机构和各类企业敲响警钟，凸显了完善数据备份策略和灾难恢复计划的重要性。",
-    "category": "industry"
-  },
-  {
-    "id": "a7c752d18f14ce59cb7635a2f3318cfd",
-    "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "published_at": "2026-12-18T22:37:33.000Z",
-    "fetched_at": "2026-12-19T03:10:41.579Z",
-    "title_zh": "FTC与DOJ表示反向收购式招聘须接受反垄断审查",
-    "summary_zh": "美国联邦贸易委员会和司法部明确表态，科技公司通过“反向收购式招聘”获取AI人才和技术的做法必须接受反垄断审查。监管机构担心此类交易绕开并购审查，削弱市场竞争，此举将对AI行业的人才争夺和交易结构产生深远影响。",
-    "category": "industry"
-  },
-  {
-    "id": "bec5d6b8cac5183b5a848b493f186198",
-    "title_en": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
-    "published_at": "2026-12-18T22:30:00.000Z",
-    "fetched_at": "2026-12-19T03:10:41.850Z",
-    "title_zh": "Verizon推出热门安卓手机捆绑套餐",
-    "summary_zh": "Verizon针对多款热门安卓手机推出捆绑套餐，涵盖购机、流量与增值服务组合，旨在吸引用户升级设备并提升留存。此类套餐反映运营商在竞争激烈的美国移动市场通过捆绑优惠争夺用户，消费者可关注合约期限与总成本。",
-    "category": "product"
-  },
-  {
-    "id": "a51b644c913ca05dbbc7e1501a89f5e5",
-    "title_en": "Over 100 .gov domains lack full anti-spoofing protections, Wyden says",
-    "source": "Nextgov",
-    "url": "https://www.nextgov.com/cybersecurity/2026/12/over-100-gov-domains-lack-full-anti-spoofing-protections-wyden-says/417902/",
-    "published_at": "2026-12-18T20:42:00Z",
-    "fetched_at": "2026-12-19T20:44:06.223Z",
-    "title_zh": "Wyden称超过100个.gov域名缺乏完整的反欺骗保护",
-    "summary_zh": "美国参议员Wyden致信相关机构指出，超过100个.gov政府域名尚未部署完整的反欺骗保护措施（如DMARC），容易遭受电子邮件伪造攻击。Wyden敦促各机构尽快落实安全配置，防止攻击者冒充政府邮箱进行钓鱼和欺诈。专家表示，政府域名是网络攻击的高价值目标，完善邮件认证机制是基础且关键的安全防线。",
-    "category": "industry"
-  },
-  {
-    "id": "cfd468246acc89c2b16db21d9cc1a9de",
-    "title_en": "The 25 Best Films of 2026",
-    "source": "TheWrap",
-    "url": "https://www.thewrap.com/creative-content/movies/best-2026-movies/",
-    "published_at": "2026-12-18T20:31:40Z",
-    "fetched_at": "2026-12-19T20:44:06.223Z",
-    "title_zh": "2026年25部最佳影片",
-    "summary_zh": "《TheWrap》发布2026年度25部最佳电影榜单，涵盖剧情片、科幻片、纪录片等多种类型，为影迷和行业人士提供年度观影参考。榜单综合考量影片的艺术水准、叙事创新与观众口碑，反映出当下电影创作在流媒体冲击与院线复苏之间的多元探索。",
-    "category": "industry"
-  },
-  {
-    "id": "131bf4d4a388f0f68cba6319aecdc359",
-    "title_en": "Amazon tests delivery robots that climb your front steps",
-    "source": "Fox News",
-    "url": "https://www.foxnews.com/tech/amazon-tests-delivery-robots-climb-front-steps",
-    "published_at": "2026-12-18T20:30:01Z",
-    "fetched_at": "2026-12-19T20:44:06.223Z",
-    "title_zh": "亚马逊测试能爬上门前台阶的配送机器人",
-    "summary_zh": "亚马逊正在测试新一代配送机器人，可自主攀爬住宅门前台阶，将包裹送至门口。该机器人结合视觉识别与运动控制技术，旨在解决“最后一米”配送难题，提升末端物流效率。此举显示电商巨头正加速推进自动化配送布局，但也引发关于就业与安全监管的讨论。",
-    "category": "product"
   }
 ]
