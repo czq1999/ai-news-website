@@ -1,6 +1,172 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "summary_zh": "今日趋势聚焦AI智能体技能生态：Cursor插件、编码与营销技能、设计审查、自主渗透测试、RAG数据库、文档解析及无分词TTS，凸显智能体工具链与多模态能力扩展。",
+      "projects": [
+        {
+          "rank": 1,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description_en": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars_total": 33037,
+          "stars_today": 2574,
+          "description_zh": "Cursor 插件规范与官方插件"
+        },
+        {
+          "rank": 2,
+          "name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "language": "Python",
+          "stars_total": 15015,
+          "stars_today": 2326,
+          "description_zh": "将请求转化为 2D 游戏美术的智能体技能：角色、动作、地图，以及现在可在浏览器中游玩的完整游戏。"
+        },
+        {
+          "rank": 3,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description_en": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars_total": 32320,
+          "stars_today": 2052,
+          "description_zh": "面向红队的自主黑客智能体"
+        },
+        {
+          "rank": 4,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars_total": 362624,
+          "stars_today": 1689,
+          "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
+        },
+        {
+          "rank": 5,
+          "name": "physicsdolphin/nv-uefi-unlocker",
+          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+          "description_en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+          "language": "Rust",
+          "stars_total": 6220,
+          "stars_today": 1170,
+          "description_zh": "UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等），适用于 Windows、Linux、Hackintosh 及所有可 EFI 启动的系统（Rust）：SEC2 scrubber -> FWSEC/WPR2 -> 签名 Booter -> 通用任意 PLM 攻击 falcgen-payload。已在大多数 RTX 20/30/40 和 GTX 16 系列上验证。"
+        },
+        {
+          "rank": 6,
+          "name": "togg53192-cmd/jailbreaks",
+          "url": "https://github.com/togg53192-cmd/jailbreaks",
+          "description_en": "LIST OF ALL MY JAILBREAKS",
+          "language": "",
+          "stars_total": 33180,
+          "stars_today": 1164,
+          "description_zh": "我的所有越狱列表"
+        },
+        {
+          "rank": 7,
+          "name": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "description_en": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+          "language": "Rust",
+          "stars_total": 134169,
+          "stars_today": 1065,
+          "description_zh": "为你的编码智能体打造的设计词汇表。用 polish 和 bolder 引导，用 critique 和 audit 审查，在 AI 垃圾内容上线前将其拦截。"
+        },
+        {
+          "rank": 8,
+          "name": "thisnick/agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "description_en": "Paused. Updates: thisnick.me/updates",
+          "language": "HTML",
+          "stars_total": 5792,
+          "stars_today": 1024,
+          "description_zh": "已暂停。更新：thisnick.me/updates"
+        },
+        {
+          "rank": 9,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description_en": "The agent that grows with you",
+          "language": "Python",
+          "stars_total": 278327,
+          "stars_today": 776,
+          "description_zh": "与你共同成长的智能体"
+        },
+        {
+          "rank": 10,
+          "name": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description_en": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+          "language": "Go",
+          "stars_total": 97299,
+          "stars_today": 635,
+          "description_zh": "RAGFlow 是一个智能体原生数据库：一个检索增强生成（RAG）引擎，已发展为上下文基础设施。"
+        },
+        {
+          "rank": 11,
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description_en": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars_total": 346230,
+          "stars_today": 541,
+          "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
+        },
+        {
+          "rank": 12,
+          "name": "yushui2022/Moltskin-Browser",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "description_en": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+          "language": "Python",
+          "stars_total": 2892,
+          "stars_today": 520,
+          "description_zh": "基于修补版 Chromium 的开源反检测指纹浏览器——为 AI 智能体（Claude、GPT/Codex、Antigravity 和 MCP）提供隔离配置文件、代理和本地运行时。"
+        },
+        {
+          "rank": 13,
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description_en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "language": "TypeScript",
+          "stars_total": 226569,
+          "stars_today": 515,
+          "description_zh": "Firecrawl 是让你的智能体更聪明的知识基础设施。它将你的智能体连接到网络，以及 Alexandria——我们收录其他一切内容的库。"
+        },
+        {
+          "rank": 14,
+          "name": "OpenBMB/VoxCPM",
+          "url": "https://github.com/OpenBMB/VoxCPM",
+          "description_en": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+          "language": "Python",
+          "stars_total": 46855,
+          "stars_today": 495,
+          "description_zh": "VoxCPM2：无需分词器的 TTS，支持多语言语音生成、创意音色设计和逼真克隆"
+        },
+        {
+          "rank": 15,
+          "name": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "description_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "language": "Python",
+          "stars_total": 89918,
+          "stars_today": 403,
+          "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适用于智能体工作流的 LLM 就绪 markdown/JSON。"
+        },
+        {
+          "rank": 16,
+          "name": "coreyhaines31/marketingskills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "description_en": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+          "language": "JavaScript",
+          "stars_total": 70069,
+          "stars_today": 313,
+          "description_zh": "面向 Claude Code 和 AI 智能体的营销技能。CRO、文案写作、SEO、分析和增长工程。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "summary_zh": "今日趋势聚焦AI智能体技能与工具：Cursor插件、编码代理设计规范、营销技能、RAG数据库、文档转Markdown及无分词器TTS等亮点。",
       "projects": [
@@ -4180,172 +4346,6 @@
           "language": "C++",
           "stars_total": 13370,
           "stars_today": 143,
-          "description_zh": "OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "summary_zh": "今日趋势聚焦AI智能体技能框架与工具：Claude技能包、智能体开发方法论、CLI原生集成、轻量模型训练及数据检索基础设施。",
-      "projects": [
-        {
-          "rank": 1,
-          "name": "elementalsouls/Claude-BugHunter",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "description_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "language": "Python",
-          "stars_total": 29792,
-          "stars_today": 1514,
-          "description_zh": "一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包——包含 85 项技能、16 个斜杠命令、681 个已披露报告模式，覆盖 24 个核心漏洞类别，以及企业身份与基础设施攻击矩阵。"
-        },
-        {
-          "rank": 2,
-          "name": "obra/superpowers",
-          "url": "https://github.com/obra/superpowers",
-          "description_en": "An agentic skills framework & software development methodology that works.",
-          "language": "Shell",
-          "stars_total": 330555,
-          "stars_today": 910,
-          "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
-        },
-        {
-          "rank": 3,
-          "name": "XiaoYouChR/Ghost-Downloader-3",
-          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-          "description_en": "The only downloader you need. 下载器的集大成者。",
-          "language": "Python",
-          "stars_total": 21836,
-          "stars_today": 815,
-          "description_zh": "你唯一需要的下载器。下载器的集大成者。"
-        },
-        {
-          "rank": 4,
-          "name": "firecrawl/firecrawl",
-          "url": "https://github.com/firecrawl/firecrawl",
-          "description_en": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-          "language": "TypeScript",
-          "stars_total": 213573,
-          "stars_today": 796,
-          "description_zh": "让你的智能体更聪明的知识基础设施。通过一个 API 搜索、抓取并访问 550+ 数据提供方。"
-        },
-        {
-          "rank": 5,
-          "name": "mvanhorn/last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "description_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-          "language": "Python",
-          "stars_total": 78041,
-          "stars_today": 768,
-          "description_zh": "一个 AI 智能体技能，可在 Reddit、X、YouTube、HN、Polymarket 和网络上研究任何主题——然后综合出一份有依据的摘要"
-        },
-        {
-          "rank": 6,
-          "name": "zhouxiaoka/autoclip",
-          "url": "https://github.com/zhouxiaoka/autoclip",
-          "description_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-          "language": "Python",
-          "stars_total": 19302,
-          "stars_today": 737,
-          "description_zh": "AutoClip｜开源的 OpusClip 替代品——本地优先的 AI 剪辑与 MCP 服务器，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
-        },
-        {
-          "rank": 7,
-          "name": "HKUDS/CLI-Anything",
-          "url": "https://github.com/HKUDS/CLI-Anything",
-          "description_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-          "language": "Python",
-          "stars_total": 68686,
-          "stars_today": 724,
-          "description_zh": "“CLI-Anything：让所有软件原生支持智能体”——CLI-Hub：https://clianything.cc/"
-        },
-        {
-          "rank": 8,
-          "name": "cathrynlavery/diagram-design",
-          "url": "https://github.com/cathrynlavery/diagram-design",
-          "description_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-          "language": "HTML",
-          "stars_total": 76050,
-          "stars_today": 685,
-          "description_zh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑式图表设计。52 种图表类型。自包含 HTML + SVG。无阴影。拒绝 Mermaid 式粗糙效果。"
-        },
-        {
-          "rank": 9,
-          "name": "jingyaogong/minimind",
-          "url": "https://github.com/jingyaogong/minimind",
-          "description_en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-          "language": "Python",
-          "stars_total": 73568,
-          "stars_today": 683,
-          "description_zh": "🧠 两小时从 0 训出你的 64M 大模型。两小时内从零开始训练你自己的 64M 大语言模型。"
-        },
-        {
-          "rank": 10,
-          "name": "google-labs-code/stitch-skills",
-          "url": "https://github.com/google-labs-code/stitch-skills",
-          "description_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-          "language": "TypeScript",
-          "stars_total": 14768,
-          "stars_today": 571,
-          "description_zh": "一个为 Stitch MCP 服务器设计的智能体技能库。每项技能都遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。"
-        },
-        {
-          "rank": 11,
-          "name": "mjmirza/app-store-compliance",
-          "url": "https://github.com/mjmirza/app-store-compliance",
-          "description_en": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "language": "Shell",
-          "stars_total": 9638,
-          "stars_today": 539,
-          "description_zh": "避免常见的 App Store 和 Google Play 拒审。开放手册与提交前防护，包含 128 个已记录的拒审模式及修复方案、隐私清单与数据安全审查、117 个跟踪截止日期（欧盟 AI 法案、DSA、COPPA、年龄法律），以及面向 AI 编码智能体的技能。"
-        },
-        {
-          "rank": 12,
-          "name": "toeverything/AFFiNE",
-          "url": "https://github.com/toeverything/AFFiNE",
-          "description_en": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-          "language": "TypeScript",
-          "stars_total": 80727,
-          "stars_today": 535,
-          "description_zh": "不止有 Notion 和 Miro。AFFiNE（发音为 [ə‘fain]）是一个新一代知识库，将规划、整理和创作融为一体。隐私优先、开源、可定制且开箱即用。"
-        },
-        {
-          "rank": 13,
-          "name": "Tracer-Cloud/opensre",
-          "url": "https://github.com/Tracer-Cloud/opensre",
-          "description_en": "The open-source agent for CI/CD reliability.",
-          "language": "Python",
-          "stars_total": 16941,
-          "stars_today": 319,
-          "description_zh": "面向 CI/CD 可靠性的开源智能体。"
-        },
-        {
-          "rank": 14,
-          "name": "cursor/plugins",
-          "url": "https://github.com/cursor/plugins",
-          "description_en": "Cursor plugin specification and official plugins",
-          "language": "TypeScript",
-          "stars_total": 20564,
-          "stars_today": 249,
-          "description_zh": "Cursor 插件规范与官方插件"
-        },
-        {
-          "rank": 15,
-          "name": "nginx/nginx",
-          "url": "https://github.com/nginx/nginx",
-          "description_en": "The official NGINX Open Source repository.",
-          "language": "C",
-          "stars_total": 33976,
-          "stars_today": 145,
-          "description_zh": "NGINX 官方开源仓库。"
-        },
-        {
-          "rank": 16,
-          "name": "openvinotoolkit/openvino",
-          "url": "https://github.com/openvinotoolkit/openvino",
-          "description_en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-          "language": "C++",
-          "stars_total": 13264,
-          "stars_today": 144,
           "description_zh": "OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包"
         }
       ]
