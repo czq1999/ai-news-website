@@ -1,5 +1,38 @@
 [
   {
+    "id": "2d96de29792ee5487e775275cce85480",
+    "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "published_at": "2027-01-01T21:08:31.000Z",
+    "fetched_at": "2027-01-01T23:01:11.081Z",
+    "title_zh": "Plaud称黑客可能已访问你的私人录音和对话",
+    "summary_zh": "AI录音设备厂商Plaud向用户发出安全警告，称一名黑客可能已未经授权访问用户的私人录音与对话内容。Plaud以AI录音笔和会议记录设备闻名，产品会采集并上传大量敏感语音数据。此次事件再次引发外界对AI硬件厂商数据安全与隐私保护能力的质疑，用户被建议尽快检查账户安全设置并关注官方后续通报。",
+    "category": "industry"
+  },
+  {
+    "id": "d291f4189e3d479f4a7f734f93a4f527",
+    "title_en": "Google raises Pixel 11 prices by up to $350",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "published_at": "2027-01-01T18:03:32.000Z",
+    "fetched_at": "2027-01-01T23:01:11.081Z",
+    "title_zh": "谷歌将Pixel 11系列价格最高上调350美元",
+    "summary_zh": "谷歌宣布对新一代Pixel 11系列手机进行大幅涨价，部分机型涨幅最高达350美元。这一调整反映出存储芯片与供应链成本上涨对消费电子定价的持续压力，也意味着谷歌在高端市场的定价策略正在收紧。对消费者而言，Pixel系列一贯的性价比优势可能被削弱，市场关注其AI功能能否支撑更高的售价。",
+    "category": "product"
+  },
+  {
+    "id": "521b6952a348880edc38a9d84888993e",
+    "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "published_at": "2027-01-01T16:56:47.000Z",
+    "fetched_at": "2027-01-01T23:01:11.081Z",
+    "title_zh": "Anthropic承认“无意中”将聊天和位置数据发送给第三方",
+    "summary_zh": "AI公司Anthropic承认，其系统在未获用户明确同意的情况下，将部分聊天内容和位置数据发送给了第三方。公司称这是一次“无意”的数据泄露，并已采取措施修复。作为Claude大模型的开发商，Anthropic一直以安全与隐私为卖点，此次事件可能损害其信任形象，也凸显AI服务在数据流转环节的合规风险。",
+    "category": "industry"
+  },
+  {
     "id": "79873c4bf9b549e1263f9ae925b6c14a",
     "title_en": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
     "source": "The Verge",
@@ -262,6 +295,127 @@
     "title_zh": "eBay优惠券：2027年1月享20%折扣",
     "summary_zh": "《连线》杂志整理了电商平台eBay在2027年1月的优惠券信息，可享20%折扣。内容涵盖各类商品的促销活动、优惠码及使用条件，帮助买家在购物时获得更多实惠。",
     "category": "product"
+  },
+  {
+    "id": "089f241468611a0e06d250dc9e414e83",
+    "title_en": "20% Off Samsung Promo Code | January 2027",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/samsung-promo-codes/",
+    "published_at": "2027-01-01T06:00:00.000Z",
+    "fetched_at": "2027-01-01T23:01:11.305Z",
+    "title_zh": "三星优惠码享八折 | 2027年1月",
+    "summary_zh": "该内容为三星产品的促销优惠信息，提供八折优惠码，有效期至2027年1月。此类内容属于电商促销广告，与AI技术新闻无关，主要面向消费者提供购物折扣。",
+    "category": "product"
+  },
+  {
+    "id": "32bc64735ee78fd78ca2de185ad04f99",
+    "title_en": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+    "source": "SiliconANGLE News",
+    "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+    "published_at": "2026-12-31T22:35:14Z",
+    "fetched_at": "2027-01-01T23:01:11.636Z",
+    "title_zh": "SpaceXSI开放Grok 5测试版，宣称在SpaceX和特斯拉工程测试中取得最佳结果",
+    "summary_zh": "SpaceXSI宣布开放Grok 5测试版，并声称该模型在SpaceX和特斯拉的工程测试中取得最佳结果。此举显示xAI正将大模型能力延伸至航天与汽车工程领域，试图以实际工程场景验证模型性能。业界关注Grok 5能否在复杂工程任务中展现可靠表现，以及其与竞争对手的差距。",
+    "category": "llm"
+  },
+  {
+    "id": "e7b3e20c9e74596fa5651aa4d8dc75f3",
+    "title_en": "101 ASX ETFs going ex-dividend next week",
+    "source": "Motley Fool Australia",
+    "url": "https://www.fool.com.au/2027/01/01/101-asx-etfs-going-ex-dividend-next-week/",
+    "published_at": "2026-12-31T22:30:00Z",
+    "fetched_at": "2027-01-01T23:01:11.636Z",
+    "title_zh": "下周101只澳交所ETF将除息",
+    "summary_zh": "该内容为澳大利亚股市的ETF除息信息，列出下周将有101只澳交所ETF进行除息。属于金融投资资讯，与AI技术新闻无关，主要面向澳大利亚投资者提供分红日程参考。",
+    "category": "industry"
+  },
+  {
+    "id": "0159e8d3ea3fabc1d431f58795c1261c",
+    "title_en": "Pirates fans want an MLB salary cap, new research shows",
+    "source": "USA Today",
+    "url": "https://www.usatoday.com/story/news/state/pennsylvania/pittsburgh/2026/12/31/pirates-fans-top-mlb-rankings-in-salary-cap-support/93440887007/",
+    "published_at": "2026-12-31T22:28:03Z",
+    "fetched_at": "2027-01-01T23:01:11.636Z",
+    "title_zh": "新研究显示，海盗队球迷希望MLB设立工资帽",
+    "summary_zh": "一项新研究显示，匹兹堡海盗队球迷希望美国职业棒球大联盟设立工资帽，以提升小市场球队的竞争力。该内容属于体育新闻，与AI技术无关，反映了球迷对联盟薪资结构公平性的关注。",
+    "category": "industry"
+  },
+  {
+    "id": "734fdd64a3cc22ffc6fe6d495ee9c4f5",
+    "title_en": "How major US stock indexes fared Thursday 12/31/2026",
+    "source": "Abcnews.com",
+    "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967",
+    "published_at": "2026-12-31T22:24:20Z",
+    "fetched_at": "2027-01-01T23:01:11.636Z",
+    "title_zh": "2026年12月31日周四美国主要股指表现",
+    "summary_zh": "该内容为2026年12月31日周四美国主要股指的收盘表现报道，属于金融市场资讯，与AI技术新闻无关，主要面向投资者提供当日股市行情概览。",
+    "category": "industry"
+  },
+  {
+    "id": "260de05e660a80d2d228bbb190dc36ce",
+    "title_en": "Stocks Drop to Close Out a Turbulent 2026",
+    "source": "Newser",
+    "url": "https://www.newser.com/story/402570/stocks-drop-to-close-out-a-turbulent-2026.html",
+    "published_at": "2026-12-31T22:22:00Z",
+    "fetched_at": "2027-01-01T23:01:11.636Z",
+    "title_zh": "股市下跌，为动荡的2026年画上句号",
+    "summary_zh": "该内容报道2026年最后一个交易日股市下跌，为动荡的一年收尾。属于金融市场资讯，与AI技术新闻无关，主要反映全年市场波动与投资者情绪。",
+    "category": "industry"
+  },
+  {
+    "id": "7e426c0ace878864b571af9c346d6ce8",
+    "title_en": "Florida Tells Local Governments to Accept Electronic Payments",
+    "source": "pymnts.com",
+    "url": "https://www.pymnts.com/digital-payments/2026/florida-tells-local-governments-to-accept-electronic-payments/",
+    "published_at": "2026-12-31T22:20:39Z",
+    "fetched_at": "2027-01-01T23:01:11.636Z",
+    "title_zh": "佛罗里达州要求地方政府接受电子支付",
+    "summary_zh": "佛罗里达州要求地方政府接受电子支付方式，以提升公共服务便利性和支付效率。该内容属于支付与政务政策新闻，与AI技术新闻无关，反映了数字支付在公共部门的推广趋势。",
+    "category": "industry"
+  },
+  {
+    "id": "49397e413c7cee60132ebf1e52214906",
+    "title_en": "China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity",
+    "source": "TechRadar",
+    "url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity",
+    "published_at": "2026-12-31T22:20:00Z",
+    "fetched_at": "2027-01-01T23:01:11.636Z",
+    "title_zh": "中国最大AI数据中心虽拥有300吉瓦电力容量，却已遭遇瓶颈",
+    "summary_zh": "中国最大的AI数据中心尽管拥有300吉瓦的电力容量，却已面临瓶颈问题。报道指出，电力供应并非唯一制约因素，散热、网络带宽、芯片供应和运维效率等环节同样构成挑战。这反映出超大规模AI基础设施建设中，系统协同与配套能力的重要性不亚于单纯的电力规模。",
+    "category": "industry"
+  },
+  {
+    "id": "7cf95d2296b0652c9066445ff4345188",
+    "title_en": "SpaceX Grok 5 Top Performance and Low Cost",
+    "source": "Next Big Future",
+    "url": "https://www.nextbigfuture.com/2026/12/spacex-grok-5-top-performance-and-low-cost.html",
+    "published_at": "2026-12-31T22:18:05Z",
+    "fetched_at": "2027-01-01T23:01:11.636Z",
+    "title_zh": "SpaceX Grok 5：顶级性能与低成本",
+    "summary_zh": "据Next Big Future报道，SpaceX与xAI合作的Grok 5模型在性能上达到顶尖水平，同时保持了较低的训练与推理成本。文章指出，该模型依托SpaceX在算力基础设施和工程效率方面的优势，实现了性能与成本的双重突破，引发业界对大规模AI模型经济性的关注。分析认为，低成本高性能路线可能改变当前大模型竞争格局，推动更多企业探索高效训练与部署方案。",
+    "category": "llm"
+  },
+  {
+    "id": "e8ab0cc800c90064839734de5a3233b4",
+    "title_en": "Tesla Optimus Version 3 Picking Up Fruit and Furniture",
+    "source": "Next Big Future",
+    "url": "https://www.nextbigfuture.com/2026/12/tesla-optimus-version-3-picking-up-fruit-and-furniture.html",
+    "published_at": "2026-12-31T22:09:45Z",
+    "fetched_at": "2027-01-01T23:01:11.636Z",
+    "title_zh": "特斯拉Optimus第三版展示抓取水果与家具能力",
+    "summary_zh": "Next Big Future报道，特斯拉人形机器人Optimus第三版展示了抓取水果和家具等日常物品的能力，体现出其在灵巧操作和通用任务执行上的进步。视频显示机器人能够稳定识别并抓取不同形状、材质的物体，反映出特斯拉在视觉感知、运动控制和手部精细操作方面的技术积累。业界认为，这类演示是人形机器人走向家庭与工业场景实用化的重要信号。",
+    "category": "product"
+  },
+  {
+    "id": "e05075b206ed454fe83757ba6e486cf2",
+    "title_en": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+    "source": "Biztoc.com",
+    "url": "https://biztoc.com/x/801e22a5c622a5f2",
+    "published_at": "2026-12-31T22:05:43Z",
+    "fetched_at": "2027-01-01T23:01:11.636Z",
+    "title_zh": "FAA与AI公司Air Space Intelligence达成潜在入股协议",
+    "summary_zh": "据Biztoc报道，美国联邦航空管理局（FAA）与AI公司Air Space Intelligence达成协议，可能获得该公司的股权。Air Space Intelligence专注于航空领域的AI调度与空域管理技术，其产品可优化航班运行和空域资源分配。此次潜在入股被视为监管机构与AI企业深度合作的新模式，既有助于FAA提升航空系统智能化水平，也引发关于监管独立性与公私合作边界的讨论。",
+    "category": "industry"
   },
   {
     "id": "6192c17ea5f75d328ee41a4db08ac006",
@@ -5344,159 +5498,5 @@
     "title_zh": "Linux 7.4发布，为AMD显卡带来HDMI 2.1支持",
     "summary_zh": "Linux 7.4内核正式发布，新增对AMD显卡的HDMI 2.1支持，可提供更高带宽和刷新率。这一更新将改善Linux平台上的显示体验，对游戏玩家和高分辨率显示用户意义重大。",
     "category": "product"
-  },
-  {
-    "id": "603f120bde2d78f0936ab9c5c00d68c7",
-    "title_en": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-    "published_at": "2026-12-21T20:50:41.000Z",
-    "fetched_at": "2026-12-21T23:55:47.737Z",
-    "title_zh": "NASA火星奥德赛号轨道器传回最后一批图像，包含好奇号探索过的陨石坑",
-    "summary_zh": "NASA火星奥德赛号轨道器传回最后一批图像，其中包括好奇号火星车曾探索过的陨石坑。这些珍贵影像为火星研究留下重要记录，也标志着该任务一个阶段的结束。",
-    "category": "research"
-  },
-  {
-    "id": "bb375fcf1e288ca130e2bac5a6d0c8f6",
-    "title_en": "The 13 Best Gifts for the Techie in Your Life (2026)",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/best-tech-gifts-2026/",
-    "published_at": "2026-12-21T20:15:00.000Z",
-    "fetched_at": "2026-12-21T23:55:47.949Z",
-    "title_zh": "2026年送给科技爱好者的13款最佳礼物",
-    "summary_zh": "Wired精选了2026年适合送给科技爱好者的13款礼物，覆盖智能硬件、音频设备、办公外设与创意小工具等品类。文章结合使用体验与性价比给出推荐理由，帮助读者在节日购物季快速筛选。对于关注AI与消费电子的用户，这份清单也反映了当下热门产品的趋势走向。",
-    "category": "product"
-  },
-  {
-    "id": "ff4687e25db9da7a5e60cc9df578accc",
-    "title_en": "Why biologists sense an AI reckoning ahead",
-    "source": "MIT Tech Review",
-    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "published_at": "2026-12-21T19:26:41.000Z",
-    "fetched_at": "2026-12-21T23:55:48.004Z",
-    "title_zh": "为何生物学家预感AI清算即将到来",
-    "summary_zh": "MIT科技评论报道，生物学家对AI在生命科学领域的快速渗透感到不安。随着AI模型在蛋白质结构预测、药物研发和基因组分析中展现强大能力，研究者担忧算法黑箱、数据偏差和可解释性不足可能带来科研诚信与实验可重复性危机。文章指出，生物学界正面临一场关于如何规范AI使用、界定人类研究者责任以及重建同行评审信任的“清算时刻”。",
-    "category": "research"
-  },
-  {
-    "id": "a20eee0a5843347a63cd4aaa52cb4af4",
-    "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "published_at": "2026-12-21T19:00:00.000Z",
-    "fetched_at": "2026-12-21T23:55:47.737Z",
-    "title_zh": "Anthropic推出新模型，但对AI研究设有限制引发争议",
-    "summary_zh": "Anthropic发布新一代AI模型，但附带对AI研究用途的限制条款，引发业界争议。批评者认为这些限制可能阻碍学术研究和透明度，支持者则强调安全与负责任使用的重要性。",
-    "category": "llm"
-  },
-  {
-    "id": "f45bb91419727994aef14aab7786b03e",
-    "title_en": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-    "published_at": "2026-12-21T18:11:26.000Z",
-    "fetched_at": "2026-12-21T23:55:47.949Z",
-    "title_zh": "周末亚利桑那州冒出一位极右翼新星，但不是JD·万斯",
-    "summary_zh": "报道关注亚利桑那州周末政治活动中崛起的极右翼人物，并指出其并非JD·万斯。文章分析了该人物的政治主张、支持基础及其在共和党内部格局中的位置。这一动向被视为观察美国保守派阵营分化与2026年中期选举风向的一个切口。",
-    "category": "industry"
-  },
-  {
-    "id": "f0ac7116850865fcba45b6d1ea5f2dab",
-    "title_en": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-    "published_at": "2026-12-21T17:57:29.000Z",
-    "fetched_at": "2026-12-21T23:55:47.737Z",
-    "title_zh": "Kindle Paperwhite圣诞前仍以历史最低价促销",
-    "summary_zh": "亚马逊Kindle Paperwhite电子阅读器在圣诞节前继续以历史最低价销售。这款产品凭借高分辨率屏幕和长续航深受阅读爱好者欢迎，此次促销为消费者提供了入手良机。",
-    "category": "product"
-  },
-  {
-    "id": "93bfe9b1cd33aad5b612de5c53e85a82",
-    "title_en": "Coinbase customers’ identity verification data was exposed in a data breach",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-    "published_at": "2026-12-21T17:22:16.000Z",
-    "fetched_at": "2026-12-21T23:55:47.737Z",
-    "title_zh": "Coinbase客户身份验证数据在数据泄露事件中曝光",
-    "summary_zh": "加密货币交易所Coinbase发生数据泄露事件，客户的身份证验证信息被曝光。该事件凸显加密行业在用户数据保护方面的风险，可能引发监管审查和用户信任危机。",
-    "category": "industry"
-  },
-  {
-    "id": "85ac02e3445248da59a9df5cebc56492",
-    "title_en": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-    "published_at": "2026-12-21T16:23:31.000Z",
-    "fetched_at": "2026-12-21T23:55:47.949Z",
-    "title_zh": "被控的ShinyHunters黑客涉嫌雇凶杀害谷歌研究员",
-    "summary_zh": "报道称，被指控为ShinyHunters成员的黑客涉嫌试图雇凶杀害一名谷歌研究员。案件细节显示，网络犯罪团伙与安全研究人员之间的对抗正从线上威胁升级为现实暴力风险。这一事件为科技公司的员工安全保护与威胁情报响应敲响警钟。",
-    "category": "industry"
-  },
-  {
-    "id": "ab80bcd2233869de3ed586ef7603afd0",
-    "title_en": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-    "published_at": "2026-12-21T15:45:26.000Z",
-    "fetched_at": "2026-12-21T23:55:47.737Z",
-    "title_zh": "更多Xbox Elite 3手柄泄露信息显示可定制面板",
-    "summary_zh": "更多关于Xbox Elite 3手柄的泄露信息浮出水面，显示其将支持可定制面板设计。这一功能有望提升手柄的个性化体验，受到游戏玩家的广泛关注和期待。",
-    "category": "product"
-  },
-  {
-    "id": "99badb31b39578fc62548c693e46a81e",
-    "title_en": "The AirPods Max 2 are still down to their lowest price",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-    "published_at": "2026-12-21T15:42:24.000Z",
-    "fetched_at": "2026-12-21T23:55:47.737Z",
-    "title_zh": "AirPods Max 2仍维持最低价格",
-    "summary_zh": "苹果AirPods Max 2头戴式耳机目前仍以最低价格销售。这款高端耳机凭借出色的音质和降噪性能受到用户青睐，当前优惠为有意购买的消费者提供了不错的时机。",
-    "category": "product"
-  },
-  {
-    "id": "c6eb2fab1df4cc674874f127dea8a050",
-    "title_en": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-    "published_at": "2026-12-21T15:00:00.000Z",
-    "fetched_at": "2026-12-21T23:55:47.738Z",
-    "title_zh": "Nilay Patel回答关于比尔·盖茨、埃隆·马斯克和AI的提问",
-    "summary_zh": "The Verge主编Nilay Patel在节目中回答读者提问，话题涵盖比尔·盖茨、埃隆·马斯克以及人工智能的发展。讨论涉及科技巨头的影响力、AI监管及行业未来走向等热点议题。",
-    "category": "industry"
-  },
-  {
-    "id": "e639dac20dc08019b7841c0e090d10fd",
-    "title_en": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-    "source": "MIT Tech Review",
-    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-    "published_at": "2026-12-21T13:10:00.000Z",
-    "fetched_at": "2026-12-21T13:51:46.909Z",
-    "title_zh": "The Download：AI隐藏的甲烷问题与我们寻找年轻创新者",
-    "summary_zh": "MIT Tech Review的The Download栏目关注AI产业隐藏的甲烷排放问题，指出数据中心与算力扩张带来的能源消耗可能加剧温室气体排放。同时栏目介绍其寻找年轻创新者的计划，聚焦青年科技人才在气候与AI交叉领域的探索。",
-    "category": "research"
-  },
-  {
-    "id": "9125109d02a6a9eeabeef52d835ba213",
-    "title_en": "Salesforce had a 'Claude plan' to raise revenue and prove that AI will not hurt the company's revenues, but it upset customers making Salesforce’s president of apps and marketing issue clarification, and COO Miguel Milano talks 'Claude Tax'",
-    "source": "The Times of India",
-    "url": "https://timesofindia.indiatimes.com/technology/tech-news/salesforce-had-a-claude-plan-to-raise-revenue-and-prove-that-ai-will-not-hurt-the-companys-revenues-but-it-upset-customers-making-salesforces-president-of-apps-and-marketing-issue-clarification-and-coo-miguel-milano-talks-claude-tax/articleshow/136923523.cms",
-    "published_at": "2026-12-21T13:08:53Z",
-    "fetched_at": "2026-12-22T13:13:17.806Z",
-    "title_zh": "Salesforce 推出“Claude 计划”增收并证明 AI 不影响营收，却引发客户不满，应用与营销总裁出面澄清，COO 谈“Claude 税”",
-    "summary_zh": "Salesforce 曾制定名为“Claude 计划”的内部方案，旨在提升收入并向外界证明 AI 不会侵蚀公司营收，但该计划引发客户不满。公司应用与营销总裁随后作出澄清，首席运营官 Miguel Milano 则谈及所谓“Claude 税”。此事凸显企业在推进 AI 商业化时，如何平衡增收目标与客户体验、定价透明度之间的张力。",
-    "category": "industry"
-  },
-  {
-    "id": "70733c408d811a14e4d7248f216150e7",
-    "title_en": "House to take up bill aimed at tightening AI export controls",
-    "source": "CBS News",
-    "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
-    "published_at": "2026-12-21T13:02:19Z",
-    "fetched_at": "2026-12-22T13:13:17.806Z",
-    "title_zh": "美国众议院将审议旨在收紧 AI 出口管制的法案",
-    "summary_zh": "美国众议院将审议一项旨在收紧人工智能出口管制的法案，可能进一步限制先进 AI 芯片、模型及相关技术的对外输出。此举延续了美国对高端算力与关键技术出口的管控趋势，预计将影响全球 AI 供应链与跨国企业布局，也引发业界对创新、市场准入与国家安全之间平衡的讨论。",
-    "category": "industry"
   }
 ]

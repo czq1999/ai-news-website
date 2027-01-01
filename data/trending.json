@@ -2,7 +2,7 @@
   "days": [
     {
       "date": "2027-01-01",
-      "summary_zh": "今日趋势聚焦AI智能体与安全工具：Firecrawl、Shannon渗透测试、MiniCPM-o多模态模型，以及Rust硬件解锁、Ladybird独立浏览器等亮点。",
+      "summary_zh": "今日趋势聚焦AI智能体与安全工具：Firecrawl、Shannon渗透测试、maigret信息搜集、osv-scanner漏洞扫描，以及MiniCPM-o多模态模型和Ladybird独立浏览器。",
       "projects": [
         {
           "rank": 1,
@@ -10,7 +10,7 @@
           "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
           "description_en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
           "language": "Rust",
-          "stars_total": 8684,
+          "stars_total": 9447,
           "stars_today": 1568,
           "description_zh": "面向 Windows、Linux、Hackintosh 及所有可 EFI 启动系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -> FWSEC/WPR2 -> 签名 Booter -> 通用任意 PLM 攻击 falcgen-payload。已在大多数 RTX 20/30/40 和 GTX 16 系列上验证。"
         },
@@ -20,7 +20,7 @@
           "url": "https://github.com/mattpocock/skills",
           "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
           "language": "Shell",
-          "stars_total": 364216,
+          "stars_total": 364742,
           "stars_today": 1052,
           "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
         },
@@ -30,7 +30,7 @@
           "url": "https://github.com/firecrawl/firecrawl",
           "description_en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
           "language": "TypeScript",
-          "stars_total": 227874,
+          "stars_total": 228290,
           "stars_today": 912,
           "description_zh": "Firecrawl 是让你的智能体更聪明的知识基础设施。它将你的智能体连接到网络，以及我们的 Alexandria 库——涵盖其他一切内容。"
         },
@@ -40,7 +40,7 @@
           "url": "https://github.com/soxoj/maigret",
           "description_en": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
           "language": "Python",
-          "stars_total": 43384,
+          "stars_total": 43710,
           "stars_today": 683,
           "description_zh": "🕵️‍♂️ 通过用户名从 3 万个网站收集个人档案信息"
         },
@@ -50,7 +50,7 @@
           "url": "https://github.com/KeygraphHQ/shannon",
           "description_en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
           "language": "TypeScript",
-          "stars_total": 56233,
+          "stars_total": 56426,
           "stars_today": 450,
           "description_zh": "Shannon 是一款面向 Web 应用和 API 的 AI 渗透测试工具。它分析你的源代码，识别攻击向量，并执行真实漏洞利用，在漏洞进入生产环境之前加以证明。"
         },
@@ -60,7 +60,7 @@
           "url": "https://github.com/DavidHDev/react-bits",
           "description_en": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
           "language": "JavaScript",
-          "stars_total": 56244,
+          "stars_total": 56635,
           "stars_today": 374,
           "description_zh": "最大的开源动画、交互式和可定制 React 与 Next.js 组件库，用于构建出众的网页产品和体验。专为人类和 AI 智能体打造。"
         },
@@ -70,29 +70,29 @@
           "url": "https://github.com/OpenBMB/MiniCPM-o",
           "description_en": "See, listen, and speak while thinking and acting.",
           "language": "Python",
-          "stars_total": 28227,
+          "stars_total": 28356,
           "stars_today": 365,
           "description_zh": "边思考边行动，同时能看、能听、能说。"
         },
         {
           "rank": 8,
-          "name": "unslothai/unsloth",
-          "url": "https://github.com/unslothai/unsloth",
-          "description_en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-          "language": "Python",
-          "stars_total": 86398,
-          "stars_today": 336,
-          "description_zh": "在本地运行和训练大语言模型及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
-        },
-        {
-          "rank": 9,
           "name": "hatchet-dev/hatchet",
           "url": "https://github.com/hatchet-dev/hatchet",
           "description_en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
           "language": "Go",
-          "stars_total": 8949,
+          "stars_total": 9117,
           "stars_today": 313,
           "description_zh": "🪓 面向后台任务、AI 智能体和持久化工作流的编排引擎"
+        },
+        {
+          "rank": 9,
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description_en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "stars_total": 86574,
+          "stars_today": 244,
+          "description_zh": "在本地运行和训练大语言模型及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
         },
         {
           "rank": 10,
@@ -100,8 +100,8 @@
           "url": "https://github.com/huggingface/speech-to-speech",
           "description_en": "Build voice agents with open-source models",
           "language": "Python",
-          "stars_total": 14499,
-          "stars_today": 258,
+          "stars_total": 14730,
+          "stars_today": 225,
           "description_zh": "使用开源模型构建语音智能体"
         },
         {
@@ -110,7 +110,7 @@
           "url": "https://github.com/LadybirdBrowser/ladybird",
           "description_en": "Truly independent web browser",
           "language": "Rust",
-          "stars_total": 73438,
+          "stars_total": 73592,
           "stars_today": 168,
           "description_zh": "真正独立的网页浏览器"
         },
@@ -120,7 +120,7 @@
           "url": "https://github.com/t8y2/motty",
           "description_en": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
           "language": "Go",
-          "stars_total": 6630,
+          "stars_total": 6880,
           "stars_today": 160,
           "description_zh": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 集于一个原生窗口——基于 Viva 的 Go 桌面应用，无 webview。也可通过 Docker 在浏览器中运行。"
         },
@@ -130,7 +130,7 @@
           "url": "https://github.com/google/osv-scanner",
           "description_en": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
           "language": "Go",
-          "stars_total": 12427,
+          "stars_total": 12608,
           "stars_today": 160,
           "description_zh": "用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据"
         },
@@ -140,7 +140,7 @@
           "url": "https://github.com/NVIDIA/SkillEvaluator",
           "description_en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
           "language": "Python",
-          "stars_total": 5495,
+          "stars_total": 5824,
           "stars_today": 153,
           "description_zh": "用于评估 AI 智能体技能和插件的多层框架，具备质量门禁、安全扫描、测试框架兼容性检查、语义重叠检测、合成评估数据集生成，以及衡量技能如何影响智能体行为的实时智能体评估。提供可复用的 CI 模板，将每项检查带入任意代码仓库。"
         },
@@ -150,7 +150,7 @@
           "url": "https://github.com/AlexsJones/llmfit",
           "description_en": "Hundreds of models & providers. One command to find what runs on your hardware.",
           "language": "Rust",
-          "stars_total": 42302,
+          "stars_total": 42448,
           "stars_today": 37,
           "description_zh": "数百个模型和提供商。一条命令即可找出适合你硬件的模型。"
         }
