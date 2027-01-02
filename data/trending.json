@@ -2,16 +2,16 @@
   "days": [
     {
       "date": "2027-01-02",
-      "summary_zh": "今日GitHub趋势聚焦AI智能体与安全工具：Firecrawl、Shannon渗透测试、MiniCPM-o多模态模型，以及UEFI解锁、漏洞扫描等系统级项目。",
+      "summary_zh": "今日GitHub热榜聚焦AI智能体基础设施与工具链，涵盖技能评估、网页知识接入、任务编排及模型硬件适配，另有Rust下载器与独立浏览器等亮点项目。",
       "projects": [
         {
           "rank": 1,
           "name": "physicsdolphin/nv-uefi-unlocker",
           "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-          "description_en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+          "description_en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
           "language": "Rust",
-          "stars_total": 9830,
-          "stars_today": 1564,
+          "stars_total": 10492,
+          "stars_today": 1978,
           "description_zh": "适用于 Windows、Linux、Hackintosh 及所有可 EFI 启动系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -> FWSEC/WPR2 -> 已签名 Booter -> 通用任意 PLM 攻击 falcgen-payload。已在大多数 RTX 20、30、40 及 GTX 16 系列上验证。"
         },
         {
@@ -20,8 +20,8 @@
           "url": "https://github.com/mattpocock/skills",
           "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
           "language": "Shell",
-          "stars_total": 365032,
-          "stars_today": 1051,
+          "stars_total": 365594,
+          "stars_today": 1518,
           "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。"
         },
         {
@@ -30,59 +30,59 @@
           "url": "https://github.com/firecrawl/firecrawl",
           "description_en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
           "language": "TypeScript",
-          "stars_total": 228473,
-          "stars_today": 909,
+          "stars_total": 228897,
+          "stars_today": 1120,
           "description_zh": "Firecrawl 是让你的智能体更聪明的知识基础设施。它将你的智能体连接到网络，以及我们的其他一切资料库 Alexandria。"
         },
         {
           "rank": 4,
+          "name": "shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "description_en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "language": "TypeScript",
+          "stars_total": 10580,
+          "stars_today": 1014,
+          "description_zh": "渲染万物引擎：告诉你的 AI 要制作什么。使用 TypeScript、Solid 和 Three.js 制作视频、动态图形、3D 和游戏，并在你自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。"
+        },
+        {
+          "rank": 5,
+          "name": "storytold/craft-anything",
+          "url": "https://github.com/storytold/craft-anything",
+          "description_en": "Craft Anything: understand how any software works, and craft your own.",
+          "language": "Rust",
+          "stars_total": 58906,
+          "stars_today": 848,
+          "description_zh": "Craft Anything：理解任何软件的工作原理，并打造你自己的软件。"
+        },
+        {
+          "rank": 6,
           "name": "soxoj/maigret",
           "url": "https://github.com/soxoj/maigret",
           "description_en": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
           "language": "Python",
-          "stars_total": 43860,
-          "stars_today": 684,
+          "stars_total": 44123,
+          "stars_today": 832,
           "description_zh": "🕵️‍♂️ 通过用户名从 3 万个网站收集某人的档案信息"
         },
         {
-          "rank": 5,
-          "name": "KeygraphHQ/shannon",
-          "url": "https://github.com/KeygraphHQ/shannon",
-          "description_en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-          "language": "TypeScript",
-          "stars_total": 56523,
-          "stars_today": 444,
-          "description_zh": "Shannon 是一款面向 Web 应用和 API 的 AI 渗透测试工具。它分析你的源代码，识别攻击向量，并执行真实漏洞利用，以在漏洞进入生产环境之前证明其存在。"
-        },
-        {
-          "rank": 6,
-          "name": "DavidHDev/react-bits",
-          "url": "https://github.com/DavidHDev/react-bits",
-          "description_en": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-          "language": "JavaScript",
-          "stars_total": 56821,
-          "stars_today": 397,
-          "description_zh": "最大的开源动画、交互式和可定制 React 与 Next.js 组件库，用于构建出色的 Web 产品和体验。专为人类和 AI 智能体打造。"
-        },
-        {
           "rank": 7,
-          "name": "OpenBMB/MiniCPM-o",
-          "url": "https://github.com/OpenBMB/MiniCPM-o",
-          "description_en": "See, listen, and speak while thinking and acting.",
+          "name": "NVIDIA/SkillEvaluator",
+          "url": "https://github.com/NVIDIA/SkillEvaluator",
+          "description_en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
           "language": "Python",
-          "stars_total": 28410,
-          "stars_today": 362,
-          "description_zh": "边思考边行动，同时能看、能听、能说。"
+          "stars_total": 6215,
+          "stars_today": 783,
+          "description_zh": "用于评估 AI 智能体技能和插件的多层框架，包含质量门禁、安全扫描、测试框架兼容性检查、语义重叠检测、合成评估数据集生成，以及衡量技能如何影响智能体行为的实时智能体评估。提供可复用的 CI 模板，可将每项检查引入任何代码仓库。"
         },
         {
           "rank": 8,
-          "name": "hatchet-dev/hatchet",
-          "url": "https://github.com/hatchet-dev/hatchet",
-          "description_en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+          "name": "t8y2/motty",
+          "url": "https://github.com/t8y2/motty",
+          "description_en": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
           "language": "Go",
-          "stars_total": 9192,
-          "stars_today": 309,
-          "description_zh": "🪓 面向后台任务、AI 智能体和持久化工作流的编排引擎"
+          "stars_total": 7250,
+          "stars_today": 644,
+          "description_zh": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 集于一个原生窗口——基于 Viva 的 Go 桌面应用，无 webview。也可通过 Docker 在浏览器中运行。"
         },
         {
           "rank": 9,
@@ -90,69 +90,69 @@
           "url": "https://github.com/unslothai/unsloth",
           "description_en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
           "language": "Python",
-          "stars_total": 86651,
-          "stars_today": 200,
+          "stars_total": 86803,
+          "stars_today": 454,
           "description_zh": "在本地运行和训练 LLM 及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
         },
         {
           "rank": 10,
-          "name": "huggingface/speech-to-speech",
-          "url": "https://github.com/huggingface/speech-to-speech",
-          "description_en": "Build voice agents with open-source models",
-          "language": "Python",
-          "stars_total": 14823,
-          "stars_today": 195,
-          "description_zh": "使用开源模型构建语音智能体"
+          "name": "hatchet-dev/hatchet",
+          "url": "https://github.com/hatchet-dev/hatchet",
+          "description_en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+          "language": "Go",
+          "stars_total": 9309,
+          "stars_today": 403,
+          "description_zh": "🪓 面向后台任务、AI 智能体和持久化工作流的编排引擎"
         },
         {
           "rank": 11,
-          "name": "NVIDIA/SkillEvaluator",
-          "url": "https://github.com/NVIDIA/SkillEvaluator",
-          "description_en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-          "language": "Python",
-          "stars_total": 5976,
-          "stars_today": 177,
-          "description_zh": "用于评估 AI 智能体技能和插件的多层框架，包含质量门禁、安全扫描、测试框架兼容性检查、语义重叠检测、合成评估数据集生成，以及衡量技能如何影响智能体行为的实时智能体评估。提供可复用的 CI 模板，可将每项检查引入任何代码仓库。"
-        },
-        {
-          "rank": 12,
           "name": "LadybirdBrowser/ladybird",
           "url": "https://github.com/LadybirdBrowser/ladybird",
           "description_en": "Truly independent web browser",
           "language": "Rust",
-          "stars_total": 73670,
-          "stars_today": 161,
+          "stars_total": 73793,
+          "stars_today": 399,
           "description_zh": "真正独立的网页浏览器"
         },
         {
-          "rank": 13,
-          "name": "google/osv-scanner",
-          "url": "https://github.com/google/osv-scanner",
-          "description_en": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
-          "language": "Go",
-          "stars_total": 12697,
-          "stars_today": 144,
-          "description_zh": "用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据"
-        },
-        {
-          "rank": 14,
-          "name": "t8y2/motty",
-          "url": "https://github.com/t8y2/motty",
-          "description_en": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-          "language": "Go",
-          "stars_total": 7013,
-          "stars_today": 124,
-          "description_zh": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 集于一个原生窗口——基于 Viva 的 Go 桌面应用，无 webview。也可通过 Docker 在浏览器中运行。"
-        },
-        {
-          "rank": 15,
+          "rank": 12,
           "name": "AlexsJones/llmfit",
           "url": "https://github.com/AlexsJones/llmfit",
           "description_en": "Hundreds of models & providers. One command to find what runs on your hardware.",
           "language": "Rust",
-          "stars_total": 42530,
-          "stars_today": 45,
+          "stars_total": 42659,
+          "stars_today": 385,
           "description_zh": "数百个模型和提供商。一条命令即可找出可在你的硬件上运行的模型。"
+        },
+        {
+          "rank": 13,
+          "name": "anefzaoui/misterdownloadmanager",
+          "url": "https://github.com/anefzaoui/misterdownloadmanager",
+          "description_en": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+          "language": "Rust",
+          "stars_total": 29279,
+          "stars_today": 383,
+          "description_zh": "misterdownloadmanager：终极开源、净室实现的下载管理器，使用纯 Rust 从零编写，支持 Windows、Mac 和 Linux"
+        },
+        {
+          "rank": 14,
+          "name": "monicahq/monica",
+          "url": "https://github.com/monicahq/monica",
+          "description_en": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+          "language": "PHP",
+          "stars_total": 26650,
+          "stars_today": 149,
+          "description_zh": "个人 CRM 以及你的智能体的后端。记住关于你的朋友、家人和商业关系的一切。"
+        },
+        {
+          "rank": 15,
+          "name": "stanfordnlp/dspy",
+          "url": "https://github.com/stanfordnlp/dspy",
+          "description_en": "DSPy: The framework for programming—not prompting—language models",
+          "language": "Python",
+          "stars_total": 40237,
+          "stars_today": 50,
+          "description_zh": "DSPy：用于对语言模型进行编程而非提示的框架"
         }
       ]
     },
